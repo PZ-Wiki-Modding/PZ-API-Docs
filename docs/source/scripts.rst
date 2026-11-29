@@ -101,7 +101,6 @@ Table of Contents
    scripts/mods
    scripts/module
    scripts/option
-   scripts/option_boolean
    scripts/outputs
    scripts/overlaymapper
    scripts/part

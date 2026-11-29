@@ -35,23 +35,12 @@ Variants
 
 This block has variants, that is blocks that will have different behavior from this block under certain conditions.
 
-Root Files
-----------
-
 .. toctree::
    :maxdepth: 3
    :titlesonly:
+   :glob:
 
-   scripts/root_files
-
-
-Table of Contents
------------------
-
-.. toctree::
-   :maxdepth: 3
-   :titlesonly:
-
+   component/*
 
 
 Parameters

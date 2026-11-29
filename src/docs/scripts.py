@@ -370,7 +370,7 @@ class ScriptsDocObject(DocObject):
         if variants:
             content += Headers.SUBSECTION.make("Variants")
             content += "This block has variants, that is blocks that will have different behavior from this block under certain conditions.\n\n"
-            content += self.doc.make_toc_tree([], toc_depth=3, glob=f"{name}/*", title=None)
+            content += Documentation.make_toc_tree(self.doc, [], toc_depth=3, glob=f"{name}/*", title=None)
             content += "\n\n"
 
         # # generate specific ItemType list for item block
@@ -478,7 +478,8 @@ class RootsDocPage(ScriptsDocObject):
 class ScriptsDocumentation(Documentation[ScriptsDocObject]):
     title = "ScriptsDocs"
     doc_type = "scripts"
-    data_path = PROJECT_ROOT / "external" / "pz-scripts-data" / "out" / "scriptsBlocks.json"
+    # data_path = PROJECT_ROOT / "external" / "pz-scripts-data" / "out" / "scriptsBlocks.json"
+    data_path = Path("/home/simon/Documents/Repositories/PZ_Api/pz-scripts-data/out/scriptsBlocks.json")
     roots_data_path = PROJECT_ROOT / "external" / "pz-scripts-data" / "out" / "roots.json"
     itemtype_data_path = PROJECT_ROOT / "external" / "pz-scripts-data" / "out" / "itemParameters.json"
 
