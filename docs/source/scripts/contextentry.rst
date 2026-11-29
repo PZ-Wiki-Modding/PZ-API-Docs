@@ -13,7 +13,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`component ContextMenuConfig <scripts-component-contextmenuconfig>`
+- ``component_ContextMenuConfig``
 
 
 
@@ -31,7 +31,7 @@ Parameters
 .. attribute:: customFunction
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -41,7 +41,7 @@ No description provided.
 .. attribute:: menu
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

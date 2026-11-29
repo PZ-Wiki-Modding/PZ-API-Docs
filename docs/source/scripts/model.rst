@@ -54,7 +54,7 @@ Parameters
 .. attribute:: animationsMesh
    :noindex:
 
-:Type: block (block: :ref:`animationsMesh <scripts-animationsmesh>`, with :ref:`scripts-module`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`animationsMesh <scripts-animationsmesh>`, with :ref:`scripts-module`
 
 Sets the `animations mesh <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/animationsmesh.html>`_ for the model. This is used for models that are used for entities such as the character or animals.
 
@@ -64,7 +64,7 @@ Sets the `animations mesh <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts
 .. attribute:: attachmentParent
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -74,7 +74,7 @@ No description provided.
 .. attribute:: attachmentSelf
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -84,7 +84,9 @@ No description provided.
 .. attribute:: boneWeight
    :noindex:
 
-:Type: object (object: string->>float, kv: ' ', pairs: ';')
+:Type: object (:abbr:`key-value types (Key-value association typings type1->type2. For example: 'string:float' is marked as 'string->float'.)`: string->float, :abbr:`kv separator (Key-value separator between type1 and type2. For example: 'type1:type2', the kv separator is ':'.)`: ' ', :abbr:`pairs separator (Pairs separator between key-value pairs. For example: 'type1:type2;type1:type2', the pairs separator is ';'.)`: ';')
+
+:Allowed duplicates: True
 
 Sets the bone weight for the model. This is notably used for vehicle bones but it is yet documented how this actually impacts the model or animations linked to it.
 
@@ -94,7 +96,7 @@ Sets the bone weight for the model. This is notably used for vehicle bones but i
 .. attribute:: ColorBlue
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -104,7 +106,7 @@ No description provided.
 .. attribute:: ColorGreen
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -114,7 +116,7 @@ No description provided.
 .. attribute:: ColorRed
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -144,7 +146,7 @@ Note that this parameter defaulting to ``Front`` sounds abnormal as the faces po
 .. attribute:: file
    :noindex:
 
-:Type: block (block: :ref:`model <scripts-model>`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`model <scripts-model>`
 
 Points to a `model <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/model.html>`_ block to use as the vehicle model.
 
@@ -154,7 +156,7 @@ Points to a `model <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/model.
 .. attribute:: ignoreVehicleScale
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -164,7 +166,7 @@ No description provided.
 .. attribute:: invertX
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 If set to ``true``\ , the model scale will be inverted on the X axis.
 
@@ -174,7 +176,7 @@ If set to ``true``\ , the model scale will be inverted on the X axis.
 .. attribute:: mesh
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Path to the model file relative to the ``media/models_X`` folder. The model file can be either of ``.fbx`` or ``.glb`` but also the not recommended ``.x`` (read more `here <https://pzwiki.net/wiki/Modeling#File_types>`_\ ). The extension should not be included in the value of this parameter.
 
@@ -194,7 +196,7 @@ It is suggested to put your models in a subfolder of the ``models_X`` folder nam
 .. attribute:: offset
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -216,7 +218,7 @@ It is unclear what this is used for exactly and should probably not be modified 
 .. attribute:: rotate
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -226,7 +228,7 @@ No description provided.
 .. attribute:: scale
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 Used to scale the model up or down. A value of ``1`` means the model is at its original size.
 
@@ -256,7 +258,7 @@ The shaders are stored in the folder ``media/shaders``.
 .. attribute:: specialKeyRing
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -266,7 +268,7 @@ No description provided.
 .. attribute:: static
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 If set to ``true``\ , the model will not deform with the bones it is parented to. This is typically used for non deformable objects, which means clothings should not be static.
 
@@ -296,7 +298,7 @@ It is suggested to put your textures in a subfolder of the ``textures`` folder n
 .. attribute:: undoCoreScale
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Default: ``False``
 

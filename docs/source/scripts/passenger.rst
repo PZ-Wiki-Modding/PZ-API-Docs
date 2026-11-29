@@ -19,7 +19,7 @@ This block can have the following child blocks:
 
 - :ref:`anim <scripts-anim>`
 - :ref:`position <scripts-position>`
-- :ref:`switchSeat <scripts-switchseat>`
+- ``switchseat``
 
 
 
@@ -41,7 +41,7 @@ Parameters
 .. attribute:: area
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -51,7 +51,7 @@ No description provided.
 .. attribute:: door
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

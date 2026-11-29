@@ -13,7 +13,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`component SpriteConfig <scripts-component-spriteconfig>`
+- ``component_SpriteConfig``
 - :ref:`progress <scripts-progress>`
 - :ref:`style <scripts-style>`
 

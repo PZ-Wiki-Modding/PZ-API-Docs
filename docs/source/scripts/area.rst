@@ -36,7 +36,7 @@ Parameters
 .. attribute:: xywh
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` ``
 
 No description provided.
 

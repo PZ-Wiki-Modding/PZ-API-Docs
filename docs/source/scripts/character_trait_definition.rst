@@ -47,7 +47,7 @@ The registries trait definition ID to link to. see the wiki page about `registri
 .. attribute:: Cost
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Required: True
 
@@ -59,9 +59,9 @@ The cost of the trait when selecting a character. Negative values give points, p
 .. attribute:: DisabledInMultiplayer
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
-:Deprecated: {'description': 'This parameter is no longer used and now has no effect.'}
+:Deprecated: replaced_by=None description='This parameter is no longer used and now has no effect.' version=None
 
 :Required: True
 
@@ -73,7 +73,7 @@ Previously was used to mark traits as disabled in multiplayer, but is now deprec
 .. attribute:: GrantedRecipes
    :noindex:
 
-:Type: array (array of block, separator: ';')
+:Type: array of block, separator: ``;``
 
 A list of `craftRecipe <https://pzwiki.net/wiki/CraftRecipe>`_ IDs that are granted to the character when this trait is selected.
 
@@ -83,7 +83,7 @@ A list of `craftRecipe <https://pzwiki.net/wiki/CraftRecipe>`_ IDs that are gran
 .. attribute:: IsProfessionTrait
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Required: True
 
@@ -95,7 +95,7 @@ Defines whenever the trait is a profession trait or not, meaning it will only be
 .. attribute:: MutuallyExclusiveTraits
    :noindex:
 
-:Type: array (array of string, separator: ';')
+:Type: array of string, separator: ``;``
 
 A list of trait IDs that are mutually exclusive with this trait. If one is selected, the others cannot be selected.
 
@@ -139,7 +139,7 @@ The translation key for the trait's name. The translation key needs to be in the
 .. attribute:: XPBoosts
    :noindex:
 
-:Type: object (object: string->>integer, kv: '=', pairs: ';')
+:Type: object (:abbr:`key-value types (Key-value association typings type1->type2. For example: 'string:float' is marked as 'string->float'.)`: string->integer, :abbr:`kv separator (Key-value separator between type1 and type2. For example: 'type1:type2', the kv separator is ':'.)`: '=', :abbr:`pairs separator (Pairs separator between key-value pairs. For example: 'type1:type2;type1:type2', the pairs separator is ';'.)`: ';')
 
 A list of experience boosts granted by this trait. Each entry should contain a skill name and the corresponding boost amount.
 

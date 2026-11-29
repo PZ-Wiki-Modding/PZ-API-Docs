@@ -1,4 +1,4 @@
-.. _scripts-root-tmxconfig:
+.. _scripts-root_tmxconfig:
 
 ROOT-TMXconfig
 ==============
@@ -31,7 +31,7 @@ Parameters
 .. attribute:: revision
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 Revision of the TMXconfig file. Keep it to 11 for now.
 
@@ -41,7 +41,7 @@ Revision of the TMXconfig file. Keep it to 11 for now.
 .. attribute:: version
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 Version of the TMXconfig file. Should be 1 for now.
 

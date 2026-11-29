@@ -48,7 +48,7 @@ Parameters
 .. attribute:: animalTrailerSize
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 Sets the maximum total encumbrance from animals in the animal trailer. The horsebox and livestock trailers both use 500.
 
@@ -58,7 +58,7 @@ Sets the maximum total encumbrance from animals in the animal trailer. The horse
 .. attribute:: brakingForce
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -100,7 +100,7 @@ With the translation entry inside ``IG_UI.json``\ :
 .. attribute:: centerOfMassOffset
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` ``
 
 No description provided.
 
@@ -110,7 +110,7 @@ No description provided.
 .. attribute:: engineForce
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``3000``
 
@@ -122,7 +122,7 @@ No description provided.
 .. attribute:: engineIdleSpeed
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``750.0``
 
@@ -134,7 +134,7 @@ No description provided.
 .. attribute:: engineLoudness
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Default: ``100``
 
@@ -146,7 +146,7 @@ No description provided.
 .. attribute:: engineQuality
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Default: ``100``
 
@@ -158,7 +158,7 @@ No description provided.
 .. attribute:: engineRepairLevel
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 Required `mechanics skill <https://pzwiki.net/wiki/Mechanics>`_ level for repearing the vehicle's engine.
 
@@ -180,7 +180,7 @@ Sets the engine to a RPM type (\ `See vehicleEngineRPM block <https://pz-wiki-mo
 .. attribute:: extents
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` ``
 
 No description provided.
 
@@ -190,7 +190,7 @@ No description provided.
 .. attribute:: extentsOffset
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` ``
 
 No description provided.
 
@@ -200,7 +200,7 @@ No description provided.
 .. attribute:: forcedColor
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` ``
 
 :Default: ``-1 -1 -1``
 
@@ -212,7 +212,7 @@ Sets a forced HSV color on the vehicle. The value needs to be of format ``hue sa
 .. attribute:: frontEndDurability
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Default: ``100``
 
@@ -224,9 +224,9 @@ It is unclear what that parameter does but as of 42.16.3, the game uses ``frontE
 .. attribute:: frontEndHealth
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
-:Deprecated: {'description': 'While that parameter is present in vanilla scripts as of 42.16.3, it actually does nothing because it is not parsed as `frontEndHealth` but as `frontEndDurability`.', 'replacedBy': 'frontEndDurability'}
+:Deprecated: replaced_by='frontEndDurability' description='While that parameter is present in vanilla scripts as of 42.16.3, it actually does nothing because it is not parsed as `frontEndHealth` but as `frontEndDurability`.' version=None
 
 No description provided.
 
@@ -236,7 +236,7 @@ No description provided.
 .. attribute:: gearRatio1
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``6.44``
 
@@ -248,7 +248,7 @@ See parameter :ref:`gearRatioCount <scripts-vehicle-gearratiocount>`.
 .. attribute:: gearRatio2
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 :Default: ``4.1``
 
@@ -260,7 +260,7 @@ See parameter :ref:`gearRatioCount <scripts-vehicle-gearratiocount>`.
 .. attribute:: gearRatio3
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 :Default: ``2.29``
 
@@ -272,7 +272,7 @@ See parameter :ref:`gearRatioCount <scripts-vehicle-gearratiocount>`.
 .. attribute:: gearRatio4
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 :Default: ``1.47``
 
@@ -284,7 +284,7 @@ See parameter :ref:`gearRatioCount <scripts-vehicle-gearratiocount>`.
 .. attribute:: gearRatio5
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 :Default: ``1.0``
 
@@ -296,7 +296,7 @@ See parameter :ref:`gearRatioCount <scripts-vehicle-gearratiocount>`.
 .. attribute:: gearRatio6
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 See parameter :ref:`gearRatioCount <scripts-vehicle-gearratiocount>`.
 
@@ -306,7 +306,7 @@ See parameter :ref:`gearRatioCount <scripts-vehicle-gearratiocount>`.
 .. attribute:: gearRatio7
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 See parameter :ref:`gearRatioCount <scripts-vehicle-gearratiocount>`.
 
@@ -316,7 +316,7 @@ See parameter :ref:`gearRatioCount <scripts-vehicle-gearratiocount>`.
 .. attribute:: gearRatio8
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 See parameter :ref:`gearRatioCount <scripts-vehicle-gearratiocount>`.
 
@@ -326,7 +326,7 @@ See parameter :ref:`gearRatioCount <scripts-vehicle-gearratiocount>`.
 .. attribute:: gearRatioCount
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Default: ``4``
 
@@ -351,7 +351,7 @@ A maximum of 9 ratios can be set with the parameters:
 .. attribute:: gearRatioR
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``7.09``
 
@@ -363,7 +363,7 @@ See parameter :ref:`gearRatioCount <scripts-vehicle-gearratiocount>`.
 .. attribute:: hasLighter
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Default: ``True``
 
@@ -375,9 +375,9 @@ Sets whenever this car has a lighter to light a cigarette.
 .. attribute:: hasSiren
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
-:Is useless: True
+:Is useless: :abbr:`True (Means that the property is properly parsed but will do nothing.)`
 
 This is unused by the game.
 
@@ -387,7 +387,7 @@ This is unused by the game.
 .. attribute:: isSmallVehicle
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Default: ``True``
 
@@ -399,7 +399,7 @@ If the vehicle a small vehicle, the zombies will bang on the windows differently
 .. attribute:: mass
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``800``
 
@@ -413,7 +413,7 @@ By default is equal to 800. As a reference, cars have a mass of around 800, pick
 .. attribute:: maxSpeed
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``20.0``
 
@@ -425,7 +425,7 @@ No description provided.
 .. attribute:: maxSpeedReverse
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``40.0``
 
@@ -437,7 +437,7 @@ No description provided.
 .. attribute:: maxSuspensionTravelCm
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``500.0``
 
@@ -449,7 +449,7 @@ No description provided.
 .. attribute:: mechanicType
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Allowed values:    ``1`` | ``2`` | ``3``
 
@@ -461,7 +461,7 @@ Defines what class the vehicle is, that is 1 for standard, 2 for heavy-duty and 
 .. attribute:: neverSpawnKey
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 Sets whenever this vehicle will never have a key spawning in buildings or on zombies spawning around the vehicle.
 
@@ -471,7 +471,7 @@ Sets whenever this vehicle will never have a key spawning in buildings or on zom
 .. attribute:: notKillCrops
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 Sets whenever the vehicle will destroy crops it is driving on.
 
@@ -481,7 +481,7 @@ Sets whenever the vehicle will destroy crops it is driving on.
 .. attribute:: offRoadEfficiency
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``1.0``
 
@@ -493,7 +493,7 @@ Affects horsepower reduction when offroad (Higher = less horsepower reduction wh
 .. attribute:: physicsChassisShape
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` ``
 
 Defines the hitbox of the vehicle. The value should be three numbers defining the dimensions of a box:
 
@@ -515,7 +515,7 @@ When setting `useChassisPhysicsCollision <https://pz-wiki-modding.github.io/PZ-A
 .. attribute:: playerDamageProtection
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 Multiplier applied to the amount of damage the player takes when crashing in the car. A value of 1 doesn't change the damage, but a lower value reduces it and a higher value increases it.
 
@@ -525,7 +525,7 @@ Multiplier applied to the amount of damage the player takes when crashing in the
 .. attribute:: rearEndDurability
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Default: ``100``
 
@@ -537,9 +537,9 @@ It is unclear what that parameter does but as of 42.16.3, the game uses ``rearEn
 .. attribute:: rearEndHealth
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
-:Deprecated: {'description': 'While that parameter is present in vanilla scripts as of 42.16.3, it actually does nothing because it is not parsed as `rearEndHealth` but as `rearEndDurability`.', 'replacedBy': 'rearEndDurability'}
+:Deprecated: replaced_by='rearEndDurability' description='While that parameter is present in vanilla scripts as of 42.16.3, it actually does nothing because it is not parsed as `rearEndHealth` but as `rearEndDurability`.' version=None
 
 No description provided.
 
@@ -549,7 +549,7 @@ No description provided.
 .. attribute:: rollInfluence
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``0.1``
 
@@ -561,7 +561,7 @@ No description provided.
 .. attribute:: seats
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Default: ``2``
 
@@ -573,7 +573,7 @@ Sets the number of seats this vehicle can have. A seat `part <https://pz-wiki-mo
 .. attribute:: shadowExtents
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` ``
 
 No description provided.
 
@@ -583,7 +583,7 @@ No description provided.
 .. attribute:: shadowOffset
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` ``
 
 No description provided.
 
@@ -593,7 +593,7 @@ No description provided.
 .. attribute:: specialKeyRing
    :noindex:
 
-:Type: array (array of string, separator: ';')
+:Type: array of string, separator: ``;``
 
 `specialKeyRing <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/vehicle.html#vehicle-specialkeyring>`_ needs to reference a keyring item to spawn. `specialKeyRingChance <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/vehicle.html#vehicle-specialkeyringchance>`_ is used to set the chance to spawn this keyring.
 
@@ -603,7 +603,7 @@ No description provided.
 .. attribute:: specialKeyRingChance
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 See parameter :ref:`specialKeyRing <scripts-vehicle-specialkeyring>`.
 
@@ -613,7 +613,7 @@ See parameter :ref:`specialKeyRing <scripts-vehicle-specialkeyring>`.
 .. attribute:: specialLootChance
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Default: ``8``
 
@@ -625,7 +625,7 @@ No description provided.
 .. attribute:: steeringClamp
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``0.4``
 
@@ -637,7 +637,7 @@ Maximum angle you can turn the front wheels left/right
 .. attribute:: steeringIncrement
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``0.04``
 
@@ -649,7 +649,7 @@ No description provided.
 .. attribute:: stoppingMovementForce
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``1.0``
 
@@ -661,9 +661,9 @@ A drag factor applied to the vehicle at all times
 .. attribute:: storageCapacity
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
-:Is useless: True
+:Is useless: :abbr:`True (Means that the property is properly parsed but will do nothing.)`
 
 :Default: ``100``
 
@@ -675,7 +675,7 @@ No description provided.
 .. attribute:: suspensionCompression
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``4.4``
 
@@ -687,7 +687,7 @@ No description provided.
 .. attribute:: suspensionDamping
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``2.3``
 
@@ -699,7 +699,7 @@ No description provided.
 .. attribute:: suspensionRestLength
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``0.6``
 
@@ -711,7 +711,7 @@ No description provided.
 .. attribute:: suspensionStiffness
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``20.0``
 
@@ -723,7 +723,9 @@ No description provided.
 .. attribute:: template
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
+
+:Allowed duplicates: True
 
 Uses a template script data for this vehicle.
 
@@ -733,7 +735,9 @@ Uses a template script data for this vehicle.
 .. attribute:: template!
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
+
+:Allowed duplicates: True
 
 See parameter :ref:`template <scripts-vehicle-template>`.
 
@@ -803,9 +807,9 @@ No description provided.
 .. attribute:: textureMaskEnable
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
-:Is useless: True
+:Is useless: :abbr:`True (Means that the property is properly parsed but will do nothing.)`
 
 No description provided.
 
@@ -835,7 +839,7 @@ No description provided.
 .. attribute:: useChassisPhysicsCollision
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Default: ``True``
 
@@ -847,7 +851,7 @@ By default ``true`` which makes the vehicle use the `physicsChassisShape <https:
 .. attribute:: wheelFriction
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``800.0``
 
@@ -859,7 +863,7 @@ It is 1.2 to 1.9 for all vanilla vehicles and controls turning and stopping (but
 .. attribute:: zombieType
    :noindex:
 
-:Type: array (array of string, separator: ';')
+:Type: array of string, separator: ``;``
 
 Used to chose what zombie may spawn around the vehicle and is likely to have the key of the vehicle.
 

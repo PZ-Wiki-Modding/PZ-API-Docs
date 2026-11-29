@@ -38,7 +38,7 @@ Parameters
 .. attribute:: extents
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -48,7 +48,7 @@ No description provided.
 .. attribute:: offset
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -58,7 +58,7 @@ No description provided.
 .. attribute:: physicsShapeScript
    :noindex:
 
-:Type: block (block: :ref:`physicsShape <scripts-physicsshape>`, with :ref:`scripts-module`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`physicsShape <scripts-physicsshape>`, with :ref:`scripts-module`
 
 No description provided.
 
@@ -68,7 +68,7 @@ No description provided.
 .. attribute:: rotate
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

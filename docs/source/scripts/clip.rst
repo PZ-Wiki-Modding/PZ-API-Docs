@@ -48,7 +48,7 @@ Parameters
 .. attribute:: distanceMax
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 `distanceMax <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/clip.html#distanceMax>`_ and `distanceMin <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/clip.html#distanceMin>`_ respectively set the maximum and minimum distances between which the sound will gradually decrease in volume.
 
@@ -58,7 +58,7 @@ Parameters
 .. attribute:: distanceMin
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 See parameter :ref:`distanceMax <scripts-clip-distancemax>`.
 
@@ -103,7 +103,7 @@ A file can be both of file format ``.ogg`` or ``.wav``\ , but ``.ogg`` is recomm
 .. attribute:: pitch
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The pitch of the sound.
 
@@ -113,7 +113,7 @@ The pitch of the sound.
 .. attribute:: reverbFactor
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 `reverbFactor <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/clip.html#reverbFactor>`_ sets the amount of reverb applied to the sound while `reverbMaxRange <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/clip.html#reverbMaxRange>`_ sets the maximum distance at which the reverb will be applied.
 
@@ -123,7 +123,7 @@ The pitch of the sound.
 .. attribute:: reverbMaxRange
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 See parameter :ref:`reverbFactor <scripts-clip-reverbfactor>`.
 
@@ -133,7 +133,7 @@ See parameter :ref:`reverbFactor <scripts-clip-reverbfactor>`.
 .. attribute:: stopImmediate
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -143,7 +143,7 @@ No description provided.
 .. attribute:: volume
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 Adjusts the volume of the sound. Preferably your sound file should be properly normalized to a volume of 1.0.
 

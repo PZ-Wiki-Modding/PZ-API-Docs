@@ -15,7 +15,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`ROOT-TMXconfig <scripts-root-tmxconfig>`
+- ``root_TMXconfig``
 
 
 
@@ -44,6 +44,8 @@ No description provided.
    :noindex:
 
 :Type: string
+
+:Allowed duplicates: True
 
 No description provided.
 

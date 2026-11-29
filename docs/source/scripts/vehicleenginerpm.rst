@@ -76,7 +76,7 @@ Parameters
 .. attribute:: VERSION
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 Unclear what this does, preferably keep it at 1.
 

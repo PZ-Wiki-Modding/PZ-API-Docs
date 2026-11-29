@@ -1,4 +1,4 @@
-.. _scripts-root-modinfo:
+.. _scripts-root_modinfo:
 
 ROOT-ModInfo
 ============
@@ -162,6 +162,8 @@ Name of pack files that need to be loaded by the game. Notably used for `Texture
    :noindex:
 
 :Type: string
+
+:Allowed duplicates: True
 
 Image which will show up in the mod manager as the mod image. Multiple posters can be used to show multiple images, but the first one will be used as the main poster in the mod manager. The rest will be in a list of images of the mod that users can click on to view.
 

@@ -24,16 +24,16 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`ROOT-Scripts <scripts-root-scripts>`
+- ``root_scripts``
 
 This block can have the following child blocks:
 
 - :ref:`animation <scripts-animation>`
-- :ref:`animationsMesh <scripts-animationsmesh>`
+- ``animationsmesh``
 - :ref:`character_profession_definition <scripts-character_profession_definition>`
 - :ref:`character_trait_definition <scripts-character_trait_definition>`
 - :ref:`clock <scripts-clock>`
-- :ref:`craftRecipe <scripts-craftrecipe>`
+- ``craftrecipe``
 - :ref:`energy <scripts-energy>`
 - :ref:`entity <scripts-entity>`
 - :ref:`evolvedrecipe <scripts-evolvedrecipe>`
@@ -43,16 +43,16 @@ This block can have the following child blocks:
 - :ref:`item <scripts-item>`
 - :ref:`mannequin <scripts-mannequin>`
 - :ref:`model <scripts-model>`
-- :ref:`physicsHitReaction <scripts-physicshitreaction>`
-- :ref:`physicsShape <scripts-physicsshape>`
+- ``physicshitreaction``
+- ``physicsshape``
 - :ref:`ragdoll <scripts-ragdoll>`
 - :ref:`sound <scripts-sound>`
-- :ref:`soundTimeline <scripts-soundtimeline>`
+- ``soundtimeline``
 - :ref:`template <scripts-template>`
-- :ref:`timedAction <scripts-timedaction>`
+- ``timedaction``
 - :ref:`vehicle <scripts-vehicle>`
-- :ref:`vehicleEngineRPM <scripts-vehicleenginerpm>`
-- :ref:`xuiSkin <scripts-xuiskin>`
+- ``vehicleenginerpm``
+- ``xuiskin``
 
 
 

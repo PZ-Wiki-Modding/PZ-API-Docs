@@ -35,7 +35,9 @@ Parameters
 .. attribute:: animationDirectory
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
+
+:Allowed duplicates: True
 
 No description provided.
 
@@ -45,7 +47,9 @@ No description provided.
 .. attribute:: animationPrefix
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
+
+:Allowed duplicates: True
 
 No description provided.
 
@@ -55,7 +59,7 @@ No description provided.
 .. attribute:: keepMeshAnimations
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -65,7 +69,7 @@ No description provided.
 .. attribute:: meshFile
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -75,7 +79,7 @@ No description provided.
 .. attribute:: postProcess
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

@@ -3,13 +3,19 @@ if __name__ == "__main__":
 
 import json
 from pathlib import Path
-from typing import Any
+from typing import get_args
 
-from pz_scripts_data.blocks import BlockProperties, IDProperties, ParameterProperties
+from pz_scripts_data.schema import (
+    ScriptsBlocksFile, ScriptsBlock, 
+    ParameterTypeUnion, ParameterType, ArrayParameterType,
+    StringType, FloatType, BooleanType, IntegerType,
+    ScalarParameterType, BlockParameterType, ObjectParameterType,
+    BlockID, ParameterDefinition
+)
 
 from documentation import (
     Documentation, make_toc_tree,
-    DocObject, DocObjectT, 
+    DocObject,
     code_value_formatter, list_formatter, code_list_formatter,
     TOC_TITLE
 )
@@ -59,19 +65,7 @@ Root files are the base files that contain the script block and their parameters
 They are your starting point for creating your own script blocks. The pattern values are used as validators for a root file path and are partial indicators of where the root file is located in the game or mod files but the description will usually contain better detail about its expected location.
 """
 
-ITEMTYPE_PARAMETERS_PATH = PROJECT_ROOT / "external" / "pz-scripts-data" / "out" / "itemParameters.json"
-ITEMTYPE_PARAMETERS_DESCRIPTION = f"""
-Specific parameters are only available for certain `ItemType <{DOC_LINK}/scripts/item.html#scripts-item-itemtype>`_. The following lists for each ItemType will show what parameter is only saved for that specific ItemType script class (sub classes to `Item <https://demiurgequantified.github.io/ProjectZomboidJavaDocs/zombie/scripting/objects/Item.html>`_), which means using them for other classes doesn't make any sense as they will simply not be loaded in by the game.
-"""
-
-
 ## UTILITY
-
-def _load_itemtype_parameters() -> dict[str, list[str]]:
-    with open(ITEMTYPE_PARAMETERS_PATH, "r") as f:
-        data = json.load(f)
-    return data
-itemtype_parameters: dict[str, list[str]] = _load_itemtype_parameters()
 
 def _sanitize_id(block_name: str) -> str:
     """Get the documentation page name for a block."""
@@ -81,7 +75,7 @@ def _sanitize_id(block_name: str) -> str:
 def _is_block(block_name: str, source_obj: "ScriptsDocObject") -> "ScriptsDocObject | None":
     """Check if a block is a valid script block."""
     for obj in source_obj.doc.objects:
-        if obj.data.get(BlockProperties.NAME) == block_name:
+        if obj.data is not None and obj.data.get_name() == block_name:
             return obj
     return None
 
@@ -101,6 +95,16 @@ def _block_link_formatter(obj: "ScriptsDocObject", key: str, other_block_name: s
     label = _get_block_label(other_block_name)
     return make_ref_label(other_block_name, label)
 
+def _variant_link_formatter(obj: "ScriptsDocObject", key: str, variant_name: str) -> str:
+    """Format the variant as a link to its documentation."""
+    if variant_name is None:
+        return code_value_formatter(obj.name, key, "None")
+    block_name = variant_name
+    if not _is_block(block_name, obj):
+        return code_value_formatter(obj.name, key, block_name)
+    label = _get_block_label(block_name)
+    return make_ref_label(block_name, label)
+
 def _block_link_list_formatter(obj: "ScriptsDocObject", key: str, value_list: list) -> str:
     for i, v in enumerate(value_list):
         value_list[i] = _block_link_formatter(obj, key, v)
@@ -108,89 +112,149 @@ def _block_link_list_formatter(obj: "ScriptsDocObject", key: str, value_list: li
 
 def _parameter_link_list_formatter(obj: "ScriptsDocObject", key: str, value_list: list) -> str:
     for i, v in enumerate(value_list):
-        block_name = obj.data['name']
+        block_name = obj.data.get_name()
         label = _get_parameter_label(block_name, v)
         value_list[i] = make_ref_label(v, label)
     return list_formatter(obj, key, value_list)
 
 def _variant_list_formatter(obj: "ScriptsDocObject", key: str, variantOf: bool) -> str:
-    variants = obj.data.get('variants', [])
+    variants = obj.data.variants
     if not variants:
-        raise ValueError(f"Block '{obj.data['name']}' has no ID values to check for variants.")
+        raise ValueError(f"Block '{obj.data.get_name()}' has no ID values to check for variants.")
     return _block_link_list_formatter(obj, key, variants)
 
-def _type_formatter(obj: "ScriptsDocObject", key: str, type_data: dict) -> str:
+def _type_formatter(obj: "ScriptsDocObject", key: str, type_data: ParameterTypeUnion) -> str:
+    if type_data is None:
+        return "unknown"
+    if isinstance(type_data, str):
+        return type_data
+
     """Format type information from the parameter type object."""
-    main_type = type_data.get('main', 'Any')
+    main_type = type_data.main
     type_str = main_type
     
     # Add block information
-    block_info = type_data.get('block')
-    if block_info:
-        block_name = block_info.get('name', '')
-        full_type = block_info.get('fullType', False)
-        if block_name:
-            type_str += f" (block: {_block_link_formatter(obj, '', block_name)}"
+    match type_data:
+        case BlockParameterType():
+            block_info = type_data.block
+            block_name = block_info.name
+            full_type = block_info.full_type
+
+            tooltip = "Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id"
+            type_str = f":abbr:`block ({tooltip})`: {_block_link_formatter(obj, '', block_name)}"
             if full_type:
                 type_str += ", with :ref:`scripts-module`"
-            type_str += ")"
-    
-    # Add array information
-    array_info = type_data.get('array')
-    if array_info:
-        array_type = array_info.get('type', 'string')
-        separator = array_info.get('separator', ',')
-        type_str += f" (array of {array_type}, separator: '{separator}')"
-    
-    # Add object information
-    object_info = type_data.get('object')
-    if object_info:
-        key_type = object_info.get('keyType', 'string')
-        value_type = object_info.get('valueType', 'string')
-        kv_sep = object_info.get('keyValueSeparator', ':')
-        pairs_sep = object_info.get('pairsSeparator', ',')
-        type_str += f" (object: {key_type}->>{value_type}, kv: '{kv_sep}', pairs: '{pairs_sep}')"
-    
+            # type_str += ")"
+
+        case ArrayParameterType():
+            array_info = type_data.array
+            array_type = array_info.item_type
+            separator = array_info.separator
+            type_str = f"array of {array_type}, separator: ``{separator}``"
+            min_items = array_info.min_items
+            max_items = array_info.max_items
+            if min_items is not None and max_items is not None:
+                type_str += f" (min: {min_items}, max: {max_items})"
+            elif min_items is not None:
+                type_str += f" (min: {min_items})"
+            elif max_items is not None:
+                type_str += f" (max: {max_items})"
+        case ObjectParameterType():
+            object_info = type_data.object
+            key_type = object_info.key_type
+            value_type = object_info.value_type
+            kv_sep = object_info.key_value_separator
+            pairs_sep = object_info.pairs_separator
+            object_tooltip = "Key-value association typings type1->type2. For example: 'string:float' is marked as 'string->float'."
+            kv_tooltip = "Key-value separator between type1 and type2. For example: 'type1:type2', the kv separator is ':'."
+            pairs_tooltip = "Pairs separator between key-value pairs. For example: 'type1:type2;type1:type2', the pairs separator is ';'."
+            type_str += f" (:abbr:`key-value types ({object_tooltip})`: {key_type}->{value_type}, :abbr:`kv separator ({kv_tooltip})`: '{kv_sep}', :abbr:`pairs separator ({pairs_tooltip})`: '{pairs_sep}')"
+
     return type_str
 
 ## METADATA
 
+# TODO: change hardcoded keys to direct model field access to have proper typing validation
 block_metadata = Metadata({
-    "Deprecated":         Rule(access_key=BlockProperties.DEPRECATED,       default=None                                      ),
-    "Soft Override":      Rule(access_key=BlockProperties.SOFT_OVERRIDE,     default="Unknown"                                 ),
-    "Is Root":            Rule(access_key=BlockProperties.IS_ROOT,           default=None                                      ),
-    "Is Variant of":      Rule(access_key=BlockProperties.VARIANT,        default=None,      formatter=_block_link_formatter),
-    "No comma":           Rule(access_key=BlockProperties.NO_COMMA,          default=None                                      ),
-    "Root patterns":      Rule(access_key=BlockProperties.PATTERN,          default=None,      formatter=code_list_formatter  ),
+    "Deprecated":         Rule[ScriptsBlock](access_method=lambda obj: (obj.deprecated, None),    
+                                             default=None),
+    "Soft Override":      Rule[ScriptsBlock](access_method=lambda obj: (obj.soft_override, None), 
+                                             default="Unknown"),
+    "Is Root":            Rule[ScriptsBlock](access_method=lambda obj: (obj.is_root or None, None),       
+                                             default=None),
+    "Is Variant of":      Rule[ScriptsBlock](access_method=lambda obj: (obj.variant is not None and obj.variant.source or None, None), 
+                                             default=None, formatter=_variant_link_formatter),
+    "No comma":           Rule[ScriptsBlock](access_method=lambda obj: (obj.no_comma, None),      
+                                             default=None),
+    "Root patterns":      Rule[ScriptsBlock](access_method=lambda obj: (obj.pattern, None),       
+                                             default=None, formatter=code_list_formatter),
 })
 
 id_metadata = Metadata({
-    "Optional":           Rule(access_key=IDProperties.OPTIONAL,         default="False"                                     ),
-    "Can have spaces":    Rule(access_key=IDProperties.CAN_HAVE_SPACES,     default="False"                                     ),
-    "Allowed ID":         Rule(access_key=IDProperties.VALUES,           default=None,      formatter=code_list_formatter       ),
-    "Forbidden ID":       Rule(access_key=IDProperties.FORBIDDEN,        default=None,      formatter=code_list_formatter       ),
-    "No ID for parents":  Rule(access_key=IDProperties.PARENTS_WITHOUT,   default=None,      formatter=_block_link_list_formatter),
+    "Optional":           Rule[BlockID](access_method=lambda obj: (obj.optional, None),        
+                                        default="False"),
+    "Can have spaces":    Rule[BlockID](access_method=lambda obj: (obj.can_have_space, None),  
+                                        default="False"),
+    "Allowed ID":         Rule[BlockID](access_method=lambda obj: (obj.values, None),          
+                                        default=None, formatter=code_list_formatter),
+    "Forbidden ID":       Rule[BlockID](access_method=lambda obj: (obj.forbidden, None),       
+                                        default=None, formatter=code_list_formatter),
+    "No ID for parents":  Rule[BlockID](access_method=lambda obj: (obj.parents_without, None), 
+                                        default=None, formatter=_block_link_list_formatter),
 })
 
+def _parameter_type_access(obj: ParameterDefinition) -> tuple[ParameterTypeUnion | None, str | None]:
+    data_type = obj.data_type
+    if data_type is None:
+        return None, "Not yet documented."
+    tooltip = None
+    match data_type:
+        # case BlockParameterType():
+        #     tooltip = "Links to another script block."
+        case ScalarParameterType():
+            main = data_type.main
+            t_bool: str = get_args(BooleanType)[0]
+            t_float: str = get_args(FloatType)[0]
+            t_int: str = get_args(IntegerType)[0]
+            if main == t_bool:
+                tooltip = "Specifies a boolean value ('true' or 'false') which is case-insensitive."
+            elif main == t_float:
+                tooltip = "Specifies a decimal number."
+            elif main == t_int:
+                tooltip = "Specifies an integer value."
+
+    return data_type, tooltip
+
 parameter_metadata = Metadata({
-    "Type":               Rule(access_key=ParameterProperties.TYPE,             default="Unknown", formatter=_type_formatter               ),
-    "Deprecated":         Rule(access_key=ParameterProperties.DEPRECATED,       default=None                                               ),
-    "Is useless":         Rule(access_key=ParameterProperties.IS_USELESS,        default=None                                               ),
-    "Required":           Rule(access_key=ParameterProperties.REQUIRED,         default=None                                               ),
-    "Allowed duplicates": Rule(access_key=ParameterProperties.ALLOW_DUPLICATES,  default=None                                               ),
-    "Can be empty":       Rule(access_key=ParameterProperties.CAN_BE_EMPTY,       default=None                                               ),
-    "Default":            Rule(access_key=ParameterProperties.DEFAULT,          default=None,      formatter=code_value_formatter          ),
-    "Minimum":            Rule(access_key=ParameterProperties.MINIMUM,          default=None,      formatter=code_value_formatter          ),
-    "Maximum":            Rule(access_key=ParameterProperties.MAXIMUM,          default=None,      formatter=code_value_formatter          ),
-    "Allowed values":     Rule(access_key=ParameterProperties.VALUES,           default=None,      formatter=code_list_formatter           ),
-    "Incompatible with":  Rule(access_key=ParameterProperties.INCOMPATIBLE_WITH, default=None,      formatter=_parameter_link_list_formatter),
+    "Type":               Rule[ParameterDefinition](access_method=_parameter_type_access,
+                                                    default="Unknown", formatter=_type_formatter),
+    "Deprecated":         Rule[ParameterDefinition](access_method=lambda obj: (obj.deprecated, None),         
+                                                    default=None),
+    "Is useless":         Rule[ParameterDefinition](access_method=lambda obj: (obj.is_useless or None, None), 
+                                                    default=None, static_tooltip="Means that the property is properly parsed but will do nothing."),
+    "Required":           Rule[ParameterDefinition](access_method=lambda obj: (obj.required, None),           
+                                                    default=None),
+    "Allowed duplicates": Rule[ParameterDefinition](access_method=lambda obj: (obj.allowed_duplicate, None),  
+                                                    default=None),
+    "Can be empty":       Rule[ParameterDefinition](access_method=lambda obj: (obj.can_be_empty, None),       
+                                                    default=None),
+    "Default":            Rule[ParameterDefinition](access_method=lambda obj: (obj.default_value, None),      
+                                                    default=None, formatter=code_value_formatter),
+    "Minimum":            Rule[ParameterDefinition](access_method=lambda obj: (obj.minimum, None),            
+                                                    default=None, formatter=code_value_formatter),
+    "Maximum":            Rule[ParameterDefinition](access_method=lambda obj: (obj.maximum, None),            
+                                                    default=None, formatter=code_value_formatter),
+    "Allowed values":     Rule[ParameterDefinition](access_method=lambda obj: (obj.values, None),             
+                                                    default=None, formatter=code_list_formatter),
+    "Incompatible with":  Rule[ParameterDefinition](access_method=lambda obj: (obj.incompatible_with, None),  
+                                                    default=None, formatter=_parameter_link_list_formatter),
 })
 
 ## MAIN SUBCLASS
 
 class ScriptsDocObject(DocObject):
     doc: 'ScriptsDocumentation'
-    data: dict
+    data: ScriptsBlock
     headerMetadata = block_metadata
 
     # def sanitize_id(self, name: str) -> str:
@@ -200,8 +264,30 @@ class ScriptsDocObject(DocObject):
     #     #     return id.replace('root-', '')
     #     return id
 
+    def __init__(self, object_type: str, object_data: ScriptsBlock, doc: 'ScriptsDocumentation', source_data: ScriptsBlocksFile) -> None:
+        self.name = object_type
+        #FIXME: this is not stable across changes to object_type, use manifest of some sort ?
+        self.data = object_data
+        self.doc = doc
+        self.source_data = source_data
+        self.id = self.sanitize_id(object_type)
+
     def get_name(self) -> str:
-        return self.data[BlockProperties.NAME]
+        return self.data.get_name()
+
+    def get_header(self) -> str:
+        """Retrieve the header for a specific object's documentation. This should be a RST header with the object's title and description."""
+        description = self.data.description
+        if description is None or not description.strip():
+            description = "No description provided."
+        sanitized_description = sanitize_description(description)
+        label = self.get_label()
+        name = self.get_name()
+        header = Headers.SECTION.make(name, label = label)
+        if self.headerMetadata is not None:
+            header += self.headerMetadata.generate(self, self.data) + "\n\n"
+        header += sanitized_description
+        return header
 
     def get_object_path(self) -> Path:
         """Retrieve the output path for a specific object's documentation."""
@@ -209,19 +295,20 @@ class ScriptsDocObject(DocObject):
         object_out_dir = self.doc.toc_path.parent / self.doc.toc_path.stem
         id = self.id
 
-        isRoot = self.data.get(BlockProperties.IS_ROOT, None)
-        variantOf = self.data.get(BlockProperties.VARIANT, None)
-        if isRoot is not None:
+        isRoot = self.data.is_root
+        variant = self.data.variant
+        if isRoot:
             object_out_dir = object_out_dir / 'root_files'
             id = id.replace('root-', '')
-        elif variantOf is not None:
+        elif variant is not None:
             variant_out_path = None
+            source = variant.source
             for object in self.doc.objects:
-                if object.data.get(BlockProperties.NAME) == variantOf:
+                if object.data is not None and object.data.get_name() == source:
                     variant_out_path = object.get_object_path()
                     break
             if variant_out_path is None:
-                raise ValueError(f"Variant parent block '{variantOf}' not found for block '{self.data[BlockProperties.NAME]}'.")
+                raise ValueError(f"Variant parent block '{source}' not found for block '{self.data.get_name()}'.")
             # remove .rst from variant_out_path
             object_out_dir = variant_out_path.parent / variant_out_path.stem
         return object_out_dir / f"{id}.rst"
@@ -231,13 +318,13 @@ class ScriptsDocObject(DocObject):
 
         # init
         content = "\n"
-        name = self.data[BlockProperties.NAME]
-        isRoot = self.data.get(BlockProperties.IS_ROOT, False)
+        name = self.data.get_name()
+        isRoot = self.data.is_root
 
         # make hierarchy section
-        parent_blocks: list[str] = self.data.get(BlockProperties.PARENTS, []).copy()
-        children_blocks: list[str] = self.data.get(BlockProperties.CHILDREN, []).copy()
-        needsChildren: list[str] | None = self.data.get(BlockProperties.NEEDS_CHILDREN, None)
+        parent_blocks: list[str] = self.data.parents.copy()
+        children_blocks: list[str] = self.data.children.copy()
+        needsChildren: list[str] | None = self.data.needs_children
         if parent_blocks or children_blocks:
             content += Headers.SUBSECTION.make("Hierarchy")
 
@@ -271,7 +358,7 @@ class ScriptsDocObject(DocObject):
         # make ID section
         if isRoot == False:
             content += Headers.SUBSECTION.make("ID")
-            id_data = self.data.get(BlockProperties.ID, None)
+            id_data = self.data.block_id
             if id_data is None:
                 content += "This block should have no ID.\n\n\n"
             else:
@@ -279,39 +366,44 @@ class ScriptsDocObject(DocObject):
                 content += id_metadata.generate(self, id_data) + "\n\n\n"
 
         # make variants section
-        variants = self.data.get(BlockProperties.VARIANTS, [])
+        variants = self.data.variants
         if variants:
             content += Headers.SUBSECTION.make("Variants")
             content += "This block has variants, that is blocks that will have different behavior from this block under certain conditions.\n\n"
-            content += Documentation.make_toc_tree(self.doc, [], toc_depth=3, glob=f"{name}/*", title=None)
+            content += self.doc.make_toc_tree([], toc_depth=3, glob=f"{name}/*", title=None)
             content += "\n\n"
 
-        # generate specific ItemType list for item block
-        if self.data[BlockProperties.NAME] == "item":
-            content += Headers.SUBSECTION.make("ItemType parameters")
-            content += ITEMTYPE_PARAMETERS_DESCRIPTION.strip()
-            content += "\n\n"
+        # # generate specific ItemType list for item block
+        # if self.data.get_name() == "item":
+        #     content += Headers.SUBSECTION.make("ItemType parameters")
+        #     content += ITEMTYPE_PARAMETERS_DESCRIPTION.strip()
+        #     content += "\n\n"
 
-            for itemtype, parameters in self.doc.itemtype_parameters_data.items():
-                if parameters:
-                    content += Headers.SUBSUBSECTION.make(itemtype)
-                    for parameter in parameters:
-                        label = _get_parameter_label(name, parameter)
-                        content += f"- {make_ref_label(parameter, label)}\n"
-                    content += "\n"
-            content += "\n\n"
+        #     for itemtype, parameters in self.doc.itemtype_parameters_data.items():
+        #         if parameters:
+        #             content += Headers.SUBSUBSECTION.make(itemtype)
+        #             for parameter in parameters:
+        #                 label = _get_parameter_label(name, parameter)
+        #                 content += f"- {make_ref_label(parameter, label)}\n"
+        #             content += "\n"
+        #     content += "\n\n"
 
         # generate parameter section
-        parameters = self.data.get(BlockProperties.PARAMETERS, {})
+        parameters = self.data.parameters
         content += Headers.SUBSECTION.make("Parameters")
         if not parameters:
             content += "This block has no parameters.\n\n"
         else:
             for parameter in parameters.values():
+                if parameter.is_from_variant:
+                    continue
+
                 # retrieve ref description source or use provided description
-                ref_description = parameter.get(ParameterProperties.REF_DESC, None)
+                ref_description = parameter.ref_desc
                 if ref_description is None:
-                    description = parameter.get(ParameterProperties.DESCRIPTION, "No description provided.")
+                    description = parameter.description
+                    if description is None:
+                        description = "No description provided."
                 else:
                     block_name, parameter_name = ref_description.split("/")
                     ref_label = _get_parameter_label(block_name, parameter_name)
@@ -320,14 +412,14 @@ class ScriptsDocObject(DocObject):
 
 
                 # make parameter subsection
-                parameter_name = parameter[ParameterProperties.NAME]
+                parameter_name = parameter.name
                 label = _get_parameter_label(name, parameter_name)
                 # content += Headers.SUBSUBSECTION.make(parameter_name, label)
                 content += Attribute.make(parameter_name, label)
                 content += parameter_metadata.generate(self, parameter) + "\n\n"
                 content += sanitized_description + "\n\n"
 
-                seeAlso = parameter.get(ParameterProperties.SEE_ALSO, None)
+                seeAlso = parameter.see_also
                 if seeAlso is not None:
                     content += "See also:\n\n"
                     for other_parameter in seeAlso:
@@ -349,6 +441,14 @@ class ScriptsDocObject(DocObject):
 
 
 class RootsDocPage(ScriptsDocObject):
+    def __init__(self, object_type: str, doc: 'ScriptsDocumentation', source_data: ScriptsBlocksFile) -> None:
+        self.name = object_type
+        #FIXME: this is not stable across changes to object_type, use manifest of some sort ?
+        self.data: None = None # pyright: ignore[reportIncompatibleVariableOverride]
+        self.doc = doc
+        self.source_data = source_data
+        self.id = self.sanitize_id(object_type)
+
     def get_object_path(self) -> Path:
         """Retrieve the output path for a specific object's documentation."""
         # default output path is the toc path directory with the toc path's stem
@@ -382,9 +482,8 @@ class ScriptsDocumentation(Documentation[ScriptsDocObject]):
     roots_data_path = PROJECT_ROOT / "external" / "pz-scripts-data" / "out" / "roots.json"
     itemtype_data_path = PROJECT_ROOT / "external" / "pz-scripts-data" / "out" / "itemParameters.json"
 
-    data: dict[str, dict[str, Any]] = {}
-    roots_data: dict[str, dict[str, Any]] = {}
-    itemtype_parameters_data: dict[str, list[str]] = itemtype_parameters
+    data: ScriptsBlocksFile
+    roots_data: ScriptsBlocksFile
 
     docObject = ScriptsDocObject
     objects: list[ScriptsDocObject|RootsDocPage] = []
@@ -395,18 +494,19 @@ class ScriptsDocumentation(Documentation[ScriptsDocObject]):
 
     def preload_data(self) -> None:
         """Preload the script blocks data from the JSON file."""
-        super().preload_data() # load scripts blocks data
+        # load scripts blocks data
+        assert self.data_path.exists(), f"Data path does not exist: {self.data_path}"
+        with open(self.data_path, "r") as f:
+            self.data = ScriptsBlocksFile.model_validate(json.load(f)) # pyright: ignore[reportIncompatibleVariableOverride]
 
         # load other data files
         with open(self.roots_data_path, "r") as f:
-            self.roots_data = json.load(f)
-        with open(self.itemtype_data_path, "r") as f:
-            self.itemtype_parameters_data = json.load(f)
+            self.roots_data = ScriptsBlocksFile.model_validate(json.load(f))
 
     def prepare_data(self) -> None:
         """Prepare the script blocks data for documentation generation."""
         # add the root files documentation page first
-        self.objects.append(RootsDocPage("root_files", {}, self, self.roots_data))
+        self.objects.append(RootsDocPage("root_files", self, self.roots_data))
 
         # then add roots data
         for root_name, root_data in self.roots_data.items():
@@ -414,14 +514,18 @@ class ScriptsDocumentation(Documentation[ScriptsDocObject]):
             self.objects.append(root_obj)
 
         # add scripts blocks data
-        super().prepare_data()
+        # super().prepare_data()
+        for object_type, object_data in self.data.items():
+            obj = self.docObject(object_type, object_data, self, self.data)
+            self.objects.append(obj)
+
 
     def pre_toc(self) -> None:
         """Prepare the table of contents (TOC) elements."""
         for obj in self.objects:
             if (isinstance(obj, RootsDocPage) 
-                or obj.data.get(BlockProperties.IS_ROOT, False)
-                or obj.data.get(BlockProperties.VARIANT, None) is not None):
+                or obj.data.is_root
+                or obj.data.variant is not None):
                 continue
 
             # get the relative path of the script file to the toc path's parent

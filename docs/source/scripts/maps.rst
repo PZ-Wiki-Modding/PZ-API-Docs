@@ -13,7 +13,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`ROOT-Default <scripts-root-default>`
+- ``root_Default``
 
 
 

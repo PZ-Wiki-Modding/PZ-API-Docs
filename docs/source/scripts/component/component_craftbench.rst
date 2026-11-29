@@ -1,4 +1,4 @@
-.. _scripts-component-craftbench:
+.. _scripts-component_craftbench:
 
 component CraftBench
 ====================
@@ -22,7 +22,13 @@ This block can be a child of the following blocks:
 ID
 --
 
-This block should have no ID.
+This block can have an ID.
+
+:Optional: False
+
+:Can have spaces: False
+
+:Allowed ID:    ``ContextMenuConfig`` | ``CraftBenchSounds`` | ``CraftBench`` | ``CraftRecipe`` | ``DryingCraftLogic`` | ``Durability`` | ``FluidContainer`` | ``Resources`` | ``SpriteConfig`` | ``SpriteOverlayConfig`` | ``UiConfig`` | ``WallCoveringConfig``
 
 
 Parameters
@@ -33,7 +39,7 @@ Parameters
 .. attribute:: Recipes
    :noindex:
 
-:Type: array (array of string, separator: ';')
+:Type: array of string, separator: ``;``
 
 The tag name for this crafting bench to be used in the `tags <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/craftrecipe.html#tags>`_ parameter of a `craftRecipe <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/craftrecipe.html>`_ script.
 

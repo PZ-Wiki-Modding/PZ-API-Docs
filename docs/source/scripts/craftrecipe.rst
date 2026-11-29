@@ -128,9 +128,9 @@ This block requires these following children to be valid:
 - :ref:`inputs <scripts-inputs>`
 This block can have the following child blocks:
 
-- :ref:`itemMapper <scripts-itemmapper>`
+- ``itemmapper``
 - :ref:`outputs <scripts-outputs>`
-- :ref:`overlayMapper <scripts-overlaymapper>`
+- ``overlaymapper``
 
 
 
@@ -152,7 +152,7 @@ Parameters
 .. attribute:: AllowBatchCraft
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Default: ``True``
 
@@ -166,7 +166,7 @@ The AllowBatchCraft parameter is used to allow the recipe to be crafted in batch
 
 :Type: string
 
-:Is useless: True
+:Is useless: :abbr:`True (Means that the property is properly parsed but will do nothing.)`
 
 No description provided.
 
@@ -176,7 +176,7 @@ No description provided.
 .. attribute:: AutoLearnAll
    :noindex:
 
-:Type: object (object: string->>integer, kv: ':', pairs: ';')
+:Type: object (:abbr:`key-value types (Key-value association typings type1->type2. For example: 'string:float' is marked as 'string->float'.)`: string->integer, :abbr:`kv separator (Key-value separator between type1 and type2. For example: 'type1:type2', the kv separator is ':'.)`: ':', :abbr:`pairs separator (Pairs separator between key-value pairs. For example: 'type1:type2;type1:type2', the pairs separator is ';'.)`: ';')
 
 The `AutoLearnAll <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/craftrecipe.html#autolearnall>`_ parameter specifies that all the provided skills and their associated level need to be reached to automatically learn the recipe. On the other hand, `AutoLearnAny <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/craftrecipe.html#autolearnany>`_ specifies that at least one of the skills and its associated level need to be reached to automatically learn the recipe. Both can also be used together.
 
@@ -204,7 +204,7 @@ For example:
 .. attribute:: AutoLearnAny
    :noindex:
 
-:Type: object (object: string->>integer, kv: ':', pairs: ';')
+:Type: object (:abbr:`key-value types (Key-value association typings type1->type2. For example: 'string:float' is marked as 'string->float'.)`: string->integer, :abbr:`kv separator (Key-value separator between type1 and type2. For example: 'type1:type2', the kv separator is ':'.)`: ':', :abbr:`pairs separator (Pairs separator between key-value pairs. For example: 'type1:type2;type1:type2', the pairs separator is ';'.)`: ';')
 
 See parameter :ref:`AutoLearnAll <scripts-craftrecipe-autolearnall>`.
 
@@ -214,7 +214,7 @@ See parameter :ref:`AutoLearnAll <scripts-craftrecipe-autolearnall>`.
 .. attribute:: CanWalk
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Default: ``False``
 
@@ -262,7 +262,7 @@ This seems to be used only once in the vanilla recipes with the entry ``Icon = I
 .. attribute:: MetaRecipe
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 A meta recipe is used to link two recipes so that if the meta recipe is known then this recipe will be known. The opposite however is not true, if the main recipe is known the meta recipe is not automatically known.
 
@@ -288,7 +288,7 @@ In this example below, the recipe ``MyRecipe1`` will be known if the recipe ``My
 .. attribute:: NeedToBeLearn
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Whether the recipe needs to be learned before it can be crafted.
 
@@ -318,7 +318,7 @@ Various callback functions can be added to a recipe to trigger at specific momen
 * `OnFailed <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/craftrecipe.html#onfailed>`_ is called when the crafting recipe fails or is canceled.
 * `OnUpdate <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/craftrecipe.html#onupdate>`_ is called every tick while the recipe is being crafted.
 
-The callback needs to be a Lua function defined as a `global function <https://pzwiki.net/wiki/Lua_(language>`_\ #Local_and_global), which can also be stored in a global table. The vanilla game OnCreate's are stored in the `Java <https://pzwiki.net/wiki/Java>`_.
+The callback needs to be a Lua function defined as a `global function <https://pzwiki.net/wiki/Lua_(language)#Local_and_global>`_\ , which can also be stored in a global table. The vanilla game OnCreate's are stored in the `Java <https://pzwiki.net/wiki/Java>`_.
 
 For example, for `OnCreate <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/craftrecipe.html#oncreate>`_ you should have the following structure:
 
@@ -380,7 +380,7 @@ See parameter :ref:`OnCreate <scripts-craftrecipe-oncreate>`.
 .. attribute:: overlayStyle
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -390,7 +390,7 @@ No description provided.
 .. attribute:: recipeGroup
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -400,7 +400,7 @@ No description provided.
 .. attribute:: ResearchAll
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 See parameter :ref:`ResearchSkillLevel <scripts-craftrecipe-researchskilllevel>`.
 
@@ -410,7 +410,7 @@ See parameter :ref:`ResearchSkillLevel <scripts-craftrecipe-researchskilllevel>`
 .. attribute:: ResearchAny
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 See parameter :ref:`ResearchSkillLevel <scripts-craftrecipe-researchskilllevel>`.
 
@@ -420,7 +420,7 @@ See parameter :ref:`ResearchSkillLevel <scripts-craftrecipe-researchskilllevel>`
 .. attribute:: ResearchSkillLevel
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Default: ``-1``
 
@@ -434,7 +434,7 @@ See parameter :ref:`ResearchSkillLevel <scripts-craftrecipe-researchskilllevel>`
 .. attribute:: SkillRequired
    :noindex:
 
-:Type: object (object: string->>integer, kv: ':', pairs: ';')
+:Type: object (:abbr:`key-value types (Key-value association typings type1->type2. For example: 'string:float' is marked as 'string->float'.)`: string->integer, :abbr:`kv separator (Key-value separator between type1 and type2. For example: 'type1:type2', the kv separator is ':'.)`: ':', :abbr:`pairs separator (Pairs separator between key-value pairs. For example: 'type1:type2;type1:type2', the pairs separator is ';'.)`: ';')
 
 Specifies the skill level required to perform this crafting action. It should be formatted this way:
 
@@ -460,7 +460,7 @@ For example:
 .. attribute:: tags
    :noindex:
 
-:Type: array (array of string, separator: ';')
+:Type: array of string, separator: ``;``
 
 :Required: True
 
@@ -490,7 +490,7 @@ You can find a list of tags available on the `wiki <https://pzwiki.net/wiki/Craf
 .. attribute:: time
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Default: ``50``
 
@@ -502,7 +502,7 @@ The time it takes to craft the item, not using a specific unit of time so refer 
 .. attribute:: timedAction
    :noindex:
 
-:Type: block (block: :ref:`timedAction <scripts-timedaction>`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`timedAction <scripts-timedaction>`, with :ref:`scripts-module`
 
 Refers to a timed action script block to trigger during the crafting process, for animations and/or sounds but also the calories burned and body heat generation.
 
@@ -534,7 +534,7 @@ And in the translation file:
 .. attribute:: xpAward
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Specifies the experience points awarded for crafting this item. The parameter should be formatted this way:
 

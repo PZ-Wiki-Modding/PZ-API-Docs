@@ -1,4 +1,4 @@
-.. _scripts-root-tilegeometry:
+.. _scripts-root_tilegeometry:
 
 ROOT-TileGeometry
 =================
@@ -17,7 +17,7 @@ Hierarchy
 
 This block can have the following child blocks:
 
-- :ref:`tileGeometry <scripts-tilegeometry>`
+- ``tilegeometry``
 
 
 

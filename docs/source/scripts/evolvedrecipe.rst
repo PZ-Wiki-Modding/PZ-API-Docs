@@ -59,7 +59,7 @@ Parameters
 .. attribute:: AddIngredientIfCooked
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 Whenever ingredients can be added even after the item has been cooked.
 
@@ -69,7 +69,7 @@ Whenever ingredients can be added even after the item has been cooked.
 .. attribute:: AddIngredientSound
    :noindex:
 
-:Type: block (block: :ref:`sound <scripts-sound>`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`sound <scripts-sound>`, with :ref:`scripts-module`
 
 :Default: ``AddItemInBeverage``
 
@@ -83,7 +83,7 @@ If set to ``AddItemInBeverage``\ , when the `ingredient <https://pz-wiki-modding
 .. attribute:: BaseItem
    :noindex:
 
-:Type: block (block: :ref:`item <scripts-item>`, with :ref:`scripts-module`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`item <scripts-item>`, with :ref:`scripts-module`
 
 The `item <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/item.html>`_ which will serve as the base for this recipe, that is the item which will be combined with the ingredients to create the `ResultItem <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/evolvedrecipe.html#resultitem>`_.
 
@@ -93,7 +93,7 @@ The `item <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/item.html>`_ wh
 .. attribute:: CanAddSpicesEmpty
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 If true, the `spices <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/item.html#item-spice>`_ can be added to the `BaseItem <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/evolvedrecipe.html#baseitem>`_ directly without any ingredients yet added.
 
@@ -103,7 +103,7 @@ If true, the `spices <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/item
 .. attribute:: Cookable
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Allowed values:    ``true``
 
@@ -115,7 +115,7 @@ If this parameter is present, the `ResultItem <https://pz-wiki-modding.github.io
 .. attribute:: MaxItems
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Minimum: ``1``
 
@@ -127,7 +127,7 @@ The maximum number of ingredients which will be used in this recipe. Unique `spi
 .. attribute:: MinimumWater
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``0.0``
 
@@ -149,7 +149,7 @@ The translation key for the name of this recipe which will be retrieved from the
 .. attribute:: ResultItem
    :noindex:
 
-:Type: block (block: :ref:`item <scripts-item>`, with :ref:`scripts-module`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`item <scripts-item>`, with :ref:`scripts-module`
 
 No description provided.
 

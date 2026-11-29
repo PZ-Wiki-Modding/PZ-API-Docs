@@ -1,4 +1,4 @@
-.. _scripts-root-blends:
+.. _scripts-root_blends:
 
 ROOT-Blends
 ===========
@@ -31,7 +31,7 @@ Parameters
 .. attribute:: name
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

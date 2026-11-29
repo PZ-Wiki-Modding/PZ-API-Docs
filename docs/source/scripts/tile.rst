@@ -17,10 +17,10 @@ This block can be a child of the following blocks:
 
 This block can have the following child blocks:
 
-- :ref:`Properties <scripts-properties>`
 - :ref:`box <scripts-box>`
 - :ref:`cylinder <scripts-cylinder>`
 - :ref:`polygon <scripts-polygon>`
+- ``properties``
 
 
 
@@ -38,7 +38,7 @@ Parameters
 .. attribute:: animation
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -48,7 +48,7 @@ No description provided.
 .. attribute:: animationTime
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -58,7 +58,7 @@ No description provided.
 .. attribute:: IsProfessionTrait
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -68,7 +68,7 @@ No description provided.
 .. attribute:: modelScript
    :noindex:
 
-:Type: block (block: :ref:`model <scripts-model>`, with :ref:`scripts-module`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`model <scripts-model>`, with :ref:`scripts-module`
 
 No description provided.
 
@@ -78,7 +78,7 @@ No description provided.
 .. attribute:: rotate
    :noindex:
 
-:Type: array (array of integer, separator: ' ')
+:Type: array of integer, separator: `` `` (min: 3, max: 3)
 
 No description provided.
 
@@ -88,7 +88,7 @@ No description provided.
 .. attribute:: runtime
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -98,7 +98,7 @@ No description provided.
 .. attribute:: scale
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` ``
 
 No description provided.
 
@@ -108,7 +108,7 @@ No description provided.
 .. attribute:: translate
    :noindex:
 
-:Type: array (array of integer, separator: ' ')
+:Type: array of integer, separator: `` `` (min: 3, max: 3)
 
 No description provided.
 
@@ -118,7 +118,7 @@ No description provided.
 .. attribute:: xy
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 The position of the tile in the tileset.
 

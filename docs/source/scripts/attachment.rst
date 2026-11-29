@@ -37,7 +37,7 @@ For example:
        }
    }
 
-For a full list of attachment points, see the `attachment <https://pzwiki.net/wiki/Attachment_(scripts>`_\ #Attachment_Points) page on the PZ Wiki.
+For a full list of attachment points, see the `attachment <https://pzwiki.net/wiki/Attachment_(scripts)#Attachment_Points>`_ page on the PZ Wiki.
 
 
 Hierarchy
@@ -69,7 +69,7 @@ Parameters
 .. attribute:: bone
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 The name of the bone to which the model is attached to.
 
@@ -83,7 +83,7 @@ The name of the bone to which the model is attached to.
 .. attribute:: offset
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` `` (min: 3, max: 3)
 
 The position offset of the model relative to the bone. This is a vector in the format ``x y z``. ``zedscripts
 offset = -0.0300 -0.1020 0.1210,``
@@ -94,7 +94,7 @@ offset = -0.0300 -0.1020 0.1210,``
 .. attribute:: rotate
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` `` (min: 3, max: 3)
 
 The rotation of the model relative to the bone. This is a vector in the format ``x y z``. The values are degrees.
 
@@ -108,7 +108,7 @@ The rotation of the model relative to the bone. This is a vector in the format `
 .. attribute:: scale
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The scale multiplier applied to the model attached to this attachment point.
 
@@ -122,7 +122,7 @@ The scale multiplier applied to the model attached to this attachment point.
 .. attribute:: zoffset
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

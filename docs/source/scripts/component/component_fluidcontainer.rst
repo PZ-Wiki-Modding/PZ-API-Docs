@@ -1,4 +1,4 @@
-.. _scripts-component-fluidcontainer:
+.. _scripts-component_fluidcontainer:
 
 component FluidContainer
 ========================
@@ -20,7 +20,7 @@ This block can be a child of the following blocks:
 
 This block can have the following child blocks:
 
-- :ref:`Fluids <scripts-fluids>`
+- ``fluids``
 - :ref:`whitelist <scripts-whitelist>`
 
 
@@ -28,7 +28,13 @@ This block can have the following child blocks:
 ID
 --
 
-This block should have no ID.
+This block can have an ID.
+
+:Optional: False
+
+:Can have spaces: False
+
+:Allowed ID:    ``ContextMenuConfig`` | ``CraftBenchSounds`` | ``CraftBench`` | ``CraftRecipe`` | ``DryingCraftLogic`` | ``Durability`` | ``FluidContainer`` | ``Resources`` | ``SpriteConfig`` | ``SpriteOverlayConfig`` | ``UiConfig`` | ``WallCoveringConfig``
 
 
 Parameters
@@ -39,7 +45,7 @@ Parameters
 .. attribute:: Capacity
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``1.0``
 
@@ -75,7 +81,7 @@ Refers to a `sound block <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/
 .. attribute:: FillsWithCleanWater
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Default: ``False``
 
@@ -87,7 +93,7 @@ When set to true, the container will fill with clean water instead of tainted wa
 .. attribute:: HiddenAmount
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Default: ``False``
 
@@ -99,7 +105,7 @@ When true, will hide the fluid quantity from the UI.
 .. attribute:: InitialPercent
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Incompatible with:    :ref:`InitialPercentMax <scripts-component-fluidcontainer-initialpercentmax>` | :ref:`InitialPercentMin <scripts-component-fluidcontainer-initialpercentmin>`
 
@@ -111,7 +117,7 @@ No description provided.
 .. attribute:: InitialPercentMax
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``1.0``
 
@@ -125,7 +131,7 @@ The minimum amount of fluid which will appear in this container.
 .. attribute:: InitialPercentMin
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``0.0``
 
@@ -139,7 +145,7 @@ The maximum amount of fluid which will appear in this container.
 .. attribute:: InputLocked
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Default: ``False``
 
@@ -151,7 +157,7 @@ Unused.
 .. attribute:: Opened
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Default: ``True``
 
@@ -163,7 +169,7 @@ Unused.
 .. attribute:: PickRandomFluid
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Default: ``False``
 
@@ -175,7 +181,7 @@ When set to true, the container will pick one of the available fluids in the `Fl
 .. attribute:: RainFactor
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``0.0``
 

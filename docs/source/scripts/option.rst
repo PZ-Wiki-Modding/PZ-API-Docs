@@ -13,7 +13,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`ROOT-SandboxOptions <scripts-root-sandboxoptions>`
+- ``root_SandboxOptions``
 
 
 
@@ -35,7 +35,7 @@ Parameters
 .. attribute:: default
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 The default value of the option. The type of the value must match the type of the option.
 
@@ -45,7 +45,7 @@ The default value of the option. The type of the value must match the type of th
 .. attribute:: max
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The maximum value the option can have. Only for integer and double types.
 
@@ -55,7 +55,7 @@ The maximum value the option can have. Only for integer and double types.
 .. attribute:: min
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The minimum value the option can have. Only for integer and double types.
 

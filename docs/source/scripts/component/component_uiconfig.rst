@@ -1,4 +1,4 @@
-.. _scripts-component-uiconfig:
+.. _scripts-component_uiconfig:
 
 component UiConfig
 ==================
@@ -22,7 +22,13 @@ This block can be a child of the following blocks:
 ID
 --
 
-This block should have no ID.
+This block can have an ID.
+
+:Optional: False
+
+:Can have spaces: False
+
+:Allowed ID:    ``ContextMenuConfig`` | ``CraftBenchSounds`` | ``CraftBench`` | ``CraftRecipe`` | ``DryingCraftLogic`` | ``Durability`` | ``FluidContainer`` | ``Resources`` | ``SpriteConfig`` | ``SpriteOverlayConfig`` | ``UiConfig`` | ``WallCoveringConfig``
 
 
 Parameters
@@ -33,7 +39,7 @@ Parameters
 .. attribute:: entityStyle
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -43,7 +49,7 @@ No description provided.
 .. attribute:: uiEnabled
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -53,7 +59,7 @@ No description provided.
 .. attribute:: xuiSkin
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

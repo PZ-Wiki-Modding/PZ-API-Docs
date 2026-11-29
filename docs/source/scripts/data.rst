@@ -31,7 +31,7 @@ Parameters
 .. attribute:: afterGearChange
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``0.0``
 
@@ -43,7 +43,7 @@ No description provided.
 .. attribute:: gearChange
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 :Default: ``0.0``
 

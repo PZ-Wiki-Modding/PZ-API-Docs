@@ -32,7 +32,7 @@ Parameters
 .. attribute:: texture
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

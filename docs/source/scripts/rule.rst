@@ -28,7 +28,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`ROOT-Rules <scripts-root-rules>`
+- ``root_Rules``
 
 
 
@@ -46,7 +46,7 @@ Parameters
 .. attribute:: bitmap
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 A value of ``1`` will have this rule used for the vegetation image, while a value of ``0`` will have it used for the main tiles image. Trees will for example use ``1`` while ground tiles will use ``0``.
 
@@ -56,7 +56,7 @@ A value of ``1`` will have this rule used for the vegetation image, while a valu
 .. attribute:: color
    :noindex:
 
-:Type: array (array of integer, separator: ' ')
+:Type: array of integer, separator: `` ``
 
 The RGB color to replace with the tiles in the ``tiles`` parameter. This is the color you painted in your image file to associate to this rule.
 
@@ -86,7 +86,7 @@ The layer to apply the tiles on.
 .. attribute:: tiles
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 A list of tiles to apply randomly for this color. You can also use an alias block here to reference a list of tiles.
 

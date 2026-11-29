@@ -1,4 +1,4 @@
-.. _scripts-_component_block:
+.. _scripts-componentblock:
 
 _COMPONENT_BLOCK
 ================
@@ -43,7 +43,7 @@ No description provided.
 .. attribute:: Enabled
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 No description provided.
 
@@ -63,7 +63,7 @@ No description provided.
 .. attribute:: ListOrderZ
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 No description provided.
 

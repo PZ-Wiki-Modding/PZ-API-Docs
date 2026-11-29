@@ -1,4 +1,4 @@
-.. _scripts-component-spriteconfig:
+.. _scripts-component_spriteconfig:
 
 component SpriteConfig
 ======================
@@ -25,7 +25,13 @@ This block requires these following children to be valid:
 ID
 --
 
-This block should have no ID.
+This block can have an ID.
+
+:Optional: False
+
+:Can have spaces: False
+
+:Allowed ID:    ``ContextMenuConfig`` | ``CraftBenchSounds`` | ``CraftBench`` | ``CraftRecipe`` | ``DryingCraftLogic`` | ``Durability`` | ``FluidContainer`` | ``Resources`` | ``SpriteConfig`` | ``SpriteOverlayConfig`` | ``UiConfig`` | ``WallCoveringConfig``
 
 
 Parameters
@@ -36,7 +42,7 @@ Parameters
 .. attribute:: bonusHealth
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 No description provided.
 
@@ -56,7 +62,7 @@ No description provided.
 .. attribute:: health
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 No description provided.
 
@@ -66,7 +72,7 @@ No description provided.
 .. attribute:: isProp
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -76,7 +82,7 @@ No description provided.
 .. attribute:: isThumpable
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -86,7 +92,7 @@ No description provided.
 .. attribute:: OnCreate
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -96,7 +102,7 @@ No description provided.
 .. attribute:: OnIsValid
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -106,7 +112,7 @@ No description provided.
 .. attribute:: skillBaseHealth
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 No description provided.
 
@@ -116,7 +122,7 @@ No description provided.
 .. attribute:: TimedActionOnIsValid
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

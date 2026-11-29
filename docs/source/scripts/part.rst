@@ -46,7 +46,7 @@ Parameters
 .. attribute:: area
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -56,7 +56,7 @@ No description provided.
 .. attribute:: category
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -66,7 +66,7 @@ No description provided.
 .. attribute:: durability
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -76,7 +76,7 @@ No description provided.
 .. attribute:: itemType
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -86,7 +86,7 @@ No description provided.
 .. attribute:: mechanicArea
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -96,7 +96,7 @@ No description provided.
 .. attribute:: mechanicRequireKey
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -106,7 +106,7 @@ No description provided.
 .. attribute:: parent
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -116,7 +116,7 @@ No description provided.
 .. attribute:: repairMechanic
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -126,7 +126,7 @@ No description provided.
 .. attribute:: specificItem
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -136,7 +136,7 @@ No description provided.
 .. attribute:: wheel
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

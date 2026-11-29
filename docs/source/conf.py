@@ -39,6 +39,19 @@ redirects = {
     "scripts/root-spritemodels": "./root_files/spritemodels.html",
     "scripts/root-tilegeometry": "./root_files/tilegeometry.html",
     "scripts/root-tmxconfig": "./root_files/tmxconfig.html",
+    "scripts/root-tmxconfig": "./root_files/tmxconfig.html",
+    "scripts/component/component contextmenuconfig": "scripts/component/component_contextmenuconfig.html",
+    "scripts/component/component craftbench": "scripts/component/component_craftbench.html",
+    "scripts/component/component craftbenchsounds": "scripts/component/component_craftbenchsounds.html",
+    "scripts/component/component craftrecipe": "scripts/component/component_craftrecipe.html",
+    "scripts/component/component dryingcraftlogic": "scripts/component/component_dryingcraftlogic.html",
+    "scripts/component/component durability": "scripts/component/component_durability.html",
+    "scripts/component/component fluidcontainer": "scripts/component/component_fluidcontainer.html",
+    "scripts/component/component resources": "scripts/component/component_resources.html",
+    "scripts/component/component spriteconfig": "scripts/component/component_spriteconfig.html",
+    "scripts/component/component spriteoverlayconfig": "scripts/component/component_spriteoverlayconfig.html",
+    "scripts/component/component uiconfig": "scripts/component/component_uiconfig.html",
+    "scripts/component/component wallcoveringconfig": "scripts/component/component_wallcoveringconfig.html",
 }
 
 templates_path = ['_templates']

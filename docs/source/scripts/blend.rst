@@ -13,7 +13,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`ROOT-Blends <scripts-root-blends>`
+- ``root_Blends``
 
 
 
@@ -31,7 +31,7 @@ Parameters
 .. attribute:: blendTile
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Used to define the tiles which will be used for the blend around the ``mainTile``. This can be a single tile or an array of tiles, and it supports ``alias`` blocks.
 
@@ -85,7 +85,7 @@ Or with one or more alias blocks:
 .. attribute:: dir
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 :Allowed values:    ``e`` | ``n`` | ``ne`` | ``nw`` | ``s`` | ``se`` | ``sw`` | ``w``
 
@@ -97,7 +97,7 @@ The direction the blend applies to.
 .. attribute:: exclude
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 A list of tiles which will be excluded from being blended. This can be a single tile or an array of tiles, and it supports ``alias`` blocks.
 
@@ -115,7 +115,7 @@ Where each entries separated by a space are an alias.
 .. attribute:: exclude2
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -125,7 +125,7 @@ No description provided.
 .. attribute:: layer
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 The layer the blend rule applies to. Should be one of the layers defined in the ``TMXconfig.txt`` file.
 
@@ -135,7 +135,7 @@ The layer the blend rule applies to. Should be one of the layers defined in the 
 .. attribute:: mainTile
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Used to identify which tiles will trigger the blend. This can be a single tile or an array of tiles, and it supports ``alias`` blocks.
 

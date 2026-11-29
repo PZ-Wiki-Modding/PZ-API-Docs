@@ -32,7 +32,7 @@ Parameters
 .. attribute:: leftCol
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -42,7 +42,7 @@ No description provided.
 .. attribute:: rightCol
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -52,7 +52,7 @@ No description provided.
 .. attribute:: soundSiren
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -62,7 +62,7 @@ No description provided.
 .. attribute:: texture
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

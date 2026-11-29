@@ -35,7 +35,7 @@ Parameters
 .. attribute:: anim
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -45,7 +45,7 @@ No description provided.
 .. attribute:: rate
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -55,7 +55,7 @@ No description provided.
 .. attribute:: sound
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

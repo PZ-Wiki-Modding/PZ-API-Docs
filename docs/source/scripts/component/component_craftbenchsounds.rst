@@ -1,4 +1,4 @@
-.. _scripts-component-craftbenchsounds:
+.. _scripts-component_craftbenchsounds:
 
 component CraftBenchSounds
 ==========================
@@ -22,7 +22,13 @@ This block can be a child of the following blocks:
 ID
 --
 
-This block should have no ID.
+This block can have an ID.
+
+:Optional: False
+
+:Can have spaces: False
+
+:Allowed ID:    ``ContextMenuConfig`` | ``CraftBenchSounds`` | ``CraftBench`` | ``CraftRecipe`` | ``DryingCraftLogic`` | ``Durability`` | ``FluidContainer`` | ``Resources`` | ``SpriteConfig`` | ``SpriteOverlayConfig`` | ``UiConfig`` | ``WallCoveringConfig``
 
 
 Parameters
@@ -33,7 +39,7 @@ Parameters
 .. attribute:: AddFuel
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -43,7 +49,7 @@ No description provided.
 .. attribute:: AddInput
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -53,7 +59,7 @@ No description provided.
 .. attribute:: LightFire
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -63,7 +69,7 @@ No description provided.
 .. attribute:: RemoveInput
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -73,7 +79,7 @@ No description provided.
 .. attribute:: Running
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -83,7 +89,7 @@ No description provided.
 .. attribute:: StartCraft
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

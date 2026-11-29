@@ -64,7 +64,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`ROOT-Rules <scripts-root-rules>`
+- ``root_Rules``
 
 
 
@@ -92,7 +92,7 @@ No description provided.
 .. attribute:: tiles
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
