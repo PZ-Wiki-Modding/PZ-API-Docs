@@ -1,4 +1,4 @@
-.. _scripts-root-default:
+.. _scripts-root_default:
 
 ROOT-Default
 ============
@@ -29,7 +29,7 @@ Parameters
 .. attribute:: VERSION
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 The version of the default.txt file. Keep it at 1.
 

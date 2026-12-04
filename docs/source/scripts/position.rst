@@ -35,7 +35,7 @@ Parameters
 .. attribute:: area
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -45,7 +45,7 @@ No description provided.
 .. attribute:: offset
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -55,7 +55,7 @@ No description provided.
 .. attribute:: rotate
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

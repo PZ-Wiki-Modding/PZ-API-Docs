@@ -13,7 +13,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`component FluidContainer <scripts-component-fluidcontainer>`
+- ``component_FluidContainer``
 
 
 
@@ -32,6 +32,8 @@ Parameters
    :noindex:
 
 :Type: string
+
+:Allowed duplicates: True
 
 A fluid which is allowed to be put inside this fluid container.
 

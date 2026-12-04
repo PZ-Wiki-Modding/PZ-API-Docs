@@ -6127,6 +6127,8 @@ BathroomCounter
      - 0.14%
    * - `Straight Razor <https://pzwiki.net/wiki/StraightRazor>`_
      - 0.14%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.03%
 
 .. _procedural-distribution-BathroomCounterEmpty:
 
@@ -6203,15 +6205,15 @@ BathroomShelf
    * - Item
      - Estimated Chance
    * - `Bath Towel <https://pzwiki.net/wiki/BathTowel>`_
-     - 55.58%
+     - 55.57%
    * - `Toilet Paper <https://pzwiki.net/wiki/ToiletPaper>`_
-     - 18.53%
+     - 18.52%
    * - `Toothbrush <https://pzwiki.net/wiki/Toothbrush>`_
-     - 18.53%
+     - 18.52%
    * - `Toothpaste <https://pzwiki.net/wiki/Toothpaste>`_
-     - 18.53%
+     - 18.52%
    * - `Tweezers <https://pzwiki.net/wiki/Tweezers>`_
-     - 18.53%
+     - 18.52%
    * - `Soap <https://pzwiki.net/wiki/Soap2>`_
      - 14.82%
    * - `Mirror <https://pzwiki.net/wiki/Mirror>`_
@@ -6225,17 +6227,17 @@ BathroomShelf
    * - `Magazine: TV Monthly <https://pzwiki.net/wiki/TVMagazine>`_
      - 14.82%
    * - `Comb <https://pzwiki.net/wiki/Comb>`_
-     - 11.12%
+     - 11.11%
    * - `Hair Spray <https://pzwiki.net/wiki/Hairspray2>`_
-     - 11.12%
+     - 11.11%
    * - `Lipstick <https://pzwiki.net/wiki/Lipstick>`_
-     - 11.12%
+     - 11.11%
    * - `Eye Makeup <https://pzwiki.net/wiki/MakeupEyeshadow>`_
-     - 11.12%
+     - 11.11%
    * - `Foundation Makeup <https://pzwiki.net/wiki/MakeupFoundation>`_
-     - 11.12%
+     - 11.11%
    * - `Paperback <https://pzwiki.net/wiki/Paperback>`_
-     - 11.12%
+     - 11.11%
    * - `Dental Floss <https://pzwiki.net/wiki/DentalFloss>`_
      - 7.41%
    * - `Cologne <https://pzwiki.net/wiki/Cologne>`_
@@ -6261,13 +6263,13 @@ BathroomShelf
    * - `Sewing Kit <https://pzwiki.net/wiki/SewingKit>`_
      - 7.41%
    * - `Bandage <https://pzwiki.net/wiki/Bandage>`_
-     - 3.71%
+     - 3.70%
    * - `Caffeine Pills <https://pzwiki.net/wiki/PillsVitamins>`_
-     - 3.71%
+     - 3.70%
    * - `Book <https://pzwiki.net/wiki/Book>`_
-     - 3.71%
+     - 3.70%
    * - `Bathrobe <https://pzwiki.net/wiki/LongCoat_Bathrobe>`_
-     - 3.71%
+     - 3.70%
    * - `Hair Gel <https://pzwiki.net/wiki/Hairgel>`_
      - 1.85%
    * - `Bottle of Disinfectant <https://pzwiki.net/wiki/Disinfectant>`_
@@ -6288,6 +6290,8 @@ BathroomShelf
      - 0.19%
    * - `Magazine: HottieZ <https://pzwiki.net/wiki/HottieZ>`_
      - 0.19%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.05%
 
 .. _procedural-distribution-BBQCharcoal:
 
@@ -26665,21 +26669,23 @@ BookstoreMedical
    * - Item
      - Estimated Chance
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Medical>`_
-     - 160.00%
+     - 159.89%
    * - `Book <https://pzwiki.net/wiki/Book_Medical>`_
-     - 80.00%
+     - 79.95%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Health_New>`_
-     - 80.00%
+     - 79.95%
    * - `First Aid I: "A Scouts Injury Guide" <https://pzwiki.net/wiki/BookFirstAid1>`_
-     - 26.67%
+     - 26.65%
    * - `First Aid II: "Bandaging and Suturing" <https://pzwiki.net/wiki/BookFirstAid2>`_
-     - 21.33%
+     - 21.32%
    * - `First Aid III: "Emergency Paramedics Manual" <https://pzwiki.net/wiki/BookFirstAid3>`_
-     - 16.00%
+     - 15.99%
    * - `First Aid IV: "Gray's Anatomy of the Human Body" <https://pzwiki.net/wiki/BookFirstAid4>`_
-     - 10.67%
+     - 10.66%
    * - `First Aid V: "Surgical Techniques of the Operating Room" <https://pzwiki.net/wiki/BookFirstAid5>`_
      - 5.33%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.27%
 
 .. _procedural-distribution-BookstoreMilitaryHistory:
 
@@ -27462,41 +27468,41 @@ BoxingLockers
    * - Item
      - Estimated Chance
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Health>`_
-     - 29.70%
+     - 29.68%
    * - `Tank Top <https://pzwiki.net/wiki/Vest_DefaultTEXTURE>`_
-     - 29.70%
+     - 29.68%
    * - `Combination Padlock <https://pzwiki.net/wiki/CombinationPadlock>`_
-     - 29.70%
+     - 29.68%
    * - `Bath Towel <https://pzwiki.net/wiki/BathTowel>`_
-     - 23.76%
+     - 23.75%
    * - `Boxing Gloves <https://pzwiki.net/wiki/Gloves_BoxingBlue>`_
-     - 23.76%
+     - 23.75%
    * - `Boxing Gloves <https://pzwiki.net/wiki/Gloves_BoxingRed>`_
-     - 23.76%
+     - 23.75%
    * - `Boxing Head Gear <https://pzwiki.net/wiki/Hat_BoxingBlue>`_
-     - 23.76%
+     - 23.75%
    * - `Boxing Head Gear <https://pzwiki.net/wiki/Hat_BoxingRed>`_
-     - 23.76%
+     - 23.75%
    * - `Boxing Shorts <https://pzwiki.net/wiki/Shorts_BoxingBlue>`_
-     - 23.76%
+     - 23.75%
    * - `Boxing Shorts <https://pzwiki.net/wiki/Shorts_BoxingRed>`_
-     - 23.76%
+     - 23.75%
    * - `Belt <https://pzwiki.net/wiki/Belt2>`_
-     - 11.88%
+     - 11.87%
    * - `Sweatband <https://pzwiki.net/wiki/Hat_Sweatband>`_
-     - 11.88%
+     - 11.87%
    * - `Money <https://pzwiki.net/wiki/Money>`_
-     - 11.88%
+     - 11.87%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Diet>`_
-     - 11.88%
+     - 11.87%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Sports>`_
-     - 11.88%
+     - 11.87%
    * - `Painkillers <https://pzwiki.net/wiki/Pills>`_
-     - 11.88%
+     - 11.87%
    * - `Military Boots <https://pzwiki.net/wiki/Shoes_ArmyBoots>`_
-     - 11.88%
+     - 11.87%
    * - `Sports Bottle <https://pzwiki.net/wiki/Sportsbottle>`_
-     - 11.88%
+     - 11.87%
    * - `Fanny Pack <https://pzwiki.net/wiki/Bag_FannyPackFront>`_
      - 5.94%
    * - `CD Player <https://pzwiki.net/wiki/CDplayer>`_
@@ -27525,6 +27531,8 @@ BoxingLockers
      - 1.48%
    * - `Satchel <https://pzwiki.net/wiki/Bag_Satchel>`_
      - 0.59%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.15%
 
 .. _procedural-distribution-BoxingMemorabilia:
 
@@ -27616,7 +27624,7 @@ BreakRoomCounter
    * - Item
      - Estimated Chance
    * - `Paper Napkins <https://pzwiki.net/wiki/PaperNapkins2>`_
-     - 57.66%
+     - 57.65%
    * - `Coffee <https://pzwiki.net/wiki/Coffee2>`_
      - 19.22%
    * - `Sugar Cubes <https://pzwiki.net/wiki/SugarCubes>`_
@@ -27638,11 +27646,11 @@ BreakRoomCounter
    * - `Dish Towel <https://pzwiki.net/wiki/DishCloth>`_
      - 19.22%
    * - `Can of Oats <https://pzwiki.net/wiki/OatsRaw>`_
-     - 15.38%
+     - 15.37%
    * - `Instant Popcorn <https://pzwiki.net/wiki/Popcorn>`_
-     - 15.38%
+     - 15.37%
    * - `Tea Bag <https://pzwiki.net/wiki/Teabag2>`_
-     - 15.38%
+     - 15.37%
    * - `Cereal <https://pzwiki.net/wiki/Cereal>`_
      - 11.53%
    * - `Can Opener <https://pzwiki.net/wiki/TinOpener>`_
@@ -27685,6 +27693,8 @@ BreakRoomCounter
      - 1.92%
    * - `Copper Saucepan <https://pzwiki.net/wiki/SaucepanCopper>`_
      - 0.19%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.10%
 
 .. _procedural-distribution-BreakRoomShelves:
 
@@ -27702,29 +27712,29 @@ BreakRoomShelves
    * - Item
      - Estimated Chance
    * - `Sugar Cubes <https://pzwiki.net/wiki/SugarCubes>`_
-     - 53.57%
+     - 53.56%
    * - `Mug <https://pzwiki.net/wiki/Mugl>`_
-     - 53.57%
+     - 53.56%
    * - `Paper Napkins <https://pzwiki.net/wiki/PaperNapkins2>`_
-     - 53.57%
+     - 53.56%
    * - `Note <https://pzwiki.net/wiki/Note>`_
      - 35.71%
    * - `Coffee <https://pzwiki.net/wiki/Coffee2>`_
-     - 17.86%
+     - 17.85%
    * - `Sugar Packet <https://pzwiki.net/wiki/SugarPacket>`_
-     - 17.86%
+     - 17.85%
    * - `Sheet of Paper <https://pzwiki.net/wiki/SheetPaper2>`_
-     - 17.86%
+     - 17.85%
    * - `Cereal <https://pzwiki.net/wiki/Cereal>`_
-     - 14.29%
+     - 14.28%
    * - `Can of Oats <https://pzwiki.net/wiki/OatsRaw>`_
-     - 14.29%
+     - 14.28%
    * - `Instant Popcorn <https://pzwiki.net/wiki/Popcorn>`_
-     - 14.29%
+     - 14.28%
    * - `Tea Bag <https://pzwiki.net/wiki/Teabag2>`_
-     - 14.29%
+     - 14.28%
    * - `Magazine: TV Monthly <https://pzwiki.net/wiki/TVMagazine>`_
-     - 14.29%
+     - 14.28%
    * - `Canned Evaporated Milk (Open) <https://pzwiki.net/wiki/CannedMilkOpen>`_
      - 7.14%
    * - `Honey <https://pzwiki.net/wiki/Honey>`_
@@ -27767,6 +27777,8 @@ BreakRoomShelves
      - 1.79%
    * - `Premium Technologies Radio <https://pzwiki.net/wiki/RadioRed>`_
      - 1.79%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.09%
 
 .. _procedural-distribution-BreweryBottles:
 
@@ -28804,27 +28816,29 @@ CafeShelfBooks
    * - Item
      - Estimated Chance
    * - `Newspaper <https://pzwiki.net/wiki/Newspaper_Recent>`_
-     - 57.14%
+     - 57.10%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Art>`_
-     - 34.29%
+     - 34.26%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Business>`_
-     - 34.29%
+     - 34.26%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Cinema>`_
-     - 34.29%
+     - 34.26%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Fashion>`_
-     - 34.29%
+     - 34.26%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Health>`_
-     - 34.29%
+     - 34.26%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Music>`_
-     - 34.29%
+     - 34.26%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Outdoors>`_
-     - 34.29%
+     - 34.26%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Science>`_
-     - 34.29%
+     - 34.26%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Sports>`_
-     - 34.29%
+     - 34.26%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Tech>`_
-     - 34.29%
+     - 34.26%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.29%
 
 .. _procedural-distribution-CafeteriaDrinks:
 
@@ -45158,11 +45172,11 @@ CrateMagazines
    * - Item
      - Estimated Chance
    * - `Magazine: Crossword <https://pzwiki.net/wiki/MagazineCrossword>`_
-     - 32.10%
+     - 32.09%
    * - `Magazine: Wordsearch <https://pzwiki.net/wiki/MagazineWordsearch>`_
-     - 32.10%
+     - 32.09%
    * - `Magazine: TV Monthly <https://pzwiki.net/wiki/TVMagazine>`_
-     - 25.68%
+     - 25.67%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Car>`_
      - 12.84%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Childs>`_
@@ -45307,6 +45321,8 @@ CrateMagazines
      - 0.32%
    * - `Magazine: Medieval Blacksmithing <https://pzwiki.net/wiki/SmithingMag10>`_
      - 0.32%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.08%
    * - `Magazine: Medieval Armory - May 1993 <https://pzwiki.net/wiki/SmithingMag11>`_
      - 0.03%
    * - `Magazine: Secrets of the Outback Outlaws <https://pzwiki.net/wiki/ArmorMag3>`_
@@ -46519,556 +46535,556 @@ CrateRandomJunk
 
    * - Item
      - Estimated Chance
-   * - `Industrial Dye <https://pzwiki.net/wiki/IndustrialDye>`_
-     - 5.91%
    * - `Magazine: TV Monthly <https://pzwiki.net/wiki/TVMagazine>`_
-     - 3.25%
+     - 3.53%
    * - `Paintbrush <https://pzwiki.net/wiki/Paintbrush>`_
-     - 2.98%
+     - 3.24%
    * - `Plastering Trowel <https://pzwiki.net/wiki/PlasterTrowel>`_
-     - 2.98%
+     - 3.24%
    * - `Thread <https://pzwiki.net/wiki/Thread>`_
-     - 2.98%
+     - 3.24%
    * - `Matchbox <https://pzwiki.net/wiki/Matchbox>`_
-     - 2.95%
+     - 3.21%
    * - `Paperback <https://pzwiki.net/wiki/Paperback>`_
-     - 2.39%
-   * - `Magazine <https://pzwiki.net/wiki/Magazine>`_
-     - 1.51%
-   * - `Magazine <https://pzwiki.net/wiki/Magazine_Popular>`_
-     - 1.48%
+     - 2.60%
    * - `Battery <https://pzwiki.net/wiki/Battery>`_
-     - 1.21%
+     - 1.32%
    * - `Book <https://pzwiki.net/wiki/Book>`_
-     - 1.21%
+     - 1.32%
    * - `Catalog <https://pzwiki.net/wiki/Catalog>`_
-     - 0.62%
+     - 0.67%
    * - `Poker Chips <https://pzwiki.net/wiki/PokerChips>`_
-     - 0.62%
+     - 0.67%
    * - `Key Ring - Rabbit Foot <https://pzwiki.net/wiki/KeyRing_RabbitFoot>`_
-     - 0.59%
+     - 0.64%
    * - `Scythe <https://pzwiki.net/wiki/Scythe>`_
-     - 0.59%
+     - 0.64%
    * - `Power Bar <https://pzwiki.net/wiki/PowerBar>`_
-     - 0.41%
+     - 0.45%
    * - `Safety Goggles <https://pzwiki.net/wiki/Glasses_SafetyGoggles>`_
-     - 0.38%
+     - 0.42%
    * - `Backgammon Board <https://pzwiki.net/wiki/BackgammonBoard>`_
-     - 0.32%
+     - 0.35%
    * - `Baseball <https://pzwiki.net/wiki/Baseball>`_
-     - 0.32%
+     - 0.35%
    * - `Basketball <https://pzwiki.net/wiki/Basketball>`_
-     - 0.32%
+     - 0.35%
    * - `Bath Towel <https://pzwiki.net/wiki/BathTowel>`_
-     - 0.32%
+     - 0.35%
    * - `Badminton Birdie <https://pzwiki.net/wiki/Birdie>`_
-     - 0.32%
+     - 0.35%
    * - `Bottle Opener <https://pzwiki.net/wiki/BottleOpener>`_
-     - 0.32%
+     - 0.35%
    * - `Brick Toys <https://pzwiki.net/wiki/Bricktoys>`_
-     - 0.32%
+     - 0.35%
    * - `Candle <https://pzwiki.net/wiki/Candle>`_
-     - 0.32%
+     - 0.35%
    * - `Playing Cards <https://pzwiki.net/wiki/CardDeck>`_
-     - 0.32%
+     - 0.35%
    * - `Checkerboard <https://pzwiki.net/wiki/CheckerBoard>`_
-     - 0.32%
+     - 0.35%
    * - `Comic Book <https://pzwiki.net/wiki/ComicBook>`_
-     - 0.32%
+     - 0.35%
    * - `Crayons <https://pzwiki.net/wiki/Crayons>`_
-     - 0.32%
+     - 0.35%
    * - `Puzzle Cube <https://pzwiki.net/wiki/Cube>`_
-     - 0.32%
+     - 0.35%
    * - `Denim Strips <https://pzwiki.net/wiki/DenimStrips>`_
-     - 0.32%
+     - 0.35%
    * - `Pouch <https://pzwiki.net/wiki/DiceBag>`_
-     - 0.32%
+     - 0.35%
    * - `CD <https://pzwiki.net/wiki/Disc_Retail>`_
-     - 0.32%
+     - 0.35%
    * - `Doll <https://pzwiki.net/wiki/Doll>`_
-     - 0.32%
+     - 0.35%
    * - `Drumstick <https://pzwiki.net/wiki/Drumstick>`_
-     - 0.32%
+     - 0.35%
    * - `Dumbbell <https://pzwiki.net/wiki/DumbBell>`_
-     - 0.32%
+     - 0.35%
    * - `Electrical Wire <https://pzwiki.net/wiki/ElectricWire>`_
-     - 0.32%
+     - 0.35%
    * - `Scrap Electronics <https://pzwiki.net/wiki/ElectronicsScrap>`_
-     - 0.32%
+     - 0.35%
    * - `Football <https://pzwiki.net/wiki/Football>`_
-     - 0.32%
+     - 0.35%
    * - `Funnel <https://pzwiki.net/wiki/Funnel>`_
-     - 0.32%
+     - 0.35%
    * - `Game Pieces <https://pzwiki.net/wiki/GamePieceBlack>`_
-     - 0.32%
+     - 0.35%
    * - `Game Pieces <https://pzwiki.net/wiki/GamePieceRed>`_
-     - 0.32%
+     - 0.35%
    * - `Game Pieces <https://pzwiki.net/wiki/GamePieceWhite>`_
-     - 0.32%
+     - 0.35%
    * - `Golf Ball <https://pzwiki.net/wiki/GolfBall>`_
-     - 0.32%
+     - 0.35%
    * - `Golf Tee <https://pzwiki.net/wiki/GolfTee>`_
-     - 0.32%
+     - 0.35%
    * - `Graph Paper <https://pzwiki.net/wiki/GraphPaper>`_
-     - 0.32%
+     - 0.35%
    * - `Hair Dryer <https://pzwiki.net/wiki/HairDryer>`_
-     - 0.32%
+     - 0.35%
    * - `Hair Iron <https://pzwiki.net/wiki/HairIron>`_
-     - 0.32%
+     - 0.35%
    * - `Gardening Trowel <https://pzwiki.net/wiki/HandShovel>`_
-     - 0.32%
+     - 0.35%
    * - `Jar Lid <https://pzwiki.net/wiki/JarLid>`_
-     - 0.32%
+     - 0.35%
    * - `Leaf Rake <https://pzwiki.net/wiki/LeafRake>`_
-     - 0.32%
+     - 0.35%
    * - `Leather Strips <https://pzwiki.net/wiki/LeatherStrips>`_
-     - 0.32%
+     - 0.35%
    * - `Light Bulb <https://pzwiki.net/wiki/LightBulb>`_
-     - 0.32%
+     - 0.35%
    * - `Lighter <https://pzwiki.net/wiki/Lighter>`_
-     - 0.32%
+     - 0.35%
+   * - `Magazine <https://pzwiki.net/wiki/Magazine>`_
+     - 0.35%
    * - `Measuring Tape <https://pzwiki.net/wiki/MeasuringTape>`_
-     - 0.32%
+     - 0.35%
    * - `Needle <https://pzwiki.net/wiki/Needle>`_
-     - 0.32%
+     - 0.35%
    * - `Old Newspaper <https://pzwiki.net/wiki/Newspaper>`_
-     - 0.32%
+     - 0.35%
    * - `Notebook <https://pzwiki.net/wiki/Notebook>`_
-     - 0.32%
+     - 0.35%
    * - `Nuts and Bolts <https://pzwiki.net/wiki/NutsBolts>`_
-     - 0.32%
+     - 0.35%
    * - `Paperclip <https://pzwiki.net/wiki/Paperclip>`_
-     - 0.32%
+     - 0.35%
    * - `Pencil <https://pzwiki.net/wiki/Pencil>`_
-     - 0.32%
+     - 0.35%
    * - `Pillow <https://pzwiki.net/wiki/Pillow>`_
-     - 0.32%
+     - 0.35%
    * - `Pliers <https://pzwiki.net/wiki/Pliers>`_
-     - 0.32%
+     - 0.35%
    * - `RPG Manual <https://pzwiki.net/wiki/RPGmanual>`_
-     - 0.32%
+     - 0.35%
    * - `Rake <https://pzwiki.net/wiki/Rake>`_
-     - 0.32%
+     - 0.35%
    * - `Ratchet Wrench <https://pzwiki.net/wiki/Ratchet>`_
-     - 0.32%
+     - 0.35%
    * - `Cooking Recipe Clipping <https://pzwiki.net/wiki/RecipeClipping>`_
-     - 0.32%
+     - 0.35%
    * - `Rubber Hose <https://pzwiki.net/wiki/RubberHose>`_
-     - 0.32%
+     - 0.35%
    * - `Sheet <https://pzwiki.net/wiki/Sheet>`_
-     - 0.32%
+     - 0.35%
    * - `Sheet of Paper <https://pzwiki.net/wiki/SheetPaper2>`_
-     - 0.32%
+     - 0.35%
    * - `Crop Top <https://pzwiki.net/wiki/Shirt_CropTopNoArmTINT>`_
-     - 0.32%
+     - 0.35%
    * - `Crop Top - Arms <https://pzwiki.net/wiki/Shirt_CropTopTINT>`_
-     - 0.32%
+     - 0.35%
    * - `Soccer Ball <https://pzwiki.net/wiki/SoccerBall>`_
-     - 0.32%
+     - 0.35%
    * - `Tarp <https://pzwiki.net/wiki/Tarp>`_
-     - 0.32%
+     - 0.35%
    * - `Teddy Bear <https://pzwiki.net/wiki/ToyBear>`_
-     - 0.32%
+     - 0.35%
    * - `Toy Car <https://pzwiki.net/wiki/ToyCar>`_
-     - 0.32%
+     - 0.35%
    * - `VHS - Retail <https://pzwiki.net/wiki/VHS_Retail>`_
-     - 0.32%
+     - 0.35%
    * - `Yoyo <https://pzwiki.net/wiki/Yoyo>`_
-     - 0.32%
+     - 0.35%
    * - `Bobber <https://pzwiki.net/wiki/Bobber>`_
-     - 0.30%
+     - 0.32%
    * - `Fishing Line <https://pzwiki.net/wiki/FishingLine>`_
-     - 0.30%
+     - 0.32%
    * - `Fishing Net <https://pzwiki.net/wiki/FishingNet>`_
-     - 0.30%
+     - 0.32%
    * - `Magazine: Crossword <https://pzwiki.net/wiki/MagazineCrossword>`_
-     - 0.30%
+     - 0.32%
    * - `Magazine: Wordsearch <https://pzwiki.net/wiki/MagazineWordsearch>`_
-     - 0.30%
+     - 0.32%
    * - `Phonebook <https://pzwiki.net/wiki/Phonebook>`_
-     - 0.30%
+     - 0.32%
    * - `Bandeau <https://pzwiki.net/wiki/BoobTube>`_
-     - 0.30%
+     - 0.32%
    * - `Bandeau - Small <https://pzwiki.net/wiki/BoobTubeSmall>`_
-     - 0.30%
+     - 0.32%
    * - `Bucket <https://pzwiki.net/wiki/Bucket>`_
-     - 0.30%
+     - 0.32%
    * - `Birthday Card <https://pzwiki.net/wiki/Card_Birthday>`_
-     - 0.30%
+     - 0.32%
    * - `Christmas Card <https://pzwiki.net/wiki/Card_Christmas>`_
-     - 0.30%
+     - 0.32%
    * - `Easter Card <https://pzwiki.net/wiki/Card_Easter>`_
-     - 0.30%
+     - 0.32%
    * - `Halloween Card <https://pzwiki.net/wiki/Card_Halloween>`_
-     - 0.30%
+     - 0.32%
    * - `Hanukkah Card <https://pzwiki.net/wiki/Card_Hanukkah>`_
-     - 0.30%
+     - 0.32%
    * - `Lunar New Year Card <https://pzwiki.net/wiki/Card_LunarYear>`_
-     - 0.30%
+     - 0.32%
    * - `St. Patrick's Day Card <https://pzwiki.net/wiki/Card_StPatrick>`_
-     - 0.30%
+     - 0.32%
    * - `Sympathy Card <https://pzwiki.net/wiki/Card_Sympathy>`_
-     - 0.30%
+     - 0.32%
    * - `Valentine's Card <https://pzwiki.net/wiki/Card_Valentine>`_
-     - 0.30%
+     - 0.32%
    * - `Dice - Percentile <https://pzwiki.net/wiki/Dice_00>`_
-     - 0.30%
+     - 0.32%
    * - `Dice - 10-sided <https://pzwiki.net/wiki/Dice_10>`_
-     - 0.30%
+     - 0.32%
    * - `Dice - 12-sided <https://pzwiki.net/wiki/Dice_12>`_
-     - 0.30%
+     - 0.32%
    * - `Dice - 20-sided <https://pzwiki.net/wiki/Dice_20>`_
-     - 0.30%
+     - 0.32%
    * - `Dice - 4-sided <https://pzwiki.net/wiki/Dice_4>`_
-     - 0.30%
+     - 0.32%
    * - `Dice - 6-sided <https://pzwiki.net/wiki/Dice_6>`_
-     - 0.30%
+     - 0.32%
    * - `Dice - 8-sided <https://pzwiki.net/wiki/Dice_8>`_
-     - 0.30%
+     - 0.32%
    * - `Doodle <https://pzwiki.net/wiki/DoodleKids>`_
-     - 0.30%
+     - 0.32%
    * - `Jar <https://pzwiki.net/wiki/EmptyJar>`_
-     - 0.30%
+     - 0.32%
    * - `Fishing Hook <https://pzwiki.net/wiki/FishingHook>`_
-     - 0.30%
+     - 0.32%
+   * - `Industrial Dye <https://pzwiki.net/wiki/IndustrialDye>`_
+     - 0.32%
    * - `Insect Repellent <https://pzwiki.net/wiki/InsectRepellent>`_
-     - 0.30%
+     - 0.32%
    * - `Base.JerryCanEmpty <https://pzwiki.net/wiki/JerryCanEmpty>`_
-     - 0.30%
+     - 0.32%
    * - `Jig Lure <https://pzwiki.net/wiki/JigLure>`_
-     - 0.30%
+     - 0.32%
+   * - `Magazine <https://pzwiki.net/wiki/Magazine_Popular>`_
+     - 0.32%
    * - `Minnow Lure <https://pzwiki.net/wiki/MinnowLure>`_
-     - 0.30%
+     - 0.32%
    * - `Box of Nails <https://pzwiki.net/wiki/NailsBox>`_
-     - 0.30%
+     - 0.32%
    * - `Steel Wool <https://pzwiki.net/wiki/SteelWool>`_
-     - 0.30%
+     - 0.32%
    * - `Toy Plane <https://pzwiki.net/wiki/ToyPlane>`_
-     - 0.30%
+     - 0.32%
    * - `Whistle <https://pzwiki.net/wiki/Whistle>`_
-     - 0.30%
+     - 0.32%
    * - `Reflective Sunglasses <https://pzwiki.net/wiki/Glasses>`_
-     - 0.30%
+     - 0.32%
    * - `Prescription Glasses <https://pzwiki.net/wiki/Glasses_Normal>`_
-     - 0.30%
+     - 0.32%
    * - `Sunglasses <https://pzwiki.net/wiki/Glasses_Sun>`_
-     - 0.30%
+     - 0.32%
    * - `Old Photograph <https://pzwiki.net/wiki/Photo_VeryOld>`_
-     - 0.30%
+     - 0.32%
    * - `Whetstone <https://pzwiki.net/wiki/Whetstone>`_
-     - 0.30%
+     - 0.32%
    * - `Welding Torch <https://pzwiki.net/wiki/BlowTorch>`_
-     - 0.27%
+     - 0.29%
    * - `Pen - Blue <https://pzwiki.net/wiki/BluePen>`_
-     - 0.27%
+     - 0.29%
    * - `Bolt Cutters <https://pzwiki.net/wiki/BoltCutters>`_
-     - 0.27%
+     - 0.29%
    * - `Calculator <https://pzwiki.net/wiki/Calculator>`_
-     - 0.27%
+     - 0.29%
    * - `Clipboard <https://pzwiki.net/wiki/Clipboard>`_
-     - 0.27%
+     - 0.29%
    * - `Golf Club <https://pzwiki.net/wiki/Golfclub>`_
-     - 0.27%
+     - 0.29%
    * - `Claw Hammer <https://pzwiki.net/wiki/Hammer>`_
-     - 0.27%
+     - 0.29%
    * - `Flashlight <https://pzwiki.net/wiki/HandTorch>`_
-     - 0.27%
+     - 0.29%
    * - `Dust Mask <https://pzwiki.net/wiki/Hat_DustMask>`_
-     - 0.27%
+     - 0.29%
    * - `Hoodie <https://pzwiki.net/wiki/HoodieDOWN_WhiteTINT>`_
-     - 0.27%
+     - 0.29%
    * - `Leather Coat <https://pzwiki.net/wiki/JacketLong_Random>`_
-     - 0.27%
+     - 0.29%
    * - `Jacket <https://pzwiki.net/wiki/Jacket_WhiteTINT>`_
-     - 0.27%
+     - 0.29%
    * - `Notepad <https://pzwiki.net/wiki/Notepad>`_
-     - 0.27%
+     - 0.29%
    * - `Pen - Black <https://pzwiki.net/wiki/Pen>`_
-     - 0.27%
+     - 0.29%
    * - `Pen - Red <https://pzwiki.net/wiki/RedPen>`_
-     - 0.27%
+     - 0.29%
    * - `Hacksaw <https://pzwiki.net/wiki/Saw>`_
-     - 0.27%
+     - 0.29%
    * - `Screwdriver <https://pzwiki.net/wiki/Screwdriver>`_
-     - 0.27%
+     - 0.29%
    * - `Steel Sheet <https://pzwiki.net/wiki/SheetMetal>`_
-     - 0.27%
+     - 0.29%
    * - `Shoes <https://pzwiki.net/wiki/Shoes_Black>`_
-     - 0.27%
+     - 0.29%
    * - `Shoes <https://pzwiki.net/wiki/Shoes_Brown>`_
-     - 0.27%
+     - 0.29%
    * - `Sneakers <https://pzwiki.net/wiki/Shoes_TrainerTINT>`_
-     - 0.27%
+     - 0.29%
    * - `Shorts - Sport <https://pzwiki.net/wiki/Shorts_ShortSport>`_
-     - 0.27%
+     - 0.29%
    * - `Steel Sheet - Small <https://pzwiki.net/wiki/SmallSheetMetal>`_
-     - 0.27%
+     - 0.29%
    * - `Tennis Ball <https://pzwiki.net/wiki/TennisBall>`_
-     - 0.27%
+     - 0.29%
    * - `Jeans <https://pzwiki.net/wiki/TrousersMesh_DenimLight>`_
-     - 0.27%
+     - 0.29%
    * - `Pants <https://pzwiki.net/wiki/Trousers_DefaultTEXTURE_TINT>`_
-     - 0.27%
+     - 0.29%
    * - `Jeans <https://pzwiki.net/wiki/Trousers_Denim>`_
-     - 0.27%
+     - 0.29%
    * - `Jeans - Baggy <https://pzwiki.net/wiki/Trousers_JeanBaggy>`_
-     - 0.27%
+     - 0.29%
    * - `Pants <https://pzwiki.net/wiki/Trousers_WhiteTINT>`_
-     - 0.27%
+     - 0.29%
    * - `T-shirt - Sports <https://pzwiki.net/wiki/Tshirt_Sport>`_
-     - 0.27%
+     - 0.29%
    * - `Long Sleeve T-shirt <https://pzwiki.net/wiki/Tshirt_WhiteLongSleeveTINT>`_
-     - 0.27%
+     - 0.29%
    * - `T-shirt <https://pzwiki.net/wiki/Tshirt_WhiteTINT>`_
-     - 0.27%
+     - 0.29%
    * - `Tank Top <https://pzwiki.net/wiki/Vest_DefaultTEXTURE_TINT>`_
-     - 0.27%
+     - 0.29%
    * - `Welding Rods <https://pzwiki.net/wiki/WeldingRods>`_
-     - 0.27%
+     - 0.29%
    * - `Shirt - Formal <https://pzwiki.net/wiki/Shirt_FormalWhite>`_
-     - 0.24%
+     - 0.26%
    * - `Box of Screws <https://pzwiki.net/wiki/ScrewsBox>`_
-     - 0.24%
+     - 0.26%
    * - `Sport Pants <https://pzwiki.net/wiki/Trousers_Sport>`_
-     - 0.24%
+     - 0.26%
    * - `Ball-peen Hammer <https://pzwiki.net/wiki/BallPeenHammer>`_
-     - 0.21%
+     - 0.22%
    * - `Mouse Toy <https://pzwiki.net/wiki/CatToy>`_
-     - 0.21%
+     - 0.22%
    * - `Dog Chew Toy <https://pzwiki.net/wiki/DogChew>`_
-     - 0.21%
+     - 0.22%
    * - `Wood Saw <https://pzwiki.net/wiki/GardenSaw>`_
-     - 0.21%
+     - 0.22%
    * - `Hair Spray <https://pzwiki.net/wiki/Hairspray2>`_
-     - 0.21%
+     - 0.22%
    * - `Sweater - Round Neck <https://pzwiki.net/wiki/Jumper_RoundNeck>`_
-     - 0.21%
+     - 0.22%
    * - `Sweater - V-neck <https://pzwiki.net/wiki/Jumper_VNeck>`_
-     - 0.21%
+     - 0.22%
    * - `Steel Rod <https://pzwiki.net/wiki/MetalBar>`_
-     - 0.21%
+     - 0.22%
    * - `Iron Pipe <https://pzwiki.net/wiki/MetalPipe>`_
-     - 0.21%
+     - 0.22%
    * - `Plastic Pipe <https://pzwiki.net/wiki/Pipe>`_
-     - 0.21%
+     - 0.22%
    * - `Pipe Wrench <https://pzwiki.net/wiki/PipeWrench>`_
-     - 0.21%
+     - 0.22%
    * - `Rubber Band <https://pzwiki.net/wiki/RubberBand>`_
-     - 0.21%
+     - 0.22%
    * - `Shirt - Formal <https://pzwiki.net/wiki/Shirt_FormalTINT>`_
-     - 0.21%
+     - 0.22%
    * - `Short Sleeve Shirt <https://pzwiki.net/wiki/Shirt_FormalWhite_ShortSleeveTINT>`_
-     - 0.21%
+     - 0.22%
    * - `Long Shorts - Sport <https://pzwiki.net/wiki/Shorts_LongSport>`_
-     - 0.21%
+     - 0.22%
    * - `Tire Pump <https://pzwiki.net/wiki/TirePump>`_
-     - 0.21%
+     - 0.22%
    * - `T-shirt <https://pzwiki.net/wiki/Tshirt_DefaultTEXTURE_TINT>`_
-     - 0.21%
+     - 0.22%
    * - `Wire <https://pzwiki.net/wiki/Wire>`_
-     - 0.21%
+     - 0.22%
    * - `Wrench <https://pzwiki.net/wiki/Wrench>`_
-     - 0.21%
+     - 0.22%
    * - `Shirt - Denim <https://pzwiki.net/wiki/Shirt_Denim>`_
-     - 0.18%
+     - 0.20%
    * - `Short Sleeve Shirt <https://pzwiki.net/wiki/Shirt_FormalWhite_ShortSleeve>`_
-     - 0.18%
+     - 0.20%
    * - `Suit Pants <https://pzwiki.net/wiki/Trousers_SuitTEXTURE>`_
-     - 0.18%
+     - 0.20%
    * - `T-shirt <https://pzwiki.net/wiki/Tshirt_DefaultDECAL_TINT>`_
-     - 0.18%
+     - 0.20%
    * - `T-shirt - Sports <https://pzwiki.net/wiki/Tshirt_SportDECAL>`_
-     - 0.18%
+     - 0.20%
    * - `Sewing Kit <https://pzwiki.net/wiki/SewingKit>`_
-     - 0.18%
+     - 0.19%
    * - `Suit Pants <https://pzwiki.net/wiki/Trousers_SuitWhite>`_
-     - 0.18%
+     - 0.19%
    * - `Propane Tank <https://pzwiki.net/wiki/PropaneTank>`_
-     - 0.15%
+     - 0.16%
    * - `Badminton Racket <https://pzwiki.net/wiki/BadmintonRacket>`_
-     - 0.15%
+     - 0.16%
    * - `Barbell <https://pzwiki.net/wiki/BarBell>`_
-     - 0.15%
+     - 0.16%
    * - `Burlap Piece <https://pzwiki.net/wiki/BurlapPiece>`_
-     - 0.15%
+     - 0.16%
    * - `CD Player <https://pzwiki.net/wiki/CDplayer>`_
-     - 0.15%
+     - 0.16%
    * - `Carpentry Chisel <https://pzwiki.net/wiki/CarpentryChisel>`_
-     - 0.15%
+     - 0.16%
    * - `Club Hammer <https://pzwiki.net/wiki/ClubHammer>`_
-     - 0.15%
+     - 0.16%
    * - `Combination Padlock <https://pzwiki.net/wiki/CombinationPadlock>`_
-     - 0.15%
+     - 0.16%
    * - `Crowbar <https://pzwiki.net/wiki/Crowbar>`_
-     - 0.15%
+     - 0.16%
    * - `Duct Tape <https://pzwiki.net/wiki/DuctTape>`_
-     - 0.15%
+     - 0.16%
    * - `Earbuds <https://pzwiki.net/wiki/Earbuds>`_
-     - 0.15%
+     - 0.16%
    * - `Pen - Green <https://pzwiki.net/wiki/GreenPen>`_
-     - 0.15%
+     - 0.16%
    * - `Headphones <https://pzwiki.net/wiki/Headphones>`_
-     - 0.15%
+     - 0.16%
    * - `Sweater - Turtleneck <https://pzwiki.net/wiki/Jumper_PoloNeck>`_
-     - 0.15%
+     - 0.16%
    * - `Leash <https://pzwiki.net/wiki/Leash>`_
-     - 0.15%
+     - 0.16%
    * - `Padlock <https://pzwiki.net/wiki/Padlock>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Black <https://pzwiki.net/wiki/PaintBlack>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Blue <https://pzwiki.net/wiki/PaintBlue>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Brown <https://pzwiki.net/wiki/PaintBrown>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Cyan <https://pzwiki.net/wiki/PaintCyan>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Green <https://pzwiki.net/wiki/PaintGreen>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Gray <https://pzwiki.net/wiki/PaintGrey>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Light Blue <https://pzwiki.net/wiki/PaintLightBlue>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Light Brown <https://pzwiki.net/wiki/PaintLightBrown>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Orange <https://pzwiki.net/wiki/PaintOrange>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Pink <https://pzwiki.net/wiki/PaintPink>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Purple <https://pzwiki.net/wiki/PaintPurple>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Red <https://pzwiki.net/wiki/PaintRed>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Turquoise <https://pzwiki.net/wiki/PaintTurquoise>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - White <https://pzwiki.net/wiki/PaintWhite>`_
-     - 0.15%
+     - 0.16%
    * - `Paint - Yellow <https://pzwiki.net/wiki/PaintYellow>`_
-     - 0.15%
+     - 0.16%
    * - `TV Remote <https://pzwiki.net/wiki/Remote>`_
-     - 0.15%
+     - 0.16%
    * - `Rubber Duck <https://pzwiki.net/wiki/Rubberducky>`_
-     - 0.15%
+     - 0.16%
    * - `Spade <https://pzwiki.net/wiki/Shovel>`_
-     - 0.15%
+     - 0.16%
    * - `Shovel <https://pzwiki.net/wiki/Shovel2>`_
-     - 0.15%
+     - 0.16%
    * - `Tennis Racket <https://pzwiki.net/wiki/TennisRacket>`_
-     - 0.15%
+     - 0.16%
    * - `Tire Iron <https://pzwiki.net/wiki/TireIron>`_
-     - 0.15%
+     - 0.16%
    * - `Flashlight - Heavy Duty <https://pzwiki.net/wiki/Torch>`_
-     - 0.15%
+     - 0.16%
    * - `Vise Grips <https://pzwiki.net/wiki/ViseGrips>`_
-     - 0.15%
+     - 0.16%
    * - `Welder Mask <https://pzwiki.net/wiki/WeldingMask>`_
-     - 0.15%
+     - 0.16%
    * - `Wooden Mallet <https://pzwiki.net/wiki/WoodenMallet>`_
-     - 0.15%
+     - 0.16%
    * - `Reading Glasses <https://pzwiki.net/wiki/Glasses_Reading>`_
-     - 0.15%
+     - 0.16%
    * - `Swimming Goggles <https://pzwiki.net/wiki/Glasses_SwimmingGoggles>`_
-     - 0.15%
+     - 0.16%
    * - `Flute <https://pzwiki.net/wiki/Flute>`_
-     - 0.12%
+     - 0.13%
    * - `Jacket - Varsity <https://pzwiki.net/wiki/Jacket_Varsity>`_
-     - 0.12%
+     - 0.13%
    * - `Lug Wrench <https://pzwiki.net/wiki/LugWrench>`_
-     - 0.12%
+     - 0.13%
    * - `Magnifying Glass <https://pzwiki.net/wiki/MagnifyingGlass>`_
-     - 0.12%
+     - 0.13%
    * - `Saxophone <https://pzwiki.net/wiki/Saxophone>`_
-     - 0.12%
+     - 0.13%
    * - `Shirt - Kentucky Baseball <https://pzwiki.net/wiki/Shirt_Baseball_KY>`_
-     - 0.12%
+     - 0.13%
    * - `Shirt - Riverside Rangers Baseball <https://pzwiki.net/wiki/Shirt_Baseball_Rangers>`_
-     - 0.12%
+     - 0.13%
    * - `Shirt - Z Hurricanes Baseball <https://pzwiki.net/wiki/Shirt_Baseball_Z>`_
-     - 0.12%
+     - 0.13%
    * - `Sneakers <https://pzwiki.net/wiki/Shoes_BlueTrainers>`_
-     - 0.12%
+     - 0.13%
    * - `Flip-flops <https://pzwiki.net/wiki/Shoes_FlipFlop>`_
-     - 0.12%
+     - 0.13%
    * - `Sneakers <https://pzwiki.net/wiki/Shoes_RedTrainers>`_
-     - 0.12%
+     - 0.13%
    * - `Suit Pants <https://pzwiki.net/wiki/Trousers_Suit>`_
-     - 0.12%
+     - 0.13%
    * - `Trumpet <https://pzwiki.net/wiki/Trumpet>`_
-     - 0.12%
+     - 0.13%
    * - `T-shirt - Striped Polo <https://pzwiki.net/wiki/Tshirt_PoloStripedTINT>`_
-     - 0.12%
+     - 0.13%
    * - `T-shirt - Polo <https://pzwiki.net/wiki/Tshirt_PoloTINT>`_
-     - 0.12%
+     - 0.13%
    * - `Circular Sawblade <https://pzwiki.net/wiki/CircularSawblade>`_
-     - 0.12%
+     - 0.13%
    * - `Hard Hat <https://pzwiki.net/wiki/Hat_HardHat>`_
-     - 0.12%
+     - 0.13%
    * - `Rake Head <https://pzwiki.net/wiki/RakeHead>`_
-     - 0.12%
+     - 0.13%
    * - `Base.WaterDishEmpty <https://pzwiki.net/wiki/WaterDishEmpty>`_
-     - 0.12%
+     - 0.13%
    * - `Baseball Bat <https://pzwiki.net/wiki/BaseballBat>`_
-     - 0.09%
+     - 0.10%
    * - `Cordless Phone <https://pzwiki.net/wiki/CordlessPhone>`_
-     - 0.09%
+     - 0.10%
    * - `Field Hockey Stick <https://pzwiki.net/wiki/FieldHockeyStick>`_
-     - 0.09%
+     - 0.10%
    * - `Glue <https://pzwiki.net/wiki/Glue>`_
-     - 0.09%
+     - 0.10%
    * - `Hair Gel <https://pzwiki.net/wiki/Hairgel>`_
-     - 0.09%
+     - 0.10%
    * - `Ice Hockey Stick <https://pzwiki.net/wiki/IceHockeyStick>`_
-     - 0.09%
+     - 0.10%
    * - `Lacrosse Stick <https://pzwiki.net/wiki/LaCrosseStick>`_
-     - 0.09%
+     - 0.10%
    * - `Marker - Black <https://pzwiki.net/wiki/MarkerBlack>`_
-     - 0.09%
+     - 0.10%
    * - `Poncho <https://pzwiki.net/wiki/PonchoGreenDOWN>`_
-     - 0.09%
+     - 0.10%
    * - `Scissors <https://pzwiki.net/wiki/Scissors>`_
-     - 0.09%
+     - 0.10%
    * - `Safety Scissors <https://pzwiki.net/wiki/ScissorsBlunt>`_
-     - 0.09%
+     - 0.10%
    * - `Adhesive Tape <https://pzwiki.net/wiki/Scotchtape>`_
-     - 0.09%
+     - 0.10%
    * - `Scrap Metal <https://pzwiki.net/wiki/ScrapMetal>`_
-     - 0.09%
+     - 0.10%
    * - `Snow Shovel <https://pzwiki.net/wiki/SnowShovel>`_
-     - 0.09%
+     - 0.10%
    * - `Handheld Game Console <https://pzwiki.net/wiki/VideoGame>`_
-     - 0.09%
+     - 0.10%
    * - `Banjo <https://pzwiki.net/wiki/Banjo>`_
-     - 0.06%
+     - 0.07%
    * - `Garden Hoe <https://pzwiki.net/wiki/GardenHoe>`_
-     - 0.06%
+     - 0.07%
    * - `Jack <https://pzwiki.net/wiki/Jack>`_
-     - 0.06%
+     - 0.07%
    * - `Keytar <https://pzwiki.net/wiki/Keytar>`_
-     - 0.06%
+     - 0.07%
    * - `ValuTech Radio <https://pzwiki.net/wiki/RadioBlack>`_
-     - 0.06%
+     - 0.07%
    * - `Military Shirt - Green Camo <https://pzwiki.net/wiki/Shirt_CamoGreen>`_
-     - 0.06%
+     - 0.07%
    * - `Boots <https://pzwiki.net/wiki/Shoes_BlackBoots>`_
-     - 0.06%
+     - 0.07%
    * - `Military Shorts - Green Camo <https://pzwiki.net/wiki/Shorts_CamoGreenLong>`_
-     - 0.06%
+     - 0.07%
    * - `Military Pants - Green Camo <https://pzwiki.net/wiki/Trousers_CamoGreen>`_
-     - 0.06%
+     - 0.07%
    * - `Military T-shirt <https://pzwiki.net/wiki/Tshirt_ArmyGreen>`_
-     - 0.06%
+     - 0.07%
    * - `Military T-shirt - Green Camo <https://pzwiki.net/wiki/Tshirt_CamoGreen>`_
-     - 0.06%
+     - 0.07%
    * - `Long Sleeve T-shirt <https://pzwiki.net/wiki/Tshirt_LongSleeve_SuperColor>`_
-     - 0.06%
+     - 0.07%
    * - `T-shirt <https://pzwiki.net/wiki/Tshirt_SuperColor>`_
-     - 0.06%
+     - 0.07%
    * - `T-shirt - Tie Dye <https://pzwiki.net/wiki/Tshirt_TieDye>`_
-     - 0.06%
+     - 0.07%
    * - `Violin <https://pzwiki.net/wiki/Violin>`_
-     - 0.06%
+     - 0.07%
    * - `Wood Glue <https://pzwiki.net/wiki/Woodglue>`_
-     - 0.06%
+     - 0.07%
    * - `Metal Baseball Bat <https://pzwiki.net/wiki/BaseballBat_Metal>`_
      - 0.06%
    * - `Megaphone <https://pzwiki.net/wiki/Bullhorn>`_
@@ -47112,35 +47128,35 @@ CrateRandomJunk
    * - `Water Purification Tablets <https://pzwiki.net/wiki/WaterPurificationTablets>`_
      - 0.06%
    * - `Cheap Sleeping Bag (Packed) <https://pzwiki.net/wiki/SleepingBag_Cheap_Blue_Packed>`_
-     - 0.04%
+     - 0.05%
    * - `Cheap Sleeping Bag (Packed) <https://pzwiki.net/wiki/SleepingBag_Cheap_Green2_Packed>`_
-     - 0.04%
+     - 0.05%
    * - `Cheap Sleeping Bag (Packed) <https://pzwiki.net/wiki/SleepingBag_Cheap_Green_Packed>`_
-     - 0.04%
+     - 0.05%
    * - `Garden Fork <https://pzwiki.net/wiki/GardenFork>`_
-     - 0.03%
+     - 0.04%
    * - `Acoustic Guitar <https://pzwiki.net/wiki/GuitarAcoustic>`_
-     - 0.03%
+     - 0.04%
    * - `Electric Bass <https://pzwiki.net/wiki/GuitarElectricBass>`_
-     - 0.03%
+     - 0.04%
    * - `Electric Guitar <https://pzwiki.net/wiki/GuitarElectric>`_
-     - 0.03%
+     - 0.04%
    * - `Hand Scythe <https://pzwiki.net/wiki/HandScythe>`_
-     - 0.03%
+     - 0.04%
    * - `Sweater <https://pzwiki.net/wiki/Jumper_DiamondPatternTINT>`_
-     - 0.03%
+     - 0.04%
    * - `Loupe <https://pzwiki.net/wiki/Loupe>`_
-     - 0.03%
+     - 0.04%
    * - `Premium Technologies Radio <https://pzwiki.net/wiki/RadioRed>`_
-     - 0.03%
+     - 0.04%
    * - `Rubber Boots <https://pzwiki.net/wiki/Shoes_Wellies>`_
-     - 0.03%
+     - 0.04%
    * - `Trophy <https://pzwiki.net/wiki/TrophyBronze>`_
-     - 0.03%
+     - 0.04%
    * - `T-shirt - TIS <https://pzwiki.net/wiki/Tshirt_IndieStoneDECAL>`_
-     - 0.03%
+     - 0.04%
    * - `Toys-R-Mine Walkie Talkie <https://pzwiki.net/wiki/WalkieTalkie1>`_
-     - 0.03%
+     - 0.04%
    * - `Hiking Backpack <https://pzwiki.net/wiki/Bag_NormalHikingBag>`_
      - 0.03%
    * - `Canteen <https://pzwiki.net/wiki/Canteen>`_
@@ -47650,11 +47666,11 @@ CrateRandomJunk
    * - `ValuTech Walkie Talkie <https://pzwiki.net/wiki/WalkieTalkie2>`_
      - 0.02%
    * - `Big Hiking Backpack <https://pzwiki.net/wiki/Bag_BigHikingBag>`_
-     - 0.01%
+     - 0.02%
    * - `Miner Helmet <https://pzwiki.net/wiki/Hat_HardHat_Miner>`_
-     - 0.01%
+     - 0.02%
    * - `Fingerless Gloves - Leather <https://pzwiki.net/wiki/Gloves_FingerlessLeatherGloves>`_
-     - 0.01%
+     - 0.02%
    * - `Premium Tech. Walkie Talkie <https://pzwiki.net/wiki/WalkieTalkie3>`_
      - 0.01%
    * - `Wood Axe <https://pzwiki.net/wiki/WoodAxe>`_
@@ -49033,73 +49049,73 @@ CrateTailoring
    * - Item
      - Estimated Chance
    * - `Sewing Pattern <https://pzwiki.net/wiki/SewingPattern>`_
-     - 98.92%
-   * - `Industrial Dye <https://pzwiki.net/wiki/IndustrialDye>`_
-     - 70.66%
+     - 119.63%
    * - `Thread <https://pzwiki.net/wiki/Thread>`_
-     - 42.40%
+     - 51.27%
    * - `Needle <https://pzwiki.net/wiki/Needle>`_
-     - 28.26%
+     - 34.18%
    * - `Shirt - Formal <https://pzwiki.net/wiki/Shirt_FormalWhite>`_
-     - 22.61%
+     - 27.34%
    * - `Suit Pants <https://pzwiki.net/wiki/Trousers_Suit>`_
-     - 22.61%
+     - 27.34%
    * - `Suit Pants <https://pzwiki.net/wiki/Trousers_SuitTEXTURE>`_
-     - 22.61%
+     - 27.34%
    * - `Denim Strips <https://pzwiki.net/wiki/DenimStrips>`_
-     - 14.13%
+     - 17.09%
    * - `Leather Strips <https://pzwiki.net/wiki/LeatherStrips>`_
-     - 14.13%
+     - 17.09%
    * - `Awl <https://pzwiki.net/wiki/Awl>`_
-     - 11.31%
+     - 13.67%
    * - `Shirt - Formal <https://pzwiki.net/wiki/Shirt_FormalTINT>`_
-     - 11.31%
+     - 13.67%
    * - `Sewing Kit <https://pzwiki.net/wiki/SewingKit>`_
-     - 8.48%
+     - 10.25%
    * - `Buckle <https://pzwiki.net/wiki/Buckle>`_
-     - 5.65%
+     - 6.84%
    * - `Tailoring I: "Basic Clothing Repair" <https://pzwiki.net/wiki/BookTailoring1>`_
-     - 2.83%
+     - 3.42%
    * - `Hoodie <https://pzwiki.net/wiki/HoodieDOWN_WhiteTINT>`_
-     - 2.83%
+     - 3.42%
    * - `Shirt - Denim <https://pzwiki.net/wiki/Shirt_Denim>`_
-     - 2.83%
+     - 3.42%
    * - `Shirt - Lumberjack <https://pzwiki.net/wiki/Shirt_Lumberjack>`_
-     - 2.83%
+     - 3.42%
    * - `Shirt - Lumberjack <https://pzwiki.net/wiki/Shirt_Lumberjack_TINT>`_
-     - 2.83%
+     - 3.42%
    * - `Jeans <https://pzwiki.net/wiki/Trousers_Denim>`_
-     - 2.83%
+     - 3.42%
    * - `Jeans - Baggy <https://pzwiki.net/wiki/Trousers_JeanBaggy>`_
-     - 2.83%
+     - 3.42%
    * - `Tailoring II: "From Rags to Royalty: A Sewing Guide" <https://pzwiki.net/wiki/BookTailoring2>`_
-     - 1.41%
+     - 1.71%
+   * - `Industrial Dye <https://pzwiki.net/wiki/IndustrialDye>`_
+     - 1.71%
    * - `Tailoring III: "Haute Couture Tailoring Methods" <https://pzwiki.net/wiki/BookTailoring3>`_
-     - 0.71%
+     - 0.85%
    * - `Magazine: Punk Fashion - From Trash to Thrash <https://pzwiki.net/wiki/TailoringMag2>`_
-     - 0.71%
+     - 0.85%
    * - `Magazine: Leather Crafts <https://pzwiki.net/wiki/TailoringMag4>`_
-     - 0.71%
+     - 0.85%
    * - `Magazine: Cowboy Living <https://pzwiki.net/wiki/TailoringMag5>`_
-     - 0.71%
+     - 0.85%
    * - `Magazine: Fun in the Woods! <https://pzwiki.net/wiki/TailoringMag7>`_
-     - 0.71%
+     - 0.85%
    * - `Magazine: Outdoor Gear, Done Right <https://pzwiki.net/wiki/TailoringMag8>`_
-     - 0.71%
+     - 0.85%
    * - `Magazine: Alpine Explorers <https://pzwiki.net/wiki/TailoringMag9>`_
-     - 0.71%
+     - 0.85%
    * - `Tailoring IV: "Modern Patterns from the Catwalks of Paris" <https://pzwiki.net/wiki/BookTailoring4>`_
-     - 0.14%
+     - 0.17%
    * - `Magazine: Ancient Tailoring <https://pzwiki.net/wiki/TailoringMag1>`_
-     - 0.14%
+     - 0.17%
    * - `Magazine: Medieval Peasant Clothing <https://pzwiki.net/wiki/TailoringMag3>`_
-     - 0.14%
+     - 0.17%
    * - `Magazine: Real Gladiators <https://pzwiki.net/wiki/TailoringMag6>`_
-     - 0.14%
+     - 0.17%
    * - `Magazine: Homespun <https://pzwiki.net/wiki/TailoringMag10>`_
-     - 0.14%
+     - 0.17%
    * - `Tailoring V: "Textile Production and Manufacturing Techniques" <https://pzwiki.net/wiki/BookTailoring5>`_
-     - 0.07%
+     - 0.09%
 
 .. _procedural-distribution-CrateTea:
 
@@ -49167,7 +49183,7 @@ CrateTools
 
 **Properties:**
 
-- :ref:`procedural-distributions-property-rolls`: 4
+- :ref:`procedural-distributions-property-rolls`: 3
 
 .. list-table::
    :header-rows: 1
@@ -49176,149 +49192,149 @@ CrateTools
    * - Item
      - Estimated Chance
    * - `Whetstone <https://pzwiki.net/wiki/Whetstone>`_
-     - 19.53%
+     - 14.65%
    * - `Measuring Tape <https://pzwiki.net/wiki/MeasuringTape>`_
-     - 19.53%
+     - 14.65%
    * - `Wood Saw <https://pzwiki.net/wiki/GardenSaw>`_
-     - 15.62%
-   * - `Gardening Trowel <https://pzwiki.net/wiki/HandShovel>`_
-     - 15.62%
-   * - `Leaf Rake <https://pzwiki.net/wiki/LeafRake>`_
-     - 15.62%
-   * - `Rake <https://pzwiki.net/wiki/Rake>`_
-     - 15.62%
-   * - `Funnel <https://pzwiki.net/wiki/Funnel>`_
-     - 15.62%
-   * - `Rubber Hose <https://pzwiki.net/wiki/RubberHose>`_
-     - 15.62%
-   * - `Twine <https://pzwiki.net/wiki/Twine>`_
-     - 15.62%
-   * - `Screwdriver <https://pzwiki.net/wiki/Screwdriver>`_
      - 11.72%
+   * - `Gardening Trowel <https://pzwiki.net/wiki/HandShovel>`_
+     - 11.72%
+   * - `Leaf Rake <https://pzwiki.net/wiki/LeafRake>`_
+     - 11.72%
+   * - `Rake <https://pzwiki.net/wiki/Rake>`_
+     - 11.72%
+   * - `Funnel <https://pzwiki.net/wiki/Funnel>`_
+     - 11.72%
+   * - `Rubber Hose <https://pzwiki.net/wiki/RubberHose>`_
+     - 11.72%
+   * - `Twine <https://pzwiki.net/wiki/Twine>`_
+     - 11.72%
+   * - `Screwdriver <https://pzwiki.net/wiki/Screwdriver>`_
+     - 8.79%
    * - `Spade <https://pzwiki.net/wiki/Shovel>`_
-     - 7.81%
+     - 5.86%
    * - `Shovel <https://pzwiki.net/wiki/Shovel2>`_
-     - 7.81%
+     - 5.86%
    * - `Lug Wrench <https://pzwiki.net/wiki/LugWrench>`_
-     - 7.81%
+     - 5.86%
    * - `Ratchet Wrench <https://pzwiki.net/wiki/Ratchet>`_
-     - 7.81%
+     - 5.86%
    * - `Tire Iron <https://pzwiki.net/wiki/TireIron>`_
-     - 7.81%
+     - 5.86%
    * - `Tire Pump <https://pzwiki.net/wiki/TirePump>`_
-     - 7.81%
+     - 5.86%
    * - `Claw Hammer <https://pzwiki.net/wiki/Hammer>`_
-     - 7.81%
+     - 5.86%
    * - `Hand Drill <https://pzwiki.net/wiki/HandDrill>`_
-     - 7.81%
+     - 5.86%
    * - `Pipe Wrench <https://pzwiki.net/wiki/PipeWrench>`_
-     - 7.81%
+     - 5.86%
    * - `Pliers <https://pzwiki.net/wiki/Pliers>`_
-     - 7.81%
+     - 5.86%
    * - `Hacksaw <https://pzwiki.net/wiki/Saw>`_
-     - 7.81%
+     - 5.86%
    * - `Plastering Trowel <https://pzwiki.net/wiki/PlasterTrowel>`_
-     - 7.81%
+     - 5.86%
    * - `Duct Tape <https://pzwiki.net/wiki/DuctTape>`_
-     - 7.81%
+     - 5.86%
    * - `Medium Handle <https://pzwiki.net/wiki/Handle>`_
-     - 7.81%
+     - 5.86%
    * - `Box of Nails <https://pzwiki.net/wiki/NailsBox>`_
-     - 7.81%
+     - 5.86%
    * - `Nuts and Bolts <https://pzwiki.net/wiki/NutsBolts>`_
-     - 7.81%
+     - 5.86%
    * - `Small Handle <https://pzwiki.net/wiki/SmallHandle>`_
-     - 7.81%
+     - 5.86%
    * - `Wooden Rod <https://pzwiki.net/wiki/WoodenStick2>`_
-     - 7.81%
+     - 5.86%
    * - `Garden Hoe <https://pzwiki.net/wiki/GardenHoe>`_
-     - 3.91%
+     - 2.93%
    * - `Snow Shovel <https://pzwiki.net/wiki/SnowShovel>`_
-     - 3.91%
+     - 2.93%
    * - `Club Hammer <https://pzwiki.net/wiki/ClubHammer>`_
-     - 3.91%
+     - 2.93%
    * - `Crowbar <https://pzwiki.net/wiki/Crowbar>`_
-     - 3.91%
+     - 2.93%
    * - `Wooden Mallet <https://pzwiki.net/wiki/WoodenMallet>`_
-     - 3.91%
+     - 2.93%
    * - `Ball-peen Hammer <https://pzwiki.net/wiki/BallPeenHammer>`_
-     - 3.91%
+     - 2.93%
    * - `Welding Torch <https://pzwiki.net/wiki/BlowTorch>`_
-     - 3.91%
+     - 2.93%
    * - `Bolt Cutters <https://pzwiki.net/wiki/BoltCutters>`_
-     - 3.91%
+     - 2.93%
    * - `Carpentry Chisel <https://pzwiki.net/wiki/CarpentryChisel>`_
-     - 3.91%
+     - 2.93%
    * - `Vise Grips <https://pzwiki.net/wiki/ViseGrips>`_
-     - 3.91%
+     - 2.93%
    * - `Large Handle <https://pzwiki.net/wiki/LongHandle>`_
-     - 3.91%
+     - 2.93%
    * - `Long Stick <https://pzwiki.net/wiki/LongStick>`_
-     - 3.91%
+     - 2.93%
    * - `Rope <https://pzwiki.net/wiki/Rope>`_
-     - 3.91%
+     - 2.93%
    * - `Box of Screws <https://pzwiki.net/wiki/ScrewsBox>`_
-     - 3.91%
+     - 2.93%
    * - `Garden Fork <https://pzwiki.net/wiki/GardenFork>`_
-     - 1.95%
+     - 1.46%
    * - `Hatchet <https://pzwiki.net/wiki/HandAxe>`_
-     - 1.95%
+     - 1.46%
    * - `Hand Fork <https://pzwiki.net/wiki/HandFork>`_
-     - 1.95%
+     - 1.46%
    * - `Hand Scythe <https://pzwiki.net/wiki/HandScythe>`_
-     - 1.95%
+     - 1.46%
    * - `Rake Head <https://pzwiki.net/wiki/RakeHead>`_
-     - 1.95%
+     - 1.46%
    * - `Scythe <https://pzwiki.net/wiki/Scythe>`_
-     - 1.95%
+     - 1.46%
    * - `Jack <https://pzwiki.net/wiki/Jack>`_
-     - 1.95%
+     - 1.46%
    * - `Large Knife <https://pzwiki.net/wiki/LargeKnife>`_
-     - 1.95%
+     - 1.46%
    * - `Calipers <https://pzwiki.net/wiki/Calipers>`_
-     - 1.95%
+     - 1.46%
    * - `File <https://pzwiki.net/wiki/File>`_
-     - 1.95%
+     - 1.46%
    * - `Mason's Chisel <https://pzwiki.net/wiki/MasonsChisel>`_
-     - 1.95%
+     - 1.46%
    * - `Mason's Trowel <https://pzwiki.net/wiki/MasonsTrowel>`_
-     - 1.95%
+     - 1.46%
    * - `Metalworking Chisel <https://pzwiki.net/wiki/MetalworkingChisel>`_
-     - 1.95%
+     - 1.46%
    * - `Metalworking Punch <https://pzwiki.net/wiki/MetalworkingPunch>`_
-     - 1.95%
+     - 1.46%
    * - `Sheet Metal Snips <https://pzwiki.net/wiki/SheetMetalSnips>`_
-     - 1.95%
+     - 1.46%
    * - `Small File Set <https://pzwiki.net/wiki/SmallFileSet>`_
-     - 1.95%
+     - 1.46%
    * - `Small Punch and Chisel Set <https://pzwiki.net/wiki/SmallPunchSet>`_
-     - 1.95%
+     - 1.46%
    * - `Small Hacksaw <https://pzwiki.net/wiki/SmallSaw>`_
-     - 1.95%
+     - 1.46%
    * - `Tongs <https://pzwiki.net/wiki/Tongs>`_
-     - 1.95%
+     - 1.46%
    * - `Epoxy <https://pzwiki.net/wiki/Epoxy>`_
-     - 1.95%
+     - 1.46%
    * - `Heavy Chain <https://pzwiki.net/wiki/HeavyChain>`_
-     - 1.95%
+     - 1.46%
    * - `Wood Glue <https://pzwiki.net/wiki/Woodglue>`_
-     - 1.95%
+     - 1.46%
    * - `Pickaxe <https://pzwiki.net/wiki/PickAxe>`_
-     - 0.98%
+     - 0.73%
    * - `Pocket Knife <https://pzwiki.net/wiki/KnifePocket>`_
-     - 0.20%
+     - 0.15%
    * - `Metalworking Pliers <https://pzwiki.net/wiki/MetalworkingPliers>`_
-     - 0.20%
+     - 0.15%
    * - `Firefighter Axe <https://pzwiki.net/wiki/Axe>`_
-     - 0.10%
+     - 0.07%
    * - `Wood Axe <https://pzwiki.net/wiki/WoodAxe>`_
-     - 0.05%
+     - 0.04%
    * - `Machete <https://pzwiki.net/wiki/Machete>`_
-     - 0.02%
+     - 0.01%
    * - `Sledgehammer <https://pzwiki.net/wiki/Sledgehammer>`_
-     - 0.02%
+     - 0.01%
    * - `Sledgehammer <https://pzwiki.net/wiki/Sledgehammer2>`_
-     - 0.02%
+     - 0.01%
 
 .. _procedural-distribution-CrateToolsOld:
 
@@ -49328,7 +49344,7 @@ CrateToolsOld
 **Properties:**
 
 - :ref:`procedural-distributions-property-isWorn`: Yes
-- :ref:`procedural-distributions-property-rolls`: 4
+- :ref:`procedural-distributions-property-rolls`: 3
 
 .. list-table::
    :header-rows: 1
@@ -49337,125 +49353,125 @@ CrateToolsOld
    * - Item
      - Estimated Chance
    * - `Fleshing Tool <https://pzwiki.net/wiki/Fleshing_Tool>`_
-     - 15.38%
+     - 11.53%
    * - `Funnel <https://pzwiki.net/wiki/Funnel>`_
-     - 15.38%
+     - 11.53%
    * - `Wood Saw <https://pzwiki.net/wiki/GardenSaw>`_
-     - 15.38%
+     - 11.53%
    * - `Gardening Trowel <https://pzwiki.net/wiki/HandShovel>`_
-     - 15.38%
+     - 11.53%
    * - `Leaf Rake <https://pzwiki.net/wiki/LeafRake>`_
-     - 15.38%
+     - 11.53%
    * - `Plastering Trowel <https://pzwiki.net/wiki/PlasterTrowel>`_
-     - 15.38%
+     - 11.53%
    * - `Rake <https://pzwiki.net/wiki/Rake>`_
-     - 15.38%
+     - 11.53%
    * - `Ratchet Wrench <https://pzwiki.net/wiki/Ratchet>`_
-     - 15.38%
+     - 11.53%
    * - `Screwdriver <https://pzwiki.net/wiki/Screwdriver>`_
-     - 15.38%
+     - 11.53%
    * - `Whetstone <https://pzwiki.net/wiki/Whetstone>`_
-     - 15.38%
+     - 11.53%
    * - `Welding Torch <https://pzwiki.net/wiki/BlowTorch>`_
-     - 12.30%
+     - 9.23%
    * - `Bolt Cutters <https://pzwiki.net/wiki/BoltCutters>`_
-     - 12.30%
+     - 9.23%
    * - `Claw Hammer <https://pzwiki.net/wiki/HammerForged>`_
-     - 12.30%
+     - 9.23%
    * - `Heavy Chain <https://pzwiki.net/wiki/HeavyChain>`_
-     - 12.30%
+     - 9.23%
    * - `Large Hook <https://pzwiki.net/wiki/LargeHook>`_
-     - 12.30%
+     - 9.23%
    * - `Pliers <https://pzwiki.net/wiki/Pliers>`_
-     - 12.30%
+     - 9.23%
    * - `Hacksaw <https://pzwiki.net/wiki/Saw>`_
-     - 12.30%
+     - 9.23%
    * - `Tire Pump <https://pzwiki.net/wiki/TirePump>`_
-     - 12.30%
+     - 9.23%
    * - `Wrench <https://pzwiki.net/wiki/Wrench>`_
-     - 12.30%
+     - 9.23%
    * - `Ball-peen Hammer <https://pzwiki.net/wiki/BallPeenHammerForged>`_
-     - 9.23%
+     - 6.92%
    * - `Pipe Wrench <https://pzwiki.net/wiki/PipeWrench>`_
-     - 9.23%
+     - 6.92%
    * - `Club Hammer <https://pzwiki.net/wiki/ClubHammerForged>`_
-     - 6.15%
+     - 4.61%
    * - `Crowbar <https://pzwiki.net/wiki/CrowbarForged>`_
-     - 6.15%
+     - 4.61%
    * - `Hand Drill <https://pzwiki.net/wiki/HandDrill>`_
-     - 6.15%
+     - 4.61%
    * - `Lug Wrench <https://pzwiki.net/wiki/LugWrench>`_
-     - 6.15%
+     - 4.61%
    * - `Sheet Metal Snips <https://pzwiki.net/wiki/SheetMetalSnips>`_
-     - 6.15%
+     - 4.61%
    * - `Shovel <https://pzwiki.net/wiki/Shovel2>`_
-     - 6.15%
+     - 4.61%
    * - `Spade <https://pzwiki.net/wiki/SpadeForged>`_
-     - 6.15%
+     - 4.61%
    * - `Tire Iron <https://pzwiki.net/wiki/TireIron>`_
-     - 6.15%
+     - 4.61%
    * - `Vise Grips <https://pzwiki.net/wiki/ViseGrips>`_
-     - 6.15%
+     - 4.61%
    * - `Wooden Mallet <https://pzwiki.net/wiki/WoodenMallet>`_
-     - 6.15%
+     - 4.61%
    * - `Calipers <https://pzwiki.net/wiki/Calipers>`_
-     - 3.08%
+     - 2.31%
    * - `File <https://pzwiki.net/wiki/File>`_
-     - 3.08%
+     - 2.31%
    * - `Garden Hoe <https://pzwiki.net/wiki/GardenHoeForged>`_
-     - 3.08%
+     - 2.31%
    * - `Mason's Chisel <https://pzwiki.net/wiki/MasonsChisel>`_
-     - 3.08%
+     - 2.31%
    * - `Mason's Trowel <https://pzwiki.net/wiki/MasonsTrowel>`_
-     - 3.08%
+     - 2.31%
    * - `Metalworking Chisel <https://pzwiki.net/wiki/MetalworkingChisel>`_
-     - 3.08%
+     - 2.31%
    * - `Metalworking Punch <https://pzwiki.net/wiki/MetalworkingPunch>`_
-     - 3.08%
+     - 2.31%
    * - `Shears <https://pzwiki.net/wiki/SheepShearsForged>`_
-     - 3.08%
+     - 2.31%
    * - `Small File Set <https://pzwiki.net/wiki/SmallFileSet>`_
-     - 3.08%
+     - 2.31%
    * - `Small Punch and Chisel Set <https://pzwiki.net/wiki/SmallPunchSet>`_
-     - 3.08%
+     - 2.31%
    * - `Small Hacksaw <https://pzwiki.net/wiki/SmallSaw>`_
-     - 3.08%
+     - 2.31%
    * - `Snow Shovel <https://pzwiki.net/wiki/SnowShovel>`_
-     - 3.08%
+     - 2.31%
    * - `Tongs <https://pzwiki.net/wiki/Tongs>`_
-     - 3.08%
+     - 2.31%
    * - `Gaff Hook <https://pzwiki.net/wiki/Gaffhook>`_
-     - 1.54%
+     - 1.15%
    * - `Garden Fork <https://pzwiki.net/wiki/GardenFork_Forged>`_
-     - 1.54%
+     - 1.15%
    * - `Hatchet <https://pzwiki.net/wiki/HandAxeForged>`_
-     - 1.54%
+     - 1.15%
    * - `Hand Axe <https://pzwiki.net/wiki/HandAxe_Old>`_
-     - 1.54%
+     - 1.15%
    * - `Hand Fork <https://pzwiki.net/wiki/HandFork>`_
-     - 1.54%
+     - 1.15%
    * - `Hand Scythe <https://pzwiki.net/wiki/HandScytheForged>`_
-     - 1.54%
+     - 1.15%
    * - `Large Knife <https://pzwiki.net/wiki/LargeKnife>`_
-     - 1.54%
+     - 1.15%
    * - `Auger Drill <https://pzwiki.net/wiki/OldDrill>`_
-     - 1.54%
+     - 1.15%
    * - `Scythe <https://pzwiki.net/wiki/ScytheForged>`_
-     - 1.54%
+     - 1.15%
    * - `Metalworking Pliers <https://pzwiki.net/wiki/MetalworkingPliers>`_
-     - 0.77%
+     - 0.58%
    * - `Pickaxe <https://pzwiki.net/wiki/PickAxeForged>`_
-     - 0.77%
+     - 0.58%
    * - `Axe <https://pzwiki.net/wiki/Axe_Old>`_
-     - 0.08%
+     - 0.06%
    * - `Wood Axe <https://pzwiki.net/wiki/WoodAxeForged>`_
-     - 0.04%
+     - 0.03%
    * - `Machete <https://pzwiki.net/wiki/MacheteForged>`_
-     - 0.02%
+     - 0.01%
    * - `Sledgehammer <https://pzwiki.net/wiki/Sledgehammer>`_
-     - 0.02%
+     - 0.01%
    * - `Sledgehammer <https://pzwiki.net/wiki/SledgehammerForged>`_
-     - 0.02%
+     - 0.01%
 
 .. _procedural-distribution-CrateTortillaChips:
 
@@ -74246,7 +74262,7 @@ FilingCabinetGeneric
 
 **Properties:**
 
-- :ref:`procedural-distributions-property-rolls`: 4
+- :ref:`procedural-distributions-property-rolls`: 5
 
 .. list-table::
    :header-rows: 1
@@ -74255,26 +74271,160 @@ FilingCabinetGeneric
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 187.95%
+     - 336.17%
    * - `Sheet of Paper <https://pzwiki.net/wiki/SheetPaper2>`_
-     - 129.22%
-   * - `Handwritten Letter <https://pzwiki.net/wiki/LetterHandwritten>`_
-     - 35.24%
-   * - `Index Card <https://pzwiki.net/wiki/IndexCard>`_
-     - 35.24%
+     - 90.86%
+   * - `Note <https://pzwiki.net/wiki/Note>`_
+     - 27.26%
+   * - `Notepad <https://pzwiki.net/wiki/Notepad>`_
+     - 9.99%
+   * - `Clipboard <https://pzwiki.net/wiki/Clipboard>`_
+     - 9.54%
    * - `Notebook <https://pzwiki.net/wiki/Notebook>`_
-     - 11.75%
-   * - `Business Card <https://pzwiki.net/wiki/BusinessCard>`_
-     - 0.12%
+     - 5.45%
+   * - `Calculator <https://pzwiki.net/wiki/Calculator>`_
+     - 0.91%
+   * - `Eraser <https://pzwiki.net/wiki/Eraser>`_
+     - 0.91%
+   * - `Scissors <https://pzwiki.net/wiki/Scissors>`_
+     - 0.91%
+   * - `Adhesive Tape <https://pzwiki.net/wiki/Scotchtape>`_
+     - 0.91%
+   * - `Alcohol Wipes <https://pzwiki.net/wiki/AlcoholWipes>`_
+     - 0.91%
+   * - `Bandage - Adhesive <https://pzwiki.net/wiki/Bandaid>`_
+     - 0.91%
+   * - `Granola Bar <https://pzwiki.net/wiki/GranolaBar>`_
+     - 0.91%
+   * - `Peppermint Candy <https://pzwiki.net/wiki/Peppermint>`_
+     - 0.91%
    * - `Cashbox <https://pzwiki.net/wiki/Cashbox>`_
-     - 0.12%
+     - 0.91%
    * - `Cigar Box <https://pzwiki.net/wiki/CigarBox>`_
-     - 0.12%
+     - 0.91%
    * - `Comic Book <https://pzwiki.net/wiki/ComicBook>`_
-     - 0.12%
+     - 0.91%
    * - `Flask <https://pzwiki.net/wiki/Flask>`_
-     - 0.12%
+     - 0.91%
+   * - `Key <https://pzwiki.net/wiki/Key1>`_
+     - 0.91%
+   * - `Vehicle Key <https://pzwiki.net/wiki/CarKey>`_
+     - 0.91%
+   * - `Box of Adhesive Tape <https://pzwiki.net/wiki/AdhesiveTapeBox>`_
+     - 0.45%
+   * - `Pen - Blue <https://pzwiki.net/wiki/BluePen>`_
+     - 0.45%
+   * - `Glue <https://pzwiki.net/wiki/Glue>`_
+     - 0.45%
+   * - `Box of Paperclips <https://pzwiki.net/wiki/PaperclipBox>`_
+     - 0.45%
+   * - `Rubber Band <https://pzwiki.net/wiki/RubberBand>`_
+     - 0.45%
+   * - `Antidepressants <https://pzwiki.net/wiki/PillsAntiDep>`_
+     - 0.45%
+   * - `Beta Blockers <https://pzwiki.net/wiki/PillsBeta>`_
+     - 0.45%
+   * - `Painkillers <https://pzwiki.net/wiki/Pills>`_
+     - 0.45%
+   * - `Sleeping Pills <https://pzwiki.net/wiki/PillsSleepingTablets>`_
+     - 0.45%
+   * - `Pen - Green <https://pzwiki.net/wiki/GreenPen>`_
+     - 0.23%
+   * - `Marker - Black <https://pzwiki.net/wiki/MarkerBlack>`_
+     - 0.23%
+   * - `Marker - Blue <https://pzwiki.net/wiki/MarkerBlue>`_
+     - 0.23%
+   * - `Marker - Green <https://pzwiki.net/wiki/MarkerGreen>`_
+     - 0.23%
+   * - `Marker - Red <https://pzwiki.net/wiki/MarkerRed>`_
+     - 0.23%
+   * - `Pen - Black <https://pzwiki.net/wiki/Pen>`_
+     - 0.23%
+   * - `Pencil <https://pzwiki.net/wiki/Pencil>`_
+     - 0.23%
+   * - `Pen - Red <https://pzwiki.net/wiki/RedPen>`_
+     - 0.23%
+   * - `Tie <https://pzwiki.net/wiki/Tie_Full>`_
+     - 0.23%
+   * - `Tie - Clip-on <https://pzwiki.net/wiki/Tie_Worn>`_
+     - 0.23%
+   * - `Milk Chocolate Bar <https://pzwiki.net/wiki/Chocolate>`_
+     - 0.18%
+   * - `Eye Makeup <https://pzwiki.net/wiki/MakeupEyeshadow>`_
+     - 0.14%
+   * - `Foundation Makeup <https://pzwiki.net/wiki/MakeupFoundation>`_
+     - 0.14%
+   * - `Lipstick <https://pzwiki.net/wiki/Lipstick>`_
+     - 0.14%
+   * - `SnikSnak Bar <https://pzwiki.net/wiki/Chocolate_SnikSnak>`_
+     - 0.09%
+   * - `High Visibility Vest <https://pzwiki.net/wiki/Vest_HighViz>`_
+     - 0.09%
+   * - `Cork Noteboard <https://pzwiki.net/wiki/Mov_CorkBoard>`_
+     - 0.05%
+   * - `Wall Clock <https://pzwiki.net/wiki/Mov_WallClock>`_
+     - 0.05%
+   * - `Butterchunkers Bar <https://pzwiki.net/wiki/Chocolate_Butterchunkers>`_
+     - 0.05%
+   * - `Candy Package <https://pzwiki.net/wiki/CandyPackage>`_
+     - 0.05%
+   * - `Chips - Plain <https://pzwiki.net/wiki/Crisps>`_
+     - 0.05%
+   * - `Chips - Barbecue <https://pzwiki.net/wiki/Crisps2>`_
+     - 0.05%
+   * - `Chips - Salt & Vinegar <https://pzwiki.net/wiki/Crisps3>`_
+     - 0.05%
+   * - `Chips - Sour Cream & Onion <https://pzwiki.net/wiki/Crisps4>`_
+     - 0.05%
+   * - `Chocolate Candy <https://pzwiki.net/wiki/Chocolate_Candy>`_
+     - 0.05%
+   * - `Crackle Bar <https://pzwiki.net/wiki/Chocolate_Crackle>`_
+     - 0.05%
+   * - `Tortilla Chips <https://pzwiki.net/wiki/TortillaChips>`_
+     - 0.05%
+   * - `Digital Watch <https://pzwiki.net/wiki/WristWatch_Left_DigitalRed>`_
+     - 0.05%
+   * - `Digital Watch <https://pzwiki.net/wiki/WristWatch_Left_DigitalBlack>`_
+     - 0.05%
+   * - `Wrist Watch - Classic <https://pzwiki.net/wiki/WristWatch_Left_ClassicBlack>`_
+     - 0.05%
+   * - `Wrist Watch - Classic <https://pzwiki.net/wiki/WristWatch_Left_ClassicBrown>`_
+     - 0.05%
+   * - `Gold Earrings - Stud <https://pzwiki.net/wiki/Earring_Stud_Gold>`_
+     - 0.02%
+   * - `Silver Earrings - Stud <https://pzwiki.net/wiki/Earring_Stud_Silver>`_
+     - 0.02%
+   * - `Box of Chocolates <https://pzwiki.net/wiki/Chocolate_HeartBox>`_
+     - 0.01%
    * - `Money Bundle <https://pzwiki.net/wiki/MoneyBundle>`_
+     - 0.01%
+   * - `Map: Louisville Northwest <https://pzwiki.net/wiki/LouisvilleMap1>`_
+     - 0.01%
+   * - `Map: Louisville North <https://pzwiki.net/wiki/LouisvilleMap2>`_
+     - 0.01%
+   * - `Map: Louisville Northeast <https://pzwiki.net/wiki/LouisvilleMap3>`_
+     - 0.01%
+   * - `Map: Louisville West <https://pzwiki.net/wiki/LouisvilleMap4>`_
+     - 0.01%
+   * - `Map: Louisville Central <https://pzwiki.net/wiki/LouisvilleMap5>`_
+     - 0.01%
+   * - `Map: Louisville East <https://pzwiki.net/wiki/LouisvilleMap6>`_
+     - 0.01%
+   * - `Map: Louisville Southwest <https://pzwiki.net/wiki/LouisvilleMap7>`_
+     - 0.01%
+   * - `Map: Louisville South <https://pzwiki.net/wiki/LouisvilleMap8>`_
+     - 0.01%
+   * - `Map: Louisville Southeast <https://pzwiki.net/wiki/LouisvilleMap9>`_
+     - 0.01%
+   * - `Map: March Ridge <https://pzwiki.net/wiki/MarchRidgeMap>`_
+     - 0.01%
+   * - `Map: Muldraugh <https://pzwiki.net/wiki/MuldraughMap>`_
+     - 0.01%
+   * - `Map: Riverside <https://pzwiki.net/wiki/RiversideMap>`_
+     - 0.01%
+   * - `Map: Rosewood <https://pzwiki.net/wiki/RosewoodMap>`_
+     - 0.01%
+   * - `Map: West Point <https://pzwiki.net/wiki/WestpointMap>`_
      - 0.01%
 
 .. _procedural-distribution-FirearmWeapons:
@@ -75624,49 +75774,49 @@ FitnessTrainer
    * - Item
      - Estimated Chance
    * - `Dumbbell <https://pzwiki.net/wiki/DumbBell>`_
-     - 47.56%
+     - 47.51%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Health>`_
-     - 47.56%
+     - 47.51%
    * - `Sports Bottle <https://pzwiki.net/wiki/Sportsbottle>`_
-     - 47.56%
+     - 47.51%
    * - `Sweatband <https://pzwiki.net/wiki/Hat_Sweatband>`_
-     - 38.05%
+     - 38.00%
    * - `Barbell <https://pzwiki.net/wiki/BarBell>`_
-     - 19.02%
+     - 19.00%
    * - `Kneepad <https://pzwiki.net/wiki/Kneepad_Left_Sport>`_
-     - 19.02%
+     - 19.00%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Diet>`_
-     - 19.02%
+     - 19.00%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_NewAge>`_
-     - 19.02%
+     - 19.00%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_SelfHelp>`_
-     - 19.02%
+     - 19.00%
    * - `Whistle <https://pzwiki.net/wiki/Whistle>`_
-     - 19.02%
+     - 19.00%
    * - `Fanny Pack <https://pzwiki.net/wiki/Bag_FannyPackFront>`_
-     - 9.51%
+     - 9.50%
    * - `CD Player <https://pzwiki.net/wiki/CDplayer>`_
-     - 9.51%
+     - 9.50%
    * - `CD <https://pzwiki.net/wiki/Disc_Retail>`_
-     - 9.51%
+     - 9.50%
    * - `Sneakers <https://pzwiki.net/wiki/Shoes_TrainerTINT>`_
-     - 9.51%
+     - 9.50%
    * - `Earbuds <https://pzwiki.net/wiki/Earbuds>`_
-     - 4.76%
+     - 4.75%
    * - `Headphones <https://pzwiki.net/wiki/Headphones>`_
-     - 4.76%
+     - 4.75%
    * - `Hoodie <https://pzwiki.net/wiki/HoodieDOWN_WhiteTINT>`_
-     - 4.76%
+     - 4.75%
    * - `Caffeine Pills <https://pzwiki.net/wiki/PillsVitamins>`_
-     - 4.76%
+     - 4.75%
    * - `Flip-flops <https://pzwiki.net/wiki/Shoes_FlipFlop>`_
-     - 4.76%
+     - 4.75%
    * - `Sandals <https://pzwiki.net/wiki/Shoes_Sandals>`_
-     - 4.76%
+     - 4.75%
    * - `Long Shorts - Sport <https://pzwiki.net/wiki/Shorts_LongSport>`_
-     - 4.76%
+     - 4.75%
    * - `Shorts - Sport <https://pzwiki.net/wiki/Shorts_ShortSport>`_
-     - 4.76%
+     - 4.75%
    * - `Duffel Bag <https://pzwiki.net/wiki/Bag_DuffelBagTINT>`_
      - 2.38%
    * - `Shirt - Kentucky Baseball <https://pzwiki.net/wiki/Shirt_Baseball_KY>`_
@@ -75694,6 +75844,8 @@ FitnessTrainer
    * - `Sneakers <https://pzwiki.net/wiki/Shoes_RedTrainers>`_
      - 0.95%
    * - `Elbow Pad <https://pzwiki.net/wiki/ElbowPad_Left_Sport>`_
+     - 0.48%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
      - 0.48%
    * - `Swim Trunks <https://pzwiki.net/wiki/SwimTrunks_Blue>`_
      - 0.48%
@@ -75783,11 +75935,11 @@ FoodGourmet
    * - `Red Wine <https://pzwiki.net/wiki/Wine2>`_
      - 9.69%
    * - `Apron <https://pzwiki.net/wiki/Apron_White>`_
-     - 7.76%
+     - 7.75%
    * - `Cooking II: "Essential Home Cooking Guide" <https://pzwiki.net/wiki/BookCooking2>`_
-     - 7.76%
+     - 7.75%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Diet>`_
-     - 7.76%
+     - 7.75%
    * - `Cooking III: "Flavorful Cuisine - 1993 Edition" <https://pzwiki.net/wiki/BookCooking3>`_
      - 5.82%
    * - `Balsamic Vinegar <https://pzwiki.net/wiki/BalsamicVinegar>`_
@@ -75826,6 +75978,8 @@ FoodGourmet
      - 0.48%
    * - `Ice Pick <https://pzwiki.net/wiki/IcePick>`_
      - 0.10%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.05%
 
 .. _procedural-distribution-ForestFireTools:
 
@@ -80080,25 +80234,25 @@ GigamartBedding
    * - Item
      - Estimated Chance
    * - `Sewing Pattern <https://pzwiki.net/wiki/SewingPattern>`_
-     - 102.19%
+     - 109.80%
    * - `Sheet <https://pzwiki.net/wiki/Sheet>`_
-     - 87.59%
+     - 94.12%
    * - `Dish Towel <https://pzwiki.net/wiki/DishCloth>`_
-     - 43.80%
+     - 47.06%
    * - `Pillow <https://pzwiki.net/wiki/Pillow>`_
-     - 43.80%
+     - 47.06%
    * - `Thread <https://pzwiki.net/wiki/Thread>`_
-     - 43.80%
-   * - `Industrial Dye <https://pzwiki.net/wiki/IndustrialDye>`_
-     - 29.20%
+     - 47.06%
    * - `Button <https://pzwiki.net/wiki/Button>`_
-     - 14.60%
+     - 15.69%
    * - `Knitting Needles <https://pzwiki.net/wiki/KnittingNeedles>`_
-     - 14.60%
+     - 15.69%
    * - `Needle <https://pzwiki.net/wiki/Needle>`_
-     - 14.60%
+     - 15.69%
    * - `Sewing Kit <https://pzwiki.net/wiki/SewingKit>`_
-     - 5.84%
+     - 6.27%
+   * - `Industrial Dye <https://pzwiki.net/wiki/IndustrialDye>`_
+     - 1.57%
 
 .. _procedural-distribution-GigamartBottles:
 
@@ -80865,41 +81019,43 @@ GigamartLiterature
    * - Item
      - Estimated Chance
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Romance>`_
-     - 72.29%
+     - 72.27%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Fashion_New>`_
-     - 19.28%
+     - 19.27%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Health_New>`_
-     - 19.28%
+     - 19.27%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Hobby_New>`_
-     - 19.28%
+     - 19.27%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Humor_New>`_
-     - 19.28%
+     - 19.27%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Sports_New>`_
-     - 19.28%
+     - 19.27%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Teens_New>`_
-     - 19.28%
+     - 19.27%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Childs>`_
-     - 19.28%
+     - 19.27%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_CrimeFiction>`_
-     - 19.28%
+     - 19.27%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Diet>`_
-     - 19.28%
+     - 19.27%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Fashion>`_
-     - 19.28%
+     - 19.27%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_NewAge>`_
-     - 19.28%
+     - 19.27%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Relationship>`_
-     - 19.28%
+     - 19.27%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_SelfHelp>`_
-     - 19.28%
+     - 19.27%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Sports>`_
-     - 19.28%
+     - 19.27%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Thriller>`_
-     - 19.28%
+     - 19.27%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Travel>`_
-     - 19.28%
+     - 19.27%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_TrueCrime>`_
-     - 19.28%
+     - 19.27%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.12%
 
 .. _procedural-distribution-GigamartPaper:
 
@@ -83258,33 +83414,33 @@ GymLockers
    * - Item
      - Estimated Chance
    * - `Bath Towel <https://pzwiki.net/wiki/BathTowel>`_
-     - 51.19%
+     - 51.17%
    * - `Gum <https://pzwiki.net/wiki/Gum>`_
-     - 31.99%
+     - 31.98%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Health>`_
-     - 31.99%
+     - 31.98%
    * - `Sports Bottle <https://pzwiki.net/wiki/Sportsbottle>`_
-     - 31.99%
+     - 31.98%
    * - `Combination Padlock <https://pzwiki.net/wiki/CombinationPadlock>`_
-     - 31.99%
+     - 31.98%
    * - `Granola Bar <https://pzwiki.net/wiki/GranolaBar>`_
-     - 25.60%
+     - 25.59%
    * - `Sweatband <https://pzwiki.net/wiki/Hat_Sweatband>`_
-     - 25.60%
+     - 25.59%
    * - `Belt <https://pzwiki.net/wiki/Belt2>`_
-     - 12.80%
+     - 12.79%
    * - `Kneepad <https://pzwiki.net/wiki/Kneepad_Left_Sport>`_
-     - 12.80%
+     - 12.79%
    * - `Money <https://pzwiki.net/wiki/Money>`_
-     - 12.80%
+     - 12.79%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Diet>`_
-     - 12.80%
+     - 12.79%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_SelfHelp>`_
-     - 12.80%
+     - 12.79%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Sports>`_
-     - 12.80%
+     - 12.79%
    * - `Whistle <https://pzwiki.net/wiki/Whistle>`_
-     - 12.80%
+     - 12.79%
    * - `Fanny Pack <https://pzwiki.net/wiki/Bag_FannyPackFront>`_
      - 6.40%
    * - `CD Player <https://pzwiki.net/wiki/CDplayer>`_
@@ -83379,6 +83535,8 @@ GymLockers
      - 0.16%
    * - `Baseball Cap <https://pzwiki.net/wiki/Hat_BaseballCapRed>`_
      - 0.16%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.16%
    * - `Baseball Cap - Kentucky <https://pzwiki.net/wiki/Hat_BaseballCapKY>`_
      - 0.03%
    * - `Baseball Cap - Kentucky <https://pzwiki.net/wiki/Hat_BaseballCapKY_Red>`_
@@ -83402,26 +83560,6 @@ GymMats
    * - `Gym Mat <https://pzwiki.net/wiki/Mov_GymnMat>`_
      - 400.00%
 
-.. _procedural-distribution-GymSweatbands:
-
-GymSweatbands
--------------
-
-**Properties:**
-
-- :ref:`procedural-distributions-property-rolls`: 4
-
-.. list-table::
-   :header-rows: 1
-   :widths: auto
-
-   * - Item
-     - Estimated Chance
-   * - `Sweatband <https://pzwiki.net/wiki/Hat_Sweatband>`_
-     - 266.67%
-   * - `Bath Towel <https://pzwiki.net/wiki/BathTowel>`_
-     - 133.33%
-
 .. _procedural-distribution-GymTowels:
 
 GymTowels
@@ -83439,6 +83577,26 @@ GymTowels
      - Estimated Chance
    * - `Bath Towel <https://pzwiki.net/wiki/BathTowel>`_
      - 400.00%
+
+.. _procedural-distribution-GymTowelsAndSweatbands:
+
+GymTowelsAndSweatbands
+----------------------
+
+**Properties:**
+
+- :ref:`procedural-distributions-property-rolls`: 4
+
+.. list-table::
+   :header-rows: 1
+   :widths: auto
+
+   * - Item
+     - Estimated Chance
+   * - `Bath Towel <https://pzwiki.net/wiki/BathTowel>`_
+     - 320.00%
+   * - `Sweatband <https://pzwiki.net/wiki/Hat_Sweatband>`_
+     - 80.00%
 
 .. _procedural-distribution-GymWeights:
 
@@ -84453,15 +84611,15 @@ HospitalLockers
    * - Item
      - Estimated Chance
    * - `Medical Scrubs <https://pzwiki.net/wiki/Shirt_Scrubs>`_
-     - 45.93%
+     - 45.91%
    * - `Pants - Medical <https://pzwiki.net/wiki/Trousers_Scrubs>`_
-     - 45.93%
+     - 45.91%
    * - `Gum <https://pzwiki.net/wiki/Gum>`_
-     - 28.70%
+     - 28.69%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Health>`_
-     - 28.70%
+     - 28.69%
    * - `Combination Padlock <https://pzwiki.net/wiki/CombinationPadlock>`_
-     - 28.70%
+     - 28.69%
    * - `Medical Coat <https://pzwiki.net/wiki/JacketLong_Doctor>`_
      - 22.96%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Medical>`_
@@ -84497,7 +84655,7 @@ HospitalLockers
    * - `T-shirt <https://pzwiki.net/wiki/Tshirt_WhiteTINT>`_
      - 5.74%
    * - `Key <https://pzwiki.net/wiki/Key1>`_
-     - 4.31%
+     - 4.30%
    * - `First Aid II: "Bandaging and Suturing" <https://pzwiki.net/wiki/BookFirstAid2>`_
      - 2.87%
    * - `Earbuds <https://pzwiki.net/wiki/Earbuds>`_
@@ -84527,29 +84685,29 @@ HospitalLockers
    * - `Padlock <https://pzwiki.net/wiki/Padlock>`_
      - 2.87%
    * - `Duffel Bag <https://pzwiki.net/wiki/Bag_DuffelBagTINT>`_
-     - 1.44%
+     - 1.43%
    * - `First Aid III: "Emergency Paramedics Manual" <https://pzwiki.net/wiki/BookFirstAid3>`_
-     - 1.44%
+     - 1.43%
    * - `Handbag <https://pzwiki.net/wiki/Handbag>`_
-     - 1.44%
+     - 1.43%
    * - `Jacket <https://pzwiki.net/wiki/Jacket_WhiteTINT>`_
-     - 1.44%
+     - 1.43%
    * - `Sweater - Turtleneck <https://pzwiki.net/wiki/Jumper_PoloNeck>`_
-     - 1.44%
+     - 1.43%
    * - `Sweater - Round Neck <https://pzwiki.net/wiki/Jumper_RoundNeck>`_
-     - 1.44%
+     - 1.43%
    * - `Sweater - V-neck <https://pzwiki.net/wiki/Jumper_VNeck>`_
-     - 1.44%
+     - 1.43%
    * - `Purse <https://pzwiki.net/wiki/Purse>`_
-     - 1.44%
+     - 1.43%
    * - `Shirt - Formal <https://pzwiki.net/wiki/Shirt_FormalTINT>`_
-     - 1.44%
+     - 1.43%
    * - `Shirt - Formal <https://pzwiki.net/wiki/Shirt_FormalWhite>`_
-     - 1.44%
+     - 1.43%
    * - `Suit Pants <https://pzwiki.net/wiki/Trousers_Suit>`_
-     - 1.44%
+     - 1.43%
    * - `Suit Pants <https://pzwiki.net/wiki/Trousers_SuitTEXTURE>`_
-     - 1.44%
+     - 1.43%
    * - `Satchel <https://pzwiki.net/wiki/Bag_Satchel>`_
      - 0.57%
    * - `Briefcase <https://pzwiki.net/wiki/Briefcase>`_
@@ -84582,6 +84740,8 @@ HospitalLockers
      - 0.29%
    * - `First Aid V: "Surgical Techniques of the Operating Room" <https://pzwiki.net/wiki/BookFirstAid5>`_
      - 0.14%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.14%
    * - `Lunchbox <https://pzwiki.net/wiki/Lunchbox2>`_
      - 0.00%
 
@@ -84601,7 +84761,9 @@ HospitalMagazineRack
    * - Item
      - Estimated Chance
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Health>`_
-     - 400.00%
+     - 399.67%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.33%
 
 .. _procedural-distribution-HospitalRoomCleaning:
 
@@ -89598,11 +89760,11 @@ KitchenBook
    * - `Notepad <https://pzwiki.net/wiki/Notepad>`_
      - 10.55%
    * - `Rubber Band <https://pzwiki.net/wiki/RubberBand>`_
-     - 7.92%
+     - 7.91%
    * - `Magazine <https://pzwiki.net/wiki/Magazine>`_
-     - 7.92%
+     - 7.91%
    * - `Magazine: TV Monthly <https://pzwiki.net/wiki/TVMagazine>`_
-     - 7.92%
+     - 7.91%
    * - `Pen - Blue <https://pzwiki.net/wiki/BluePen>`_
      - 5.28%
    * - `Eraser <https://pzwiki.net/wiki/Eraser>`_
@@ -89737,6 +89899,8 @@ KitchenBook
      - 0.13%
    * - `Box of Paperclips <https://pzwiki.net/wiki/PaperclipBox>`_
      - 0.13%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.03%
    * - `Picture of Bob <https://pzwiki.net/wiki/BobPic>`_
      - 0.00%
    * - `Picture of Casey-Jo <https://pzwiki.net/wiki/CaseyPic>`_
@@ -90242,290 +90406,290 @@ KitchenRandom
 
    * - Item
      - Estimated Chance
-   * - `Industrial Dye <https://pzwiki.net/wiki/IndustrialDye>`_
-     - 10.72%
    * - `Cheese Cloth <https://pzwiki.net/wiki/CheeseCloth>`_
-     - 4.29%
+     - 4.52%
    * - `Rubber Gloves <https://pzwiki.net/wiki/Gloves_Dish>`_
-     - 4.29%
+     - 4.52%
    * - `Catalog <https://pzwiki.net/wiki/Catalog>`_
-     - 4.29%
+     - 4.52%
    * - `Note <https://pzwiki.net/wiki/Note>`_
-     - 4.29%
+     - 4.52%
    * - `Receipt <https://pzwiki.net/wiki/Receipt>`_
-     - 4.29%
+     - 4.52%
    * - `Battery <https://pzwiki.net/wiki/Battery>`_
-     - 4.29%
+     - 4.52%
    * - `Timer <https://pzwiki.net/wiki/Timer>`_
-     - 4.29%
+     - 4.52%
    * - `Garbage Bag <https://pzwiki.net/wiki/Garbagebag>`_
-     - 4.29%
+     - 4.52%
    * - `Key <https://pzwiki.net/wiki/Key1>`_
-     - 3.22%
+     - 3.39%
    * - `Corkscrew <https://pzwiki.net/wiki/Corkscrew>`_
-     - 3.22%
+     - 3.39%
    * - `Funnel <https://pzwiki.net/wiki/Funnel>`_
-     - 3.22%
+     - 3.39%
    * - `Measuring Tape <https://pzwiki.net/wiki/MeasuringTape>`_
-     - 3.22%
+     - 3.39%
    * - `Screwdriver <https://pzwiki.net/wiki/Screwdriver>`_
-     - 3.22%
+     - 3.39%
    * - `Sponge <https://pzwiki.net/wiki/Sponge>`_
-     - 3.22%
+     - 3.39%
    * - `Index Card <https://pzwiki.net/wiki/IndexCard>`_
-     - 3.22%
+     - 3.39%
    * - `Menu <https://pzwiki.net/wiki/MenuCard>`_
-     - 3.22%
+     - 3.39%
    * - `Paperclip <https://pzwiki.net/wiki/Paperclip>`_
-     - 3.22%
+     - 3.39%
    * - `Pencil <https://pzwiki.net/wiki/Pencil>`_
-     - 3.22%
+     - 3.39%
    * - `Steel Wool <https://pzwiki.net/wiki/SteelWool>`_
-     - 3.22%
+     - 3.39%
    * - `Thread <https://pzwiki.net/wiki/Thread>`_
-     - 3.22%
+     - 3.39%
    * - `Twine <https://pzwiki.net/wiki/Twine>`_
-     - 3.22%
+     - 3.39%
    * - `Bandage - Adhesive <https://pzwiki.net/wiki/Bandaid>`_
-     - 3.22%
+     - 3.39%
    * - `Candle <https://pzwiki.net/wiki/Candle>`_
-     - 3.22%
+     - 3.39%
    * - `Bottle Opener <https://pzwiki.net/wiki/BottleOpener>`_
-     - 2.14%
+     - 2.26%
    * - `Claw Hammer <https://pzwiki.net/wiki/Hammer>`_
-     - 2.14%
+     - 2.26%
    * - `Pliers <https://pzwiki.net/wiki/Pliers>`_
-     - 2.14%
+     - 2.26%
    * - `Whetstone <https://pzwiki.net/wiki/Whetstone>`_
-     - 2.14%
+     - 2.26%
    * - `Notepad <https://pzwiki.net/wiki/Notepad>`_
-     - 2.14%
+     - 2.26%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Diet>`_
-     - 2.14%
+     - 2.26%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Medical>`_
-     - 2.14%
+     - 2.26%
    * - `Phonebook <https://pzwiki.net/wiki/Phonebook>`_
-     - 2.14%
+     - 2.26%
    * - `Magazine: TV Monthly <https://pzwiki.net/wiki/TVMagazine>`_
-     - 2.14%
+     - 2.26%
    * - `Pen - Blue <https://pzwiki.net/wiki/BluePen>`_
-     - 2.14%
+     - 2.26%
    * - `Eraser <https://pzwiki.net/wiki/Eraser>`_
-     - 2.14%
+     - 2.26%
    * - `Pen - Black <https://pzwiki.net/wiki/Pen>`_
-     - 2.14%
+     - 2.26%
    * - `Pen - Red <https://pzwiki.net/wiki/RedPen>`_
-     - 2.14%
+     - 2.26%
    * - `Jar <https://pzwiki.net/wiki/EmptyJar>`_
-     - 2.14%
+     - 2.26%
    * - `Jar Lid <https://pzwiki.net/wiki/JarLid>`_
-     - 2.14%
+     - 2.26%
    * - `Vinegar <https://pzwiki.net/wiki/Vinegar2>`_
-     - 2.14%
+     - 2.26%
    * - `Flashlight <https://pzwiki.net/wiki/HandTorch>`_
-     - 2.14%
+     - 2.26%
    * - `Power Bar <https://pzwiki.net/wiki/PowerBar>`_
-     - 2.14%
+     - 2.26%
    * - `Mouse Trap <https://pzwiki.net/wiki/TrapMouse>`_
-     - 2.14%
+     - 2.26%
    * - `Aluminum Foil <https://pzwiki.net/wiki/Aluminum>`_
-     - 2.14%
+     - 2.26%
    * - `Adhesive Tape <https://pzwiki.net/wiki/Scotchtape>`_
-     - 2.14%
+     - 2.26%
    * - `Matchbook <https://pzwiki.net/wiki/Matches>`_
-     - 2.14%
+     - 2.26%
    * - `Paper Bag <https://pzwiki.net/wiki/PaperBag>`_
-     - 2.14%
+     - 2.26%
    * - `Plastic Bag <https://pzwiki.net/wiki/Plasticbag_Bags>`_
-     - 2.14%
+     - 2.26%
    * - `Playing Cards <https://pzwiki.net/wiki/CardDeck>`_
-     - 2.14%
+     - 2.26%
    * - `Dice <https://pzwiki.net/wiki/Dice>`_
-     - 2.14%
+     - 2.26%
    * - `Doily <https://pzwiki.net/wiki/Doily>`_
-     - 2.14%
+     - 2.26%
    * - `Base.HotWaterBottleEmpty <https://pzwiki.net/wiki/HotWaterBottleEmpty>`_
-     - 2.14%
+     - 2.26%
    * - `Thimble <https://pzwiki.net/wiki/Thimble>`_
-     - 2.14%
+     - 2.26%
    * - `Magazine <https://pzwiki.net/wiki/Magazine>`_
-     - 1.61%
+     - 1.69%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Popular>`_
-     - 1.61%
+     - 1.69%
    * - `Vehicle Key <https://pzwiki.net/wiki/CarKey>`_
-     - 1.07%
+     - 1.13%
    * - `Bleach <https://pzwiki.net/wiki/Bleach>`_
-     - 1.07%
+     - 1.13%
    * - `Maintenance I: "Basic Repairs" <https://pzwiki.net/wiki/BookMaintenance1>`_
-     - 1.07%
+     - 1.13%
    * - `Cleaning Liquid <https://pzwiki.net/wiki/CleaningLiquid2>`_
-     - 1.07%
+     - 1.13%
    * - `Brochure <https://pzwiki.net/wiki/Brochure>`_
-     - 1.07%
+     - 1.13%
    * - `Flier <https://pzwiki.net/wiki/Flier>`_
-     - 1.07%
+     - 1.13%
    * - `Pen - Green <https://pzwiki.net/wiki/GreenPen>`_
-     - 1.07%
+     - 1.13%
    * - `Flashlight - Heavy Duty <https://pzwiki.net/wiki/Torch>`_
-     - 1.07%
+     - 1.13%
    * - `Empty Gardening Spray Can <https://pzwiki.net/wiki/GardeningSprayEmpty>`_
-     - 1.07%
+     - 1.13%
    * - `Glue <https://pzwiki.net/wiki/Glue>`_
-     - 1.07%
+     - 1.13%
    * - `Needle <https://pzwiki.net/wiki/Needle>`_
-     - 1.07%
+     - 1.13%
    * - `Wire <https://pzwiki.net/wiki/Wire>`_
-     - 1.07%
+     - 1.13%
    * - `Yarn <https://pzwiki.net/wiki/Yarn>`_
-     - 1.07%
+     - 1.13%
    * - `Canned Dog Food <https://pzwiki.net/wiki/Dogfood>`_
-     - 1.07%
+     - 1.13%
    * - `Lighter - BBQ <https://pzwiki.net/wiki/LighterBBQ>`_
-     - 1.07%
+     - 1.13%
    * - `Lighter - Disposable <https://pzwiki.net/wiki/LighterDisposable>`_
-     - 1.07%
+     - 1.13%
    * - `Box of Garbage Bags <https://pzwiki.net/wiki/Garbagebag_box>`_
-     - 1.07%
+     - 1.13%
    * - `Tote Bag <https://pzwiki.net/wiki/Tote_Bags>`_
-     - 1.07%
+     - 1.13%
    * - `Buckle <https://pzwiki.net/wiki/Buckle>`_
-     - 1.07%
+     - 1.13%
    * - `Box of Sparklers <https://pzwiki.net/wiki/Sparklers>`_
-     - 1.07%
+     - 1.13%
    * - `Key Ring <https://pzwiki.net/wiki/KeyRing>`_
-     - 0.54%
+     - 0.56%
    * - `Butterfly Knife <https://pzwiki.net/wiki/KnifeButterfly>`_
-     - 0.54%
+     - 0.56%
    * - `Scissors <https://pzwiki.net/wiki/Scissors>`_
-     - 0.54%
+     - 0.56%
    * - `Safety Scissors <https://pzwiki.net/wiki/ScissorsBlunt>`_
-     - 0.54%
+     - 0.56%
    * - `Vise Grips <https://pzwiki.net/wiki/ViseGrips>`_
-     - 0.54%
+     - 0.56%
    * - `Maintenance II: "Better Tools, Made Easy" <https://pzwiki.net/wiki/BookMaintenance2>`_
-     - 0.54%
+     - 0.56%
    * - `Sewing Kit <https://pzwiki.net/wiki/SewingKit>`_
-     - 0.54%
+     - 0.56%
    * - `Photograph <https://pzwiki.net/wiki/Photo>`_
-     - 0.54%
+     - 0.56%
    * - `Calculator <https://pzwiki.net/wiki/Calculator>`_
-     - 0.54%
+     - 0.56%
    * - `Clipboard <https://pzwiki.net/wiki/Clipboard>`_
-     - 0.54%
+     - 0.56%
    * - `Marker - Black <https://pzwiki.net/wiki/MarkerBlack>`_
-     - 0.54%
+     - 0.56%
    * - `Reading Glasses <https://pzwiki.net/wiki/Glasses_Reading>`_
-     - 0.54%
+     - 0.56%
    * - `Sunglasses <https://pzwiki.net/wiki/Glasses_Sun>`_
-     - 0.54%
+     - 0.56%
    * - `ValuTech Radio <https://pzwiki.net/wiki/RadioBlack>`_
-     - 0.54%
+     - 0.56%
    * - `Duct Tape <https://pzwiki.net/wiki/DuctTape>`_
-     - 0.54%
+     - 0.56%
    * - `Camera Film <https://pzwiki.net/wiki/CameraFilm>`_
-     - 0.54%
+     - 0.56%
    * - `Cigarette Pack <https://pzwiki.net/wiki/CigarettePack>`_
-     - 0.54%
+     - 0.56%
+   * - `Industrial Dye <https://pzwiki.net/wiki/IndustrialDye>`_
+     - 0.56%
    * - `Money <https://pzwiki.net/wiki/Money>`_
-     - 0.54%
+     - 0.56%
    * - `Box of Tissues <https://pzwiki.net/wiki/TissueBox>`_
-     - 0.54%
+     - 0.56%
    * - `ID Card <https://pzwiki.net/wiki/IDcard>`_
-     - 0.54%
+     - 0.56%
    * - `Maintenance III: "Home Guide to Tool Repairs" <https://pzwiki.net/wiki/BookMaintenance3>`_
-     - 0.27%
+     - 0.28%
    * - `Business Card <https://pzwiki.net/wiki/BusinessCard>`_
-     - 0.27%
+     - 0.28%
    * - `Cooking Recipe Clipping <https://pzwiki.net/wiki/RecipeClipping>`_
-     - 0.27%
+     - 0.28%
    * - `Marker - Blue <https://pzwiki.net/wiki/MarkerBlue>`_
-     - 0.27%
+     - 0.28%
    * - `Marker - Green <https://pzwiki.net/wiki/MarkerGreen>`_
-     - 0.27%
+     - 0.28%
    * - `Marker - Red <https://pzwiki.net/wiki/MarkerRed>`_
-     - 0.27%
+     - 0.28%
    * - `Aviator Glasses <https://pzwiki.net/wiki/Glasses_Aviators>`_
-     - 0.27%
+     - 0.28%
    * - `Home Alarm <https://pzwiki.net/wiki/HomeAlarm>`_
-     - 0.27%
+     - 0.28%
    * - `Light Bulb <https://pzwiki.net/wiki/LightBulb>`_
-     - 0.27%
+     - 0.28%
    * - `Premium Technologies Radio <https://pzwiki.net/wiki/RadioRed>`_
-     - 0.27%
+     - 0.28%
    * - `Insect Repellent <https://pzwiki.net/wiki/InsectRepellent>`_
-     - 0.27%
+     - 0.28%
    * - `Pouch <https://pzwiki.net/wiki/SeedBag>`_
-     - 0.27%
+     - 0.28%
    * - `Rubber Hose <https://pzwiki.net/wiki/RubberHose>`_
-     - 0.27%
+     - 0.28%
    * - `Wood Glue <https://pzwiki.net/wiki/Woodglue>`_
-     - 0.27%
+     - 0.28%
    * - `Painkillers <https://pzwiki.net/wiki/Pills>`_
-     - 0.27%
+     - 0.28%
    * - `Dog Tag <https://pzwiki.net/wiki/DogTag_Pet>`_
-     - 0.27%
+     - 0.28%
    * - `Leash <https://pzwiki.net/wiki/Leash>`_
-     - 0.27%
+     - 0.28%
    * - `Base.WaterDishEmpty <https://pzwiki.net/wiki/WaterDishEmpty>`_
-     - 0.27%
+     - 0.28%
    * - `Camera <https://pzwiki.net/wiki/Camera>`_
-     - 0.27%
+     - 0.28%
    * - `Rolling Papers <https://pzwiki.net/wiki/CigaretteRollingPapers>`_
-     - 0.27%
+     - 0.28%
    * - `Cigarillo <https://pzwiki.net/wiki/Cigarillo>`_
-     - 0.27%
+     - 0.28%
    * - `Lighter Fluid <https://pzwiki.net/wiki/LighterFluid>`_
-     - 0.27%
+     - 0.28%
    * - `Matchbox <https://pzwiki.net/wiki/Matchbox>`_
-     - 0.27%
+     - 0.28%
    * - `Chewing Tobacco <https://pzwiki.net/wiki/TobaccoChewing>`_
-     - 0.27%
+     - 0.28%
    * - `Pouch of Tobacco <https://pzwiki.net/wiki/TobaccoLoose>`_
-     - 0.27%
+     - 0.28%
    * - `Combination Padlock <https://pzwiki.net/wiki/CombinationPadlock>`_
-     - 0.27%
+     - 0.28%
    * - `Credit Card <https://pzwiki.net/wiki/CreditCard>`_
-     - 0.27%
+     - 0.28%
    * - `Padlock <https://pzwiki.net/wiki/Padlock>`_
-     - 0.27%
+     - 0.28%
    * - `Poker Chips <https://pzwiki.net/wiki/PokerChips>`_
-     - 0.27%
+     - 0.28%
    * - `Jug of Vinegar <https://pzwiki.net/wiki/Vinegar_Jug>`_
      - 0.11%
    * - `Pocket Knife <https://pzwiki.net/wiki/KnifePocket>`_
-     - 0.05%
+     - 0.06%
    * - `Large Knife <https://pzwiki.net/wiki/LargeKnife>`_
-     - 0.05%
+     - 0.06%
    * - `Handiknife <https://pzwiki.net/wiki/Handiknife>`_
-     - 0.05%
+     - 0.06%
    * - `Sewing Pattern <https://pzwiki.net/wiki/SewingPattern>`_
-     - 0.05%
+     - 0.06%
    * - `Scratch Ticket <https://pzwiki.net/wiki/ScratchTicket>`_
-     - 0.05%
+     - 0.06%
    * - `Scratch Ticket <https://pzwiki.net/wiki/ScratchTicket_Winner>`_
-     - 0.05%
+     - 0.06%
    * - `Wrist Watch - Classic <https://pzwiki.net/wiki/WristWatch_Left_ClassicBlack>`_
-     - 0.05%
+     - 0.06%
    * - `Wrist Watch - Classic <https://pzwiki.net/wiki/WristWatch_Left_ClassicBrown>`_
-     - 0.05%
+     - 0.06%
    * - `Digital Watch <https://pzwiki.net/wiki/WristWatch_Left_DigitalBlack>`_
-     - 0.05%
+     - 0.06%
    * - `Digital Watch <https://pzwiki.net/wiki/WristWatch_Left_DigitalRed>`_
-     - 0.05%
+     - 0.06%
    * - `Box of Jars <https://pzwiki.net/wiki/BoxOfJars>`_
-     - 0.05%
+     - 0.06%
    * - `Box of Batteries <https://pzwiki.net/wiki/BatteryBox>`_
-     - 0.05%
+     - 0.06%
    * - `Dry Dog Food <https://pzwiki.net/wiki/DogFoodBag>`_
-     - 0.05%
+     - 0.06%
    * - `Disposable Camera <https://pzwiki.net/wiki/CameraDisposable>`_
-     - 0.05%
+     - 0.06%
    * - `Sports Bottle <https://pzwiki.net/wiki/Sportsbottle>`_
-     - 0.05%
+     - 0.06%
    * - `Whistle <https://pzwiki.net/wiki/Whistle>`_
-     - 0.05%
+     - 0.06%
    * - `Dental Floss <https://pzwiki.net/wiki/DentalFloss>`_
-     - 0.05%
+     - 0.06%
    * - `Light Bulb - Yellow <https://pzwiki.net/wiki/LightBulbYellow>`_
      - 0.03%
    * - `Chopsticks <https://pzwiki.net/wiki/Chopsticks>`_
@@ -90548,6 +90712,8 @@ KitchenRandom
      - 0.03%
    * - `Light Bulb - Cyan <https://pzwiki.net/wiki/LightBulbCyan>`_
      - 0.02%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.01%
    * - `Key Ring - Rabbit Foot <https://pzwiki.net/wiki/KeyRing_RabbitFoot>`_
      - 0.01%
    * - `Fleshing Tool <https://pzwiki.net/wiki/Fleshing_Tool>`_
@@ -91156,32 +91322,32 @@ LaundryCleaning
 
    * - Item
      - Estimated Chance
-   * - `Industrial Dye <https://pzwiki.net/wiki/IndustrialDye>`_
-     - 74.07%
    * - `Bleach <https://pzwiki.net/wiki/Bleach>`_
-     - 37.04%
+     - 44.94%
    * - `Broom <https://pzwiki.net/wiki/Broom>`_
-     - 37.04%
+     - 44.94%
    * - `Bucket <https://pzwiki.net/wiki/Bucket>`_
-     - 37.04%
+     - 44.94%
    * - `Rubber Gloves <https://pzwiki.net/wiki/Gloves_Dish>`_
-     - 37.04%
+     - 44.94%
    * - `Mop <https://pzwiki.net/wiki/Mop>`_
-     - 37.04%
+     - 44.94%
    * - `Rag (Dirty) <https://pzwiki.net/wiki/RippedSheetsDirty>`_
-     - 37.04%
+     - 44.94%
    * - `Sponge <https://pzwiki.net/wiki/Sponge>`_
-     - 37.04%
+     - 44.94%
    * - `Rag <https://pzwiki.net/wiki/RippedSheets>`_
-     - 29.63%
+     - 35.96%
    * - `Cleaning Liquid <https://pzwiki.net/wiki/CleaningLiquid2>`_
-     - 14.81%
+     - 17.98%
    * - `Box of Garbage Bags <https://pzwiki.net/wiki/Garbagebag_box>`_
-     - 7.41%
+     - 8.99%
    * - `Sewing Kit <https://pzwiki.net/wiki/SewingKit>`_
-     - 7.41%
+     - 8.99%
    * - `Toolbox <https://pzwiki.net/wiki/Toolbox>`_
-     - 7.41%
+     - 8.99%
+   * - `Industrial Dye <https://pzwiki.net/wiki/IndustrialDye>`_
+     - 4.49%
 
 .. _procedural-distribution-LaundryHospital:
 
@@ -97293,6 +97459,8 @@ MagazineRackMixed
      - 0.13%
    * - `Magazine: The Louisville Bruiser <https://pzwiki.net/wiki/WeaponMag7>`_
      - 0.13%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.03%
    * - `Magazine: Bloody Japanese Wrestling Deathmatch! <https://pzwiki.net/wiki/WeaponMag4>`_
      - 0.01%
 
@@ -98968,7 +99136,7 @@ MedicalOfficeCounter
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 48.31%
+     - 48.30%
    * - `Index Card <https://pzwiki.net/wiki/IndexCard>`_
      - 16.10%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Health>`_
@@ -99044,7 +99212,7 @@ MedicalOfficeCounter
    * - `Safety Scissors <https://pzwiki.net/wiki/ScissorsBlunt>`_
      - 3.22%
    * - `Key <https://pzwiki.net/wiki/Key1>`_
-     - 2.42%
+     - 2.41%
    * - `Bandage <https://pzwiki.net/wiki/Bandage>`_
      - 1.61%
    * - `Bottle of Disinfectant <https://pzwiki.net/wiki/Disinfectant>`_
@@ -99066,15 +99234,15 @@ MedicalOfficeCounter
    * - `Twine <https://pzwiki.net/wiki/Twine>`_
      - 1.61%
    * - `Box of Adhesive Bandages <https://pzwiki.net/wiki/AdhesiveBandageBox>`_
-     - 0.81%
+     - 0.80%
    * - `Marker - Blue <https://pzwiki.net/wiki/MarkerBlue>`_
-     - 0.81%
+     - 0.80%
    * - `Marker - Green <https://pzwiki.net/wiki/MarkerGreen>`_
-     - 0.81%
+     - 0.80%
    * - `Marker - Red <https://pzwiki.net/wiki/MarkerRed>`_
-     - 0.81%
+     - 0.80%
    * - `Box of Tissues <https://pzwiki.net/wiki/TissueBox>`_
-     - 0.81%
+     - 0.80%
    * - `Key Ring <https://pzwiki.net/wiki/KeyRing>`_
      - 0.16%
    * - `Box of Bandages <https://pzwiki.net/wiki/BandageBox>`_
@@ -99083,6 +99251,8 @@ MedicalOfficeCounter
      - 0.16%
    * - `Box of Tongue Depressors <https://pzwiki.net/wiki/TongueDepressorBox>`_
      - 0.16%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.08%
 
 .. _procedural-distribution-MedicalOfficeDesk:
 
@@ -99100,35 +99270,35 @@ MedicalOfficeDesk
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 34.52%
+     - 34.51%
    * - `Note <https://pzwiki.net/wiki/Note>`_
-     - 34.52%
+     - 34.51%
    * - `Menu <https://pzwiki.net/wiki/MenuCard>`_
      - 12.66%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Health>`_
-     - 11.51%
+     - 11.50%
    * - `Index Card <https://pzwiki.net/wiki/IndexCard>`_
-     - 11.51%
+     - 11.50%
    * - `Paperclip <https://pzwiki.net/wiki/Paperclip>`_
-     - 11.51%
+     - 11.50%
    * - `Sheet of Paper <https://pzwiki.net/wiki/SheetPaper2>`_
-     - 11.51%
+     - 11.50%
    * - `Staples <https://pzwiki.net/wiki/Staples>`_
-     - 11.51%
+     - 11.50%
    * - `Receipt <https://pzwiki.net/wiki/Receipt>`_
-     - 11.51%
+     - 11.50%
    * - `Rubber Band <https://pzwiki.net/wiki/RubberBand>`_
-     - 10.36%
+     - 10.35%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Medical>`_
-     - 9.21%
+     - 9.20%
    * - `Pencil <https://pzwiki.net/wiki/Pencil>`_
-     - 9.21%
+     - 9.20%
    * - `Clipboard <https://pzwiki.net/wiki/Clipboard>`_
-     - 9.21%
+     - 9.20%
    * - `Eraser <https://pzwiki.net/wiki/Eraser>`_
-     - 9.21%
+     - 9.20%
    * - `Notepad <https://pzwiki.net/wiki/Notepad>`_
-     - 9.21%
+     - 9.20%
    * - `Alcohol Wipes <https://pzwiki.net/wiki/AlcoholWipes>`_
      - 4.60%
    * - `Bandage - Adhesive <https://pzwiki.net/wiki/Bandaid>`_
@@ -99303,6 +99473,8 @@ MedicalOfficeDesk
      - 0.12%
    * - `Digital Watch - Metallic Dress Style <https://pzwiki.net/wiki/WristWatch_Left_DigitalDress>`_
      - 0.12%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.06%
    * - `Wrist Watch - Luthex <https://pzwiki.net/wiki/WristWatch_Left_Expensive>`_
      - 0.01%
    * - `Lunchbox <https://pzwiki.net/wiki/Lunchbox2>`_
@@ -103551,25 +103723,25 @@ OfficeDeskSecretary
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 31.43%
+     - 31.42%
    * - `Note <https://pzwiki.net/wiki/Note>`_
-     - 31.43%
+     - 31.42%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Popular>`_
      - 12.57%
    * - `Menu <https://pzwiki.net/wiki/MenuCard>`_
      - 11.52%
    * - `Comb <https://pzwiki.net/wiki/Comb>`_
-     - 10.48%
+     - 10.47%
    * - `Index Card <https://pzwiki.net/wiki/IndexCard>`_
-     - 10.48%
+     - 10.47%
    * - `Paperclip <https://pzwiki.net/wiki/Paperclip>`_
-     - 10.48%
+     - 10.47%
    * - `Sheet of Paper <https://pzwiki.net/wiki/SheetPaper2>`_
-     - 10.48%
+     - 10.47%
    * - `Staples <https://pzwiki.net/wiki/Staples>`_
-     - 10.48%
+     - 10.47%
    * - `Receipt <https://pzwiki.net/wiki/Receipt>`_
-     - 10.48%
+     - 10.47%
    * - `Lipstick <https://pzwiki.net/wiki/Lipstick>`_
      - 9.43%
    * - `Eye Makeup <https://pzwiki.net/wiki/MakeupEyeshadow>`_
@@ -103593,9 +103765,9 @@ OfficeDeskSecretary
    * - `Notepad <https://pzwiki.net/wiki/Notepad>`_
      - 8.38%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Fiction>`_
-     - 6.29%
+     - 6.28%
    * - `Credit Card <https://pzwiki.net/wiki/CreditCard>`_
-     - 6.29%
+     - 6.28%
    * - `Handbag <https://pzwiki.net/wiki/Handbag>`_
      - 4.71%
    * - `Purse <https://pzwiki.net/wiki/Purse>`_
@@ -103635,35 +103807,35 @@ OfficeDeskSecretary
    * - `Money <https://pzwiki.net/wiki/Money>`_
      - 4.19%
    * - `Vehicle Key <https://pzwiki.net/wiki/CarKey>`_
-     - 2.10%
+     - 2.09%
    * - `Glue <https://pzwiki.net/wiki/Glue>`_
-     - 2.10%
+     - 2.09%
    * - `Handwritten Letter <https://pzwiki.net/wiki/LetterHandwritten>`_
-     - 2.10%
+     - 2.09%
    * - `Scissors <https://pzwiki.net/wiki/Scissors>`_
-     - 2.10%
+     - 2.09%
    * - `Safety Scissors <https://pzwiki.net/wiki/ScissorsBlunt>`_
-     - 2.10%
+     - 2.09%
    * - `Brochure <https://pzwiki.net/wiki/Brochure>`_
-     - 2.10%
+     - 2.09%
    * - `Flier <https://pzwiki.net/wiki/Flier>`_
-     - 2.10%
+     - 2.09%
    * - `Mail <https://pzwiki.net/wiki/GenericMail>`_
-     - 2.10%
+     - 2.09%
    * - `Magazine <https://pzwiki.net/wiki/Magazine>`_
-     - 2.10%
+     - 2.09%
    * - `Old Newspaper <https://pzwiki.net/wiki/Newspaper>`_
-     - 2.10%
+     - 2.09%
    * - `Newspaper <https://pzwiki.net/wiki/Newspaper_Recent>`_
-     - 2.10%
+     - 2.09%
    * - `CD Player <https://pzwiki.net/wiki/CDplayer>`_
-     - 2.10%
+     - 2.09%
    * - `CD <https://pzwiki.net/wiki/Disc_Retail>`_
-     - 2.10%
+     - 2.09%
    * - `Lighter - Disposable <https://pzwiki.net/wiki/LighterDisposable>`_
-     - 2.10%
+     - 2.09%
    * - `ValuTech Radio <https://pzwiki.net/wiki/RadioBlack>`_
-     - 2.10%
+     - 2.09%
    * - `Key <https://pzwiki.net/wiki/Key1>`_
      - 1.57%
    * - `Paperback <https://pzwiki.net/wiki/Paperback_Diet>`_
@@ -103736,6 +103908,8 @@ OfficeDeskSecretary
      - 0.10%
    * - `Digital Watch - Metallic Dress Style <https://pzwiki.net/wiki/WristWatch_Left_DigitalDress>`_
      - 0.10%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.05%
    * - `Wrist Watch - Luthex <https://pzwiki.net/wiki/WristWatch_Left_Expensive>`_
      - 0.01%
    * - `Lunchbox <https://pzwiki.net/wiki/Lunchbox2>`_
@@ -106673,7 +106847,7 @@ PoliceFilingCabinet
 
 **Properties:**
 
-- :ref:`procedural-distributions-property-rolls`: 4
+- :ref:`procedural-distributions-property-rolls`: 5
 
 .. list-table::
    :header-rows: 1
@@ -106682,26 +106856,160 @@ PoliceFilingCabinet
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 281.15%
+     - 336.17%
    * - `Sheet of Paper <https://pzwiki.net/wiki/SheetPaper2>`_
-     - 75.99%
+     - 90.86%
    * - `Note <https://pzwiki.net/wiki/Note>`_
-     - 22.80%
-   * - `Clipboard <https://pzwiki.net/wiki/Clipboard>`_
-     - 7.60%
+     - 27.26%
    * - `Notepad <https://pzwiki.net/wiki/Notepad>`_
-     - 7.60%
+     - 9.99%
+   * - `Clipboard <https://pzwiki.net/wiki/Clipboard>`_
+     - 9.54%
    * - `Notebook <https://pzwiki.net/wiki/Notebook>`_
-     - 4.56%
+     - 5.45%
+   * - `Calculator <https://pzwiki.net/wiki/Calculator>`_
+     - 0.91%
+   * - `Eraser <https://pzwiki.net/wiki/Eraser>`_
+     - 0.91%
+   * - `Scissors <https://pzwiki.net/wiki/Scissors>`_
+     - 0.91%
+   * - `Adhesive Tape <https://pzwiki.net/wiki/Scotchtape>`_
+     - 0.91%
+   * - `Alcohol Wipes <https://pzwiki.net/wiki/AlcoholWipes>`_
+     - 0.91%
+   * - `Bandage - Adhesive <https://pzwiki.net/wiki/Bandaid>`_
+     - 0.91%
+   * - `Granola Bar <https://pzwiki.net/wiki/GranolaBar>`_
+     - 0.91%
+   * - `Peppermint Candy <https://pzwiki.net/wiki/Peppermint>`_
+     - 0.91%
    * - `Cashbox <https://pzwiki.net/wiki/Cashbox>`_
-     - 0.08%
+     - 0.91%
    * - `Cigar Box <https://pzwiki.net/wiki/CigarBox>`_
-     - 0.08%
+     - 0.91%
    * - `Comic Book <https://pzwiki.net/wiki/ComicBook>`_
-     - 0.08%
+     - 0.91%
    * - `Flask <https://pzwiki.net/wiki/Flask>`_
-     - 0.08%
+     - 0.91%
+   * - `Key <https://pzwiki.net/wiki/Key1>`_
+     - 0.91%
+   * - `Vehicle Key <https://pzwiki.net/wiki/CarKey>`_
+     - 0.91%
+   * - `Box of Adhesive Tape <https://pzwiki.net/wiki/AdhesiveTapeBox>`_
+     - 0.45%
+   * - `Pen - Blue <https://pzwiki.net/wiki/BluePen>`_
+     - 0.45%
+   * - `Glue <https://pzwiki.net/wiki/Glue>`_
+     - 0.45%
+   * - `Box of Paperclips <https://pzwiki.net/wiki/PaperclipBox>`_
+     - 0.45%
+   * - `Rubber Band <https://pzwiki.net/wiki/RubberBand>`_
+     - 0.45%
+   * - `Antidepressants <https://pzwiki.net/wiki/PillsAntiDep>`_
+     - 0.45%
+   * - `Beta Blockers <https://pzwiki.net/wiki/PillsBeta>`_
+     - 0.45%
+   * - `Painkillers <https://pzwiki.net/wiki/Pills>`_
+     - 0.45%
+   * - `Sleeping Pills <https://pzwiki.net/wiki/PillsSleepingTablets>`_
+     - 0.45%
+   * - `Pen - Green <https://pzwiki.net/wiki/GreenPen>`_
+     - 0.23%
+   * - `Marker - Black <https://pzwiki.net/wiki/MarkerBlack>`_
+     - 0.23%
+   * - `Marker - Blue <https://pzwiki.net/wiki/MarkerBlue>`_
+     - 0.23%
+   * - `Marker - Green <https://pzwiki.net/wiki/MarkerGreen>`_
+     - 0.23%
+   * - `Marker - Red <https://pzwiki.net/wiki/MarkerRed>`_
+     - 0.23%
+   * - `Pen - Black <https://pzwiki.net/wiki/Pen>`_
+     - 0.23%
+   * - `Pencil <https://pzwiki.net/wiki/Pencil>`_
+     - 0.23%
+   * - `Pen - Red <https://pzwiki.net/wiki/RedPen>`_
+     - 0.23%
+   * - `Tie <https://pzwiki.net/wiki/Tie_Full>`_
+     - 0.23%
+   * - `Tie - Clip-on <https://pzwiki.net/wiki/Tie_Worn>`_
+     - 0.23%
+   * - `Milk Chocolate Bar <https://pzwiki.net/wiki/Chocolate>`_
+     - 0.18%
+   * - `Eye Makeup <https://pzwiki.net/wiki/MakeupEyeshadow>`_
+     - 0.14%
+   * - `Foundation Makeup <https://pzwiki.net/wiki/MakeupFoundation>`_
+     - 0.14%
+   * - `Lipstick <https://pzwiki.net/wiki/Lipstick>`_
+     - 0.14%
+   * - `SnikSnak Bar <https://pzwiki.net/wiki/Chocolate_SnikSnak>`_
+     - 0.09%
+   * - `High Visibility Vest <https://pzwiki.net/wiki/Vest_HighViz>`_
+     - 0.09%
+   * - `Cork Noteboard <https://pzwiki.net/wiki/Mov_CorkBoard>`_
+     - 0.05%
+   * - `Wall Clock <https://pzwiki.net/wiki/Mov_WallClock>`_
+     - 0.05%
+   * - `Butterchunkers Bar <https://pzwiki.net/wiki/Chocolate_Butterchunkers>`_
+     - 0.05%
+   * - `Candy Package <https://pzwiki.net/wiki/CandyPackage>`_
+     - 0.05%
+   * - `Chips - Plain <https://pzwiki.net/wiki/Crisps>`_
+     - 0.05%
+   * - `Chips - Barbecue <https://pzwiki.net/wiki/Crisps2>`_
+     - 0.05%
+   * - `Chips - Salt & Vinegar <https://pzwiki.net/wiki/Crisps3>`_
+     - 0.05%
+   * - `Chips - Sour Cream & Onion <https://pzwiki.net/wiki/Crisps4>`_
+     - 0.05%
+   * - `Chocolate Candy <https://pzwiki.net/wiki/Chocolate_Candy>`_
+     - 0.05%
+   * - `Crackle Bar <https://pzwiki.net/wiki/Chocolate_Crackle>`_
+     - 0.05%
+   * - `Tortilla Chips <https://pzwiki.net/wiki/TortillaChips>`_
+     - 0.05%
+   * - `Digital Watch <https://pzwiki.net/wiki/WristWatch_Left_DigitalRed>`_
+     - 0.05%
+   * - `Digital Watch <https://pzwiki.net/wiki/WristWatch_Left_DigitalBlack>`_
+     - 0.05%
+   * - `Wrist Watch - Classic <https://pzwiki.net/wiki/WristWatch_Left_ClassicBlack>`_
+     - 0.05%
+   * - `Wrist Watch - Classic <https://pzwiki.net/wiki/WristWatch_Left_ClassicBrown>`_
+     - 0.05%
+   * - `Gold Earrings - Stud <https://pzwiki.net/wiki/Earring_Stud_Gold>`_
+     - 0.02%
+   * - `Silver Earrings - Stud <https://pzwiki.net/wiki/Earring_Stud_Silver>`_
+     - 0.02%
+   * - `Box of Chocolates <https://pzwiki.net/wiki/Chocolate_HeartBox>`_
+     - 0.01%
    * - `Money Bundle <https://pzwiki.net/wiki/MoneyBundle>`_
+     - 0.01%
+   * - `Map: Louisville Northwest <https://pzwiki.net/wiki/LouisvilleMap1>`_
+     - 0.01%
+   * - `Map: Louisville North <https://pzwiki.net/wiki/LouisvilleMap2>`_
+     - 0.01%
+   * - `Map: Louisville Northeast <https://pzwiki.net/wiki/LouisvilleMap3>`_
+     - 0.01%
+   * - `Map: Louisville West <https://pzwiki.net/wiki/LouisvilleMap4>`_
+     - 0.01%
+   * - `Map: Louisville Central <https://pzwiki.net/wiki/LouisvilleMap5>`_
+     - 0.01%
+   * - `Map: Louisville East <https://pzwiki.net/wiki/LouisvilleMap6>`_
+     - 0.01%
+   * - `Map: Louisville Southwest <https://pzwiki.net/wiki/LouisvilleMap7>`_
+     - 0.01%
+   * - `Map: Louisville South <https://pzwiki.net/wiki/LouisvilleMap8>`_
+     - 0.01%
+   * - `Map: Louisville Southeast <https://pzwiki.net/wiki/LouisvilleMap9>`_
+     - 0.01%
+   * - `Map: March Ridge <https://pzwiki.net/wiki/MarchRidgeMap>`_
+     - 0.01%
+   * - `Map: Muldraugh <https://pzwiki.net/wiki/MuldraughMap>`_
+     - 0.01%
+   * - `Map: Riverside <https://pzwiki.net/wiki/RiversideMap>`_
+     - 0.01%
+   * - `Map: Rosewood <https://pzwiki.net/wiki/RosewoodMap>`_
+     - 0.01%
+   * - `Map: West Point <https://pzwiki.net/wiki/WestpointMap>`_
      - 0.01%
 
 .. _procedural-distribution-PoliceLaundry:
@@ -107131,7 +107439,7 @@ PoliceStorageAmmunition
 
 **Properties:**
 
-- :ref:`procedural-distributions-property-rolls`: 4
+- :ref:`procedural-distributions-property-rolls`: 5
 
 .. list-table::
    :header-rows: 1
@@ -107140,31 +107448,31 @@ PoliceStorageAmmunition
    * - Item
      - Estimated Chance
    * - `Box of 9x19mm Rounds <https://pzwiki.net/wiki/Bullets9mmBox>`_
-     - 132.08%
+     - 165.09%
    * - `Box of .45 ACP Rounds <https://pzwiki.net/wiki/Bullets45Box>`_
-     - 56.60%
+     - 70.75%
    * - `Box of 12g Rounds <https://pzwiki.net/wiki/ShotgunShellsBox>`_
-     - 56.60%
+     - 70.75%
    * - `Ammunition Box <https://pzwiki.net/wiki/Bag_AmmoBox_9mm>`_
-     - 37.74%
+     - 47.17%
    * - `Box of 5.56x45mm Rounds <https://pzwiki.net/wiki/556Box>`_
-     - 18.87%
+     - 23.58%
    * - `Box of .44 Magnum Rounds <https://pzwiki.net/wiki/Bullets44Box>`_
-     - 18.87%
+     - 23.58%
    * - `Ammunition Box <https://pzwiki.net/wiki/Bag_AmmoBox_45>`_
-     - 18.87%
+     - 23.58%
    * - `Ammunition Box <https://pzwiki.net/wiki/Bag_AmmoBox_ShotgunShells>`_
-     - 18.87%
+     - 23.58%
    * - `Bulky Ammo Container <https://pzwiki.net/wiki/Bag_ProtectiveCaseBulkyAmmo_9mm>`_
-     - 15.09%
+     - 18.87%
    * - `Ammunition Box <https://pzwiki.net/wiki/Bag_AmmoBox>`_
-     - 7.55%
+     - 9.43%
    * - `Ammunition Box <https://pzwiki.net/wiki/Bag_AmmoBox_44>`_
-     - 7.55%
+     - 9.43%
    * - `Bulky Ammo Container <https://pzwiki.net/wiki/Bag_ProtectiveCaseBulkyAmmo_ShotgunShells>`_
-     - 7.55%
+     - 9.43%
    * - `Bulky Ammo Container <https://pzwiki.net/wiki/Bag_ProtectiveCaseBulkyAmmo_308>`_
-     - 3.77%
+     - 4.72%
 
 .. _procedural-distribution-PoliceStorageArmor:
 
@@ -107432,9 +107740,9 @@ PoolLockers
    * - Item
      - Estimated Chance
    * - `Bath Towel <https://pzwiki.net/wiki/BathTowel>`_
-     - 66.04%
+     - 66.02%
    * - `Combination Padlock <https://pzwiki.net/wiki/CombinationPadlock>`_
-     - 44.03%
+     - 44.02%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Health>`_
      - 22.01%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Sports>`_
@@ -107460,11 +107768,11 @@ PoolLockers
    * - `Swimming Goggles <https://pzwiki.net/wiki/Glasses_SwimmingGoggles>`_
      - 17.61%
    * - `Bikini <https://pzwiki.net/wiki/Bikini_Pattern01>`_
-     - 13.21%
+     - 13.20%
    * - `Bikini <https://pzwiki.net/wiki/Bikini_TINT>`_
-     - 13.21%
+     - 13.20%
    * - `Whistle <https://pzwiki.net/wiki/Whistle>`_
-     - 8.81%
+     - 8.80%
    * - `Fanny Pack <https://pzwiki.net/wiki/Bag_FannyPackFront>`_
      - 4.40%
    * - `Trunks <https://pzwiki.net/wiki/Briefs_SmallTrunks_Black>`_
@@ -107481,6 +107789,8 @@ PoolLockers
      - 1.10%
    * - `Satchel <https://pzwiki.net/wiki/Bag_Satchel>`_
      - 0.44%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.11%
 
 .. _procedural-distribution-PostOfficeBooks:
 
@@ -107942,13 +108252,13 @@ PostOfficeMagazines
    * - Item
      - Estimated Chance
    * - `Brochure <https://pzwiki.net/wiki/Brochure>`_
-     - 35.75%
+     - 35.74%
    * - `Flier <https://pzwiki.net/wiki/Flier>`_
-     - 35.75%
+     - 35.74%
    * - `Magazine: TV Monthly <https://pzwiki.net/wiki/TVMagazine>`_
-     - 35.75%
+     - 35.74%
    * - `Parcel - Extra Small <https://pzwiki.net/wiki/Parcel_ExtraSmall>`_
-     - 11.92%
+     - 11.91%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Art_New>`_
      - 9.53%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Business_New>`_
@@ -108111,6 +108421,8 @@ PostOfficeMagazines
      - 0.12%
    * - `Magazine: Medieval Armory - May 1993 <https://pzwiki.net/wiki/SmithingMag11>`_
      - 0.12%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.06%
    * - `Magazine: The First Weapons <https://pzwiki.net/wiki/WeaponMag1>`_
      - 0.00%
    * - `Magazine: No Man's Land <https://pzwiki.net/wiki/WeaponMag2>`_
@@ -119425,11 +119737,11 @@ SportStoreAccessories
    * - Item
      - Estimated Chance
    * - `Whistle <https://pzwiki.net/wiki/Whistle>`_
-     - 121.74%
+     - 121.71%
    * - `Sports Bottle <https://pzwiki.net/wiki/Sportsbottle>`_
-     - 52.17%
+     - 52.16%
    * - `Sweatband <https://pzwiki.net/wiki/Hat_Sweatband>`_
-     - 52.17%
+     - 52.16%
    * - `Fanny Pack <https://pzwiki.net/wiki/Bag_FannyPackFront>`_
      - 17.39%
    * - `Bath Towel <https://pzwiki.net/wiki/BathTowel>`_
@@ -119460,6 +119772,8 @@ SportStoreAccessories
      - 3.48%
    * - `Book <https://pzwiki.net/wiki/Book_Golf>`_
      - 3.48%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.09%
 
 .. _procedural-distribution-SportStoreBadminton:
 
@@ -121434,7 +121748,7 @@ StripClubDressers
    * - Item
      - Estimated Chance
    * - `Money <https://pzwiki.net/wiki/Money>`_
-     - 105.88%
+     - 105.87%
    * - `Camera Film <https://pzwiki.net/wiki/CameraFilm>`_
      - 18.68%
    * - `Bra - Strapless <https://pzwiki.net/wiki/Bra_Strapless_Black>`_
@@ -121602,6 +121916,8 @@ StripClubDressers
    * - `Comic Book <https://pzwiki.net/wiki/ComicBook>`_
      - 0.06%
    * - `High-end Camera <https://pzwiki.net/wiki/CameraExpensive>`_
+     - 0.03%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
      - 0.03%
    * - `Heart Pillow <https://pzwiki.net/wiki/Pillow_Heart>`_
      - 0.00%
@@ -125844,7 +126160,11 @@ UniversityFilingCabinet_Business
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 394.37%
+   * - `Book <https://pzwiki.net/wiki/Book_Business>`_
+     - 2.82%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Business>`_
+     - 2.82%
 
 .. _procedural-distribution-UniversityFilingCabinet_Cinema:
 
@@ -125862,7 +126182,13 @@ UniversityFilingCabinet_Cinema
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 391.61%
+   * - `Book <https://pzwiki.net/wiki/Book_Cinema>`_
+     - 2.80%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Cinema>`_
+     - 2.80%
+   * - `VHS - Retail <https://pzwiki.net/wiki/VHS_Retail>`_
+     - 2.80%
 
 .. _procedural-distribution-UniversityFilingCabinet_Computer:
 
@@ -125880,7 +126206,21 @@ UniversityFilingCabinet_Computer
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 387.54%
+   * - `Book <https://pzwiki.net/wiki/Book_Computer>`_
+     - 2.77%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Computer>`_
+     - 2.77%
+   * - `Electrical IV: "Telecommunications in the 20th Century" <https://pzwiki.net/wiki/BookElectrician4>`_
+     - 2.77%
+   * - `Electrical V: "Understanding Integrated Controls for Electronic Systems" <https://pzwiki.net/wiki/BookElectrician5>`_
+     - 2.21%
+   * - `Electrical III: "Practical Wiring Guide" <https://pzwiki.net/wiki/BookElectrician3>`_
+     - 1.11%
+   * - `Electrical II: "Kentucky AV Guide '93" <https://pzwiki.net/wiki/BookElectrician2>`_
+     - 0.55%
+   * - `Electrical I: "Basic Electronics" <https://pzwiki.net/wiki/BookElectrician1>`_
+     - 0.28%
 
 .. _procedural-distribution-UniversityFilingCabinet_Engineering:
 
@@ -125898,7 +126238,17 @@ UniversityFilingCabinet_Engineering
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 392.98%
+   * - `Mechanics IV: "Long Term Vehicle Maintenance" <https://pzwiki.net/wiki/BookMechanic4>`_
+     - 2.81%
+   * - `Mechanics V: "Mastering Automotive Fault Diagnosis Techniques" <https://pzwiki.net/wiki/BookMechanic5>`_
+     - 2.25%
+   * - `Mechanics III: "Laine's Repair Manual '93" <https://pzwiki.net/wiki/BookMechanic3>`_
+     - 1.12%
+   * - `Mechanics II: "How Vehicle Engines Work" <https://pzwiki.net/wiki/BookMechanic2>`_
+     - 0.56%
+   * - `Mechanics I: "Carzone's Repair Guide" <https://pzwiki.net/wiki/BookMechanic1>`_
+     - 0.28%
 
 .. _procedural-distribution-UniversityFilingCabinet_English:
 
@@ -125916,7 +126266,15 @@ UniversityFilingCabinet_English
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 393.81%
+   * - `Book <https://pzwiki.net/wiki/Book_ClassicFiction>`_
+     - 2.81%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_ClassicFiction>`_
+     - 2.81%
+   * - `Base.Book_ClassicNonFiction <https://pzwiki.net/wiki/Book_ClassicNonFiction>`_
+     - 0.28%
+   * - `Base.Paperback_ClassicNonFiction <https://pzwiki.net/wiki/Paperback_ClassicNonFiction>`_
+     - 0.28%
 
 .. _procedural-distribution-UniversityFilingCabinet_Fashion:
 
@@ -125934,7 +126292,21 @@ UniversityFilingCabinet_Fashion
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 392.43%
+   * - `Tailoring IV: "Modern Patterns from the Catwalks of Paris" <https://pzwiki.net/wiki/BookTailoring4>`_
+     - 2.80%
+   * - `Tailoring V: "Textile Production and Manufacturing Techniques" <https://pzwiki.net/wiki/BookTailoring5>`_
+     - 2.24%
+   * - `Tailoring III: "Haute Couture Tailoring Methods" <https://pzwiki.net/wiki/BookTailoring3>`_
+     - 1.12%
+   * - `Tailoring II: "From Rags to Royalty: A Sewing Guide" <https://pzwiki.net/wiki/BookTailoring2>`_
+     - 0.56%
+   * - `Book <https://pzwiki.net/wiki/Book_Art>`_
+     - 0.28%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Art>`_
+     - 0.28%
+   * - `Tailoring I: "Basic Clothing Repair" <https://pzwiki.net/wiki/BookTailoring1>`_
+     - 0.28%
 
 .. _procedural-distribution-UniversityFilingCabinet_Glassmaking:
 
@@ -125952,7 +126324,21 @@ UniversityFilingCabinet_Glassmaking
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 392.43%
+   * - `Glassmaking IV: "Secrets of the Carlow Crystal Makers" <https://pzwiki.net/wiki/BookGlassmaking4>`_
+     - 2.80%
+   * - `Glassmaking V: "Venetian Glass: An Electron Microprobe Analysis" <https://pzwiki.net/wiki/BookGlassmaking5>`_
+     - 2.24%
+   * - `Glassmaking III: "Laboratory Manual of Glassblowing" <https://pzwiki.net/wiki/BookGlassmaking3>`_
+     - 1.12%
+   * - `Glassmaking II: "From Sand to Glass: A Journey" <https://pzwiki.net/wiki/BookGlassmaking2>`_
+     - 0.56%
+   * - `Book <https://pzwiki.net/wiki/Book_Art>`_
+     - 0.28%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Art>`_
+     - 0.28%
+   * - `Glassmaking I: "Glass: A History" <https://pzwiki.net/wiki/BookGlassmaking1>`_
+     - 0.28%
 
 .. _procedural-distribution-UniversityFilingCabinet_History:
 
@@ -125970,7 +126356,11 @@ UniversityFilingCabinet_History
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 394.37%
+   * - `Book <https://pzwiki.net/wiki/Book_History>`_
+     - 2.82%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_History>`_
+     - 2.82%
 
 .. _procedural-distribution-UniversityFilingCabinet_Legal:
 
@@ -125988,7 +126378,13 @@ UniversityFilingCabinet_Legal
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 394.09%
+   * - `Book <https://pzwiki.net/wiki/Book_Legal>`_
+     - 2.81%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Legal>`_
+     - 2.81%
+   * - `Leatherbound Book <https://pzwiki.net/wiki/BookFancy_Legal>`_
+     - 0.28%
 
 .. _procedural-distribution-UniversityFilingCabinet_Math:
 
@@ -126006,7 +126402,17 @@ UniversityFilingCabinet_Math
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 392.98%
+   * - `Electrical IV: "Telecommunications in the 20th Century" <https://pzwiki.net/wiki/BookElectrician4>`_
+     - 2.81%
+   * - `Electrical V: "Understanding Integrated Controls for Electronic Systems" <https://pzwiki.net/wiki/BookElectrician5>`_
+     - 2.25%
+   * - `Electrical III: "Practical Wiring Guide" <https://pzwiki.net/wiki/BookElectrician3>`_
+     - 1.12%
+   * - `Electrical II: "Kentucky AV Guide '93" <https://pzwiki.net/wiki/BookElectrician2>`_
+     - 0.56%
+   * - `Electrical I: "Basic Electronics" <https://pzwiki.net/wiki/BookElectrician1>`_
+     - 0.28%
 
 .. _procedural-distribution-UniversityFilingCabinet_Medical:
 
@@ -126024,7 +126430,19 @@ UniversityFilingCabinet_Medical
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 390.24%
+   * - `Book <https://pzwiki.net/wiki/Book_Medical>`_
+     - 2.79%
+   * - `First Aid IV: "Gray's Anatomy of the Human Body" <https://pzwiki.net/wiki/BookFirstAid4>`_
+     - 2.79%
+   * - `First Aid V: "Surgical Techniques of the Operating Room" <https://pzwiki.net/wiki/BookFirstAid5>`_
+     - 2.23%
+   * - `First Aid III: "Emergency Paramedics Manual" <https://pzwiki.net/wiki/BookFirstAid3>`_
+     - 1.11%
+   * - `First Aid II: "Bandaging and Suturing" <https://pzwiki.net/wiki/BookFirstAid2>`_
+     - 0.56%
+   * - `First Aid I: "A Scouts Injury Guide" <https://pzwiki.net/wiki/BookFirstAid1>`_
+     - 0.28%
 
 .. _procedural-distribution-UniversityFilingCabinet_Medieval:
 
@@ -126042,7 +126460,31 @@ UniversityFilingCabinet_Medieval
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 380.95%
+   * - `Blacksmithing IV: "Really Hard Steel Co. Workers Handbook" <https://pzwiki.net/wiki/BookBlacksmith4>`_
+     - 2.72%
+   * - `Book <https://pzwiki.net/wiki/Book_Religion>`_
+     - 2.72%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Religion>`_
+     - 2.72%
+   * - `Pottery IV: "Ming Chinese Masterworks: A Guide" <https://pzwiki.net/wiki/BookPottery4>`_
+     - 2.72%
+   * - `Blacksmithing V: "The Complete Encyclopedia of Metallurgy" <https://pzwiki.net/wiki/BookBlacksmith5>`_
+     - 2.18%
+   * - `Pottery V: "Pyrometamorphic Process of Ceramic Materials" <https://pzwiki.net/wiki/BookPottery5>`_
+     - 2.18%
+   * - `Blacksmithing III: "Old West Smiths and Their Secrets" <https://pzwiki.net/wiki/BookBlacksmith3>`_
+     - 1.09%
+   * - `Pottery III: "Glazing Ceramics at Home" <https://pzwiki.net/wiki/BookPottery3>`_
+     - 1.09%
+   * - `Blacksmithing II: "General Purpose Blacksmithing" <https://pzwiki.net/wiki/BookBlacksmith2>`_
+     - 0.54%
+   * - `Pottery II: "Build Your Own Kiln" <https://pzwiki.net/wiki/BookPottery2>`_
+     - 0.54%
+   * - `Blacksmithing I: "Elementary Forge Practice" <https://pzwiki.net/wiki/BookBlacksmith1>`_
+     - 0.27%
+   * - `Pottery I: "Ancient Pottery" <https://pzwiki.net/wiki/BookPottery1>`_
+     - 0.27%
 
 .. _procedural-distribution-UniversityFilingCabinet_Music:
 
@@ -126060,7 +126502,11 @@ UniversityFilingCabinet_Music
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 394.37%
+   * - `Book <https://pzwiki.net/wiki/Book_Music>`_
+     - 2.82%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Music>`_
+     - 2.82%
 
 .. _procedural-distribution-UniversityFilingCabinet_Nature:
 
@@ -126078,7 +126524,11 @@ UniversityFilingCabinet_Nature
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 394.37%
+   * - `Book <https://pzwiki.net/wiki/Book_Nature>`_
+     - 2.82%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Nature>`_
+     - 2.82%
 
 .. _procedural-distribution-UniversityFilingCabinet_Occult:
 
@@ -126140,7 +126590,15 @@ UniversityFilingCabinet_Philosophy
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 393.81%
+   * - `Book <https://pzwiki.net/wiki/Book_Philosophy>`_
+     - 2.81%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Philosophy>`_
+     - 2.81%
+   * - `Book <https://pzwiki.net/wiki/Book_Quackery>`_
+     - 0.28%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Quackery>`_
+     - 0.28%
 
 .. _procedural-distribution-UniversityFilingCabinet_Politics:
 
@@ -126158,7 +126616,13 @@ UniversityFilingCabinet_Politics
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 394.09%
+   * - `Book <https://pzwiki.net/wiki/Book_Politics>`_
+     - 2.81%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Politics>`_
+     - 2.81%
+   * - `Leatherbound Book <https://pzwiki.net/wiki/BookFancy_Politics>`_
+     - 0.28%
 
 .. _procedural-distribution-UniversityFilingCabinet_Religion:
 
@@ -126176,7 +126640,11 @@ UniversityFilingCabinet_Religion
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 394.37%
+   * - `Book <https://pzwiki.net/wiki/Book_Religion>`_
+     - 2.82%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Religion>`_
+     - 2.82%
 
 .. _procedural-distribution-UniversityFilingCabinet_Science:
 
@@ -126194,7 +126662,15 @@ UniversityFilingCabinet_Science
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 400.00%
+     - 391.61%
+   * - `Book <https://pzwiki.net/wiki/Book_Science>`_
+     - 2.80%
+   * - `Paperback <https://pzwiki.net/wiki/Paperback_Science>`_
+     - 2.80%
+   * - `Magazine <https://pzwiki.net/wiki/Magazine_Science>`_
+     - 1.40%
+   * - `Magazine <https://pzwiki.net/wiki/Magazine_Science_New>`_
+     - 1.40%
 
 .. _procedural-distribution-UniversityFilingCabinet_Therapy:
 
@@ -128070,15 +128546,15 @@ WaitingRoomDesk
    * - Item
      - Estimated Chance
    * - `Paperwork <https://pzwiki.net/wiki/Paperwork>`_
-     - 29.61%
+     - 29.60%
    * - `Note <https://pzwiki.net/wiki/Note>`_
-     - 29.61%
+     - 29.60%
    * - `Magazine <https://pzwiki.net/wiki/Magazine_Popular>`_
      - 11.84%
    * - `Credit Card <https://pzwiki.net/wiki/CreditCard>`_
      - 11.84%
    * - `Menu <https://pzwiki.net/wiki/MenuCard>`_
-     - 10.86%
+     - 10.85%
    * - `Comb <https://pzwiki.net/wiki/Comb>`_
      - 9.87%
    * - `Index Card <https://pzwiki.net/wiki/IndexCard>`_
@@ -128263,6 +128739,8 @@ WaitingRoomDesk
      - 0.10%
    * - `Digital Watch - Metallic Dress Style <https://pzwiki.net/wiki/WristWatch_Left_DigitalDress>`_
      - 0.10%
+   * - `Magazine: Eating Right <https://pzwiki.net/wiki/NutritionistMag>`_
+     - 0.05%
    * - `Wrist Watch - Luthex <https://pzwiki.net/wiki/WristWatch_Left_Expensive>`_
      - 0.01%
    * - `Lunchbox <https://pzwiki.net/wiki/Lunchbox2>`_

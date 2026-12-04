@@ -33,7 +33,7 @@ Parameters
 .. attribute:: max
    :noindex:
 
-:Type: array (array of integer, separator: 'x')
+:Type: array of integer, separator: ``x``
 
 No description provided.
 
@@ -43,7 +43,7 @@ No description provided.
 .. attribute:: min
    :noindex:
 
-:Type: array (array of integer, separator: 'x')
+:Type: array of integer, separator: ``x``
 
 No description provided.
 
@@ -53,7 +53,7 @@ No description provided.
 .. attribute:: rotate
    :noindex:
 
-:Type: array (array of integer, separator: 'x')
+:Type: array of integer, separator: ``x``
 
 No description provided.
 
@@ -63,7 +63,7 @@ No description provided.
 .. attribute:: translate
    :noindex:
 
-:Type: array (array of integer, separator: 'x')
+:Type: array of integer, separator: ``x``
 
 No description provided.
 

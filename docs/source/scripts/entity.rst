@@ -19,17 +19,6 @@ This block can be a child of the following blocks:
 This block can have the following child blocks:
 
 - :ref:`component <scripts-component>`
-- :ref:`component ContextMenuConfig <scripts-component-contextmenuconfig>`
-- :ref:`component CraftBench <scripts-component-craftbench>`
-- :ref:`component CraftBenchSounds <scripts-component-craftbenchsounds>`
-- :ref:`component CraftRecipe <scripts-component-craftrecipe>`
-- :ref:`component DryingCraftLogic <scripts-component-dryingcraftlogic>`
-- :ref:`component FluidContainer <scripts-component-fluidcontainer>`
-- :ref:`component Resources <scripts-component-resources>`
-- :ref:`component SpriteConfig <scripts-component-spriteconfig>`
-- :ref:`component SpriteOverlayConfig <scripts-component-spriteoverlayconfig>`
-- :ref:`component UiConfig <scripts-component-uiconfig>`
-- :ref:`component WallCoveringConfig <scripts-component-wallcoveringconfig>`
 - :ref:`components <scripts-components>`
 
 
@@ -52,7 +41,7 @@ Parameters
 .. attribute:: DisplayName
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -62,7 +51,7 @@ No description provided.
 .. attribute:: Icon
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -72,7 +61,7 @@ No description provided.
 .. attribute:: LuaWindowClass
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

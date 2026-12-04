@@ -1,4 +1,4 @@
-.. _scripts-root-spritemodels:
+.. _scripts-root_spritemodels:
 
 ROOT-SpriteModels
 =================
@@ -17,7 +17,7 @@ Hierarchy
 
 This block can have the following child blocks:
 
-- :ref:`spriteModel <scripts-spritemodel>`
+- ``spritemodel``
 
 
 

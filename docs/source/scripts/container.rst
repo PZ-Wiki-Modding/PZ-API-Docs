@@ -31,7 +31,7 @@ Parameters
 .. attribute:: capacity
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 No description provided.
 
@@ -41,7 +41,7 @@ No description provided.
 .. attribute:: conditionAffectsCapacity
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 Sets whenever the condition of the part will impact the `capacity <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/container.html#container-capacity>`_. A lower condition will negatively impact the container's capacity.
 
@@ -71,7 +71,9 @@ The seat ID of this container. When present, this container can be used as a sea
 .. attribute:: soundMap
    :noindex:
 
-:Type: object (object: string->>block, kv: ' ', pairs: ';')
+:Type: object (:abbr:`key-value types (Key-value association typings type1->type2. For example: 'string:float' is marked as 'string->float'.)`: string->block, :abbr:`kv separator (Key-value separator between type1 and type2. For example: 'type1:type2', the kv separator is ':'.)`: ' ', :abbr:`pairs separator (Pairs separator between key-value pairs. For example: 'type1:type2;type1:type2', the pairs separator is ';'.)`: ';')
+
+:Allowed duplicates: True
 
 Register a sound script associated to a type of sound for this container. The syntax should be as follows:
 

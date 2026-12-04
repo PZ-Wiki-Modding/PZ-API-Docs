@@ -1,5 +1,10 @@
 {
     "yaml.schemas": {
         "pz-scripts-data/schemas/blocks.json": "pz-scripts-data/data/blocks/**"
-    }
+    },
+    "python.testing.pytestArgs": [
+        "src/tests"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
 }

@@ -32,7 +32,7 @@ Parameters
 .. attribute:: alcohol
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 No description provided.
 
@@ -42,7 +42,7 @@ No description provided.
 .. attribute:: Calories
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The number of calories this fluid provides when consumed.
 
@@ -52,7 +52,7 @@ The number of calories this fluid provides when consumed.
 .. attribute:: Carbohydrates
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The amount of carbohydrates this fluid provides when consumed.
 
@@ -62,7 +62,7 @@ The amount of carbohydrates this fluid provides when consumed.
 .. attribute:: enduranceChange
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The amount of endurance given back.
 
@@ -72,7 +72,7 @@ The amount of endurance given back.
 .. attribute:: fatigueChange
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The amount of fatigue this fluid changes when consumed. Positive values increase fatigue, negative values decrease it.
 
@@ -82,7 +82,7 @@ The amount of fatigue this fluid changes when consumed. Positive values increase
 .. attribute:: fluReduction
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 No description provided.
 
@@ -92,7 +92,7 @@ No description provided.
 .. attribute:: foodSicknessChange
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The amount of food sickness provides.
 
@@ -102,7 +102,7 @@ The amount of food sickness provides.
 .. attribute:: HungerChange
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The amount of hunger this fluid changes when consumed. Positive values increase hunger, negative values decrease it.
 
@@ -112,7 +112,7 @@ The amount of hunger this fluid changes when consumed. Positive values increase 
 .. attribute:: Lipids
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The amount of lipids (fats) this fluid provides when consumed.
 
@@ -122,7 +122,7 @@ The amount of lipids (fats) this fluid provides when consumed.
 .. attribute:: painReduction
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The amount of pain this fluid reduces when consumed.
 
@@ -132,7 +132,7 @@ The amount of pain this fluid reduces when consumed.
 .. attribute:: Proteins
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The amount of proteins this fluid provides when consumed.
 
@@ -142,7 +142,7 @@ The amount of proteins this fluid provides when consumed.
 .. attribute:: StressChange
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The amount of stress this fluid changes when consumed. Positive values increase stress, negative values decrease it.
 
@@ -152,7 +152,7 @@ The amount of stress this fluid changes when consumed. Positive values increase 
 .. attribute:: ThirstChange
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The amount of thirst this fluid changes when consumed. Positive values increase thirst, negative values decrease it.
 
@@ -162,7 +162,7 @@ The amount of thirst this fluid changes when consumed. Positive values increase 
 .. attribute:: UnhappyChange
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The amount of unhappiness this fluid changes when consumed. Positive values increase unhappiness, negative values decrease it.
 

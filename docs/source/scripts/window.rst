@@ -31,7 +31,7 @@ Parameters
 .. attribute:: openable
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 No description provided.
 

@@ -1,4 +1,4 @@
-.. _scripts-root-mapinfo:
+.. _scripts-root_mapinfo:
 
 ROOT-MapInfo
 ============
@@ -31,7 +31,7 @@ Parameters
 .. attribute:: demoVideo
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 `Video file <https://pzwiki.net/wiki/File_formats#Video_format>`_ used to showcase the map when selecting it.
 
@@ -41,7 +41,7 @@ Parameters
 .. attribute:: description
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Description of the map.
 
@@ -51,7 +51,7 @@ Description of the map.
 .. attribute:: fixed2x
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Boolean which fixes rendering issues. Leave it as ``true`` if you are not sure.
 
@@ -61,7 +61,7 @@ Boolean which fixes rendering issues. Leave it as ``true`` if you are not sure.
 .. attribute:: lots
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Refers to the world map the map will be loaded into. For a map which is inside the vanilla world map, use ``lots=Muldraugh, KY``.
 
@@ -81,7 +81,7 @@ Specifies the game mode for which the map is intended.
 .. attribute:: title
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Title of the map.
 
@@ -91,7 +91,7 @@ Title of the map.
 .. attribute:: zoomS
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Zoom parameter used to define the position of the camera on the world map when chosing the map to spawn in.
 
@@ -101,7 +101,7 @@ Zoom parameter used to define the position of the camera on the world map when c
 .. attribute:: zoomX
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Position parameter used to define the position of the camera on the world map when chosing the map to spawn in.
 
@@ -111,7 +111,7 @@ Position parameter used to define the position of the camera on the world map wh
 .. attribute:: zoomY
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Position parameter used to define the position of the camera on the world map when chosing the map to spawn in.
 

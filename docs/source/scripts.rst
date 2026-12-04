@@ -48,7 +48,6 @@ Table of Contents
    :maxdepth: 4
    :titlesonly:
 
-   scripts/_component_block
    scripts/alias
    scripts/anim
    scripts/animation
@@ -66,6 +65,7 @@ Table of Contents
    scripts/clock
    scripts/colors
    scripts/component
+   scripts/componentblock
    scripts/components
    scripts/container
    scripts/contextentry

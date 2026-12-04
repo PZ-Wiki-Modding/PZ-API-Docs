@@ -19,7 +19,7 @@ This block can be a child of the following blocks:
 
 This block can have the following child blocks:
 
-- :ref:`Categories <scripts-categories>`
+- ``categories``
 
 
 
@@ -37,7 +37,7 @@ Parameters
 .. attribute:: blacklist
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 Indicates whenever blending with other fluids is disallowed.
 
@@ -47,7 +47,7 @@ Indicates whenever blending with other fluids is disallowed.
 .. attribute:: category
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Unclear what this is for since this is usually achieved with a `categories <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/categories.html>`_ child block.
 
@@ -57,7 +57,7 @@ Unclear what this is for since this is usually achieved with a `categories <http
 .. attribute:: filterType
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 :Allowed values:    ``whitelist``
 
@@ -69,7 +69,7 @@ Just use `whitelist <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/blend
 .. attribute:: fluid
    :noindex:
 
-:Type: array (array of string, separator: '/')
+:Type: array of string, separator: ``/``
 
 A list of fluids.
 
@@ -79,7 +79,7 @@ A list of fluids.
 .. attribute:: whitelist
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 Indicates whenever blending with other fluids is allowed.
 

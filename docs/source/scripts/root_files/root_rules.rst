@@ -1,4 +1,4 @@
-.. _scripts-root-rules:
+.. _scripts-root_rules:
 
 ROOT-Rules
 ==========
@@ -32,7 +32,7 @@ Parameters
 .. attribute:: version
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 Version of the rules file. Should be 1 for now.
 

@@ -36,7 +36,7 @@ Parameters
 .. attribute:: front
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -46,7 +46,7 @@ No description provided.
 .. attribute:: offset
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -56,7 +56,7 @@ No description provided.
 .. attribute:: radius
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -66,7 +66,7 @@ No description provided.
 .. attribute:: width
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 

@@ -1,4 +1,4 @@
-.. _scripts-component-contextmenuconfig:
+.. _scripts-component_contextmenuconfig:
 
 component ContextMenuConfig
 ===========================
@@ -21,12 +21,22 @@ This block can be a child of the following blocks:
 This block requires these following children to be valid:
 
 - :ref:`contextEntry <scripts-contextentry>`
+This block can have the following child blocks:
+
+- ``contextentry``
+
 
 
 ID
 --
 
-This block should have no ID.
+This block can have an ID.
+
+:Optional: False
+
+:Can have spaces: False
+
+:Allowed ID:    ``ContextMenuConfig`` | ``CraftBenchSounds`` | ``CraftBench`` | ``CraftRecipe`` | ``DryingCraftLogic`` | ``Durability`` | ``FluidContainer`` | ``Resources`` | ``SpriteConfig`` | ``SpriteOverlayConfig`` | ``UiConfig`` | ``WallCoveringConfig``
 
 
 Parameters

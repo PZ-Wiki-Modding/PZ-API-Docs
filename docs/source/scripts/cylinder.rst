@@ -33,7 +33,7 @@ Parameters
 .. attribute:: height
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 No description provided.
 
@@ -43,7 +43,7 @@ No description provided.
 .. attribute:: radius1
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 No description provided.
 
@@ -53,7 +53,7 @@ No description provided.
 .. attribute:: radius2
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 No description provided.
 
@@ -63,7 +63,7 @@ No description provided.
 .. attribute:: rotate
    :noindex:
 
-:Type: array (array of integer, separator: 'x')
+:Type: array of integer, separator: ``x``
 
 No description provided.
 
@@ -73,7 +73,7 @@ No description provided.
 .. attribute:: translate
    :noindex:
 
-:Type: array (array of integer, separator: 'x')
+:Type: array of integer, separator: ``x``
 
 No description provided.
 

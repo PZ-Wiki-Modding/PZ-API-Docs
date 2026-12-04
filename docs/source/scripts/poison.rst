@@ -31,7 +31,7 @@ Parameters
 .. attribute:: diluteRatio
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The ratio at which the poison is diluted when mixed with other fluids.
 
@@ -53,7 +53,7 @@ Defines the strength of the poison.
 .. attribute:: minAmount
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 The minimum amount required to consume to poison the player.
 

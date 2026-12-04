@@ -13,7 +13,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`component FluidContainer <scripts-component-fluidcontainer>`
+- ``component_FluidContainer``
 
 
 
@@ -31,7 +31,9 @@ Parameters
 .. attribute:: fluid
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
+
+:Allowed duplicates: True
 
 Refers to a fluid script
 

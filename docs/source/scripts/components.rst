@@ -17,7 +17,7 @@ This block can be a child of the following blocks:
 
 This block can have the following child blocks:
 
-- :ref:`_COMPONENT_BLOCK <scripts-_component_block>`
+- ``_component_block``
 
 
 

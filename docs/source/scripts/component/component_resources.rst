@@ -1,4 +1,4 @@
-.. _scripts-component-resources:
+.. _scripts-component_resources:
 
 component Resources
 ===================
@@ -26,7 +26,13 @@ This block can have the following child blocks:
 ID
 --
 
-This block should have no ID.
+This block can have an ID.
+
+:Optional: False
+
+:Can have spaces: False
+
+:Allowed ID:    ``ContextMenuConfig`` | ``CraftBenchSounds`` | ``CraftBench`` | ``CraftRecipe`` | ``DryingCraftLogic`` | ``Durability`` | ``FluidContainer`` | ``Resources`` | ``SpriteConfig`` | ``SpriteOverlayConfig`` | ``UiConfig`` | ``WallCoveringConfig``
 
 
 Parameters

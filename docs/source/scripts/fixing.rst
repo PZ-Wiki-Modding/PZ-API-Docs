@@ -35,7 +35,7 @@ Parameters
 .. attribute:: ConditionModifier
    :noindex:
 
-:Type: float
+:Type: :abbr:`float (Specifies a decimal number.)`
 
 No description provided.
 
@@ -45,7 +45,9 @@ No description provided.
 .. attribute:: Fixer
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
+
+:Allowed duplicates: True
 
 No description provided.
 
@@ -55,7 +57,7 @@ No description provided.
 .. attribute:: GlobalItem
    :noindex:
 
-:Type: object (object: block->>integer, kv: '=', pairs: ';')
+:Type: object (:abbr:`key-value types (Key-value association typings type1->type2. For example: 'string:float' is marked as 'string->float'.)`: block->integer, :abbr:`kv separator (Key-value separator between type1 and type2. For example: 'type1:type2', the kv separator is ':'.)`: '=', :abbr:`pairs separator (Pairs separator between key-value pairs. For example: 'type1:type2;type1:type2', the pairs separator is ';'.)`: ';')
 
 No description provided.
 
@@ -65,7 +67,7 @@ No description provided.
 .. attribute:: Require
    :noindex:
 
-:Type: array (array of block, separator: ';')
+:Type: array of block, separator: ``;``
 
 No description provided.
 

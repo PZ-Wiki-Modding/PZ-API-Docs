@@ -13,7 +13,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`ROOT-TileGeometry <scripts-root-tilegeometry>`
+- ``root_TileGeometry``
 
 This block can have the following child blocks:
 
@@ -35,7 +35,7 @@ Parameters
 .. attribute:: VERSION
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Allowed values:    ``1`` | ``2``
 

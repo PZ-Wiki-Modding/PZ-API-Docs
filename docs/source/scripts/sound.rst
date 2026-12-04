@@ -60,7 +60,7 @@ Parameters
 .. attribute:: alarm
    :noindex:
 
-:Type: array (array of string, separator: ' ')
+:Type: array of string, separator: `` ``
 
 No description provided.
 
@@ -70,7 +70,7 @@ No description provided.
 .. attribute:: alarmLoop
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -150,7 +150,7 @@ No description provided.
 .. attribute:: ignitionFail
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -170,7 +170,7 @@ No description provided.
 .. attribute:: is3D
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 Whenever this is set to ``false``\ , the distance to the sound will not impact its volume. This parameter doesn't impact the sound directionality.
 
@@ -180,7 +180,7 @@ Whenever this is set to ``false``\ , the distance to the sound will not impact i
 .. attribute:: loop
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 Whether the sound should loop or not. The sound plays until turned off manually via Lua code or the emitter is destroyed.
 
@@ -204,7 +204,7 @@ Links the sound to a sound handling setting, which controls the volume of all so
 .. attribute:: maxInstancesPerEmitter
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 Specifies how many of this sound the sound emitter can play at the same time.
 

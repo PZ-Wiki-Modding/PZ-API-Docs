@@ -57,7 +57,7 @@ The path to the model's mesh file, relative to the folder ``media/models_X``.
 .. attribute:: rotate
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` ``
 
 The rotation of the model, in the format ``x y z``.
 
@@ -67,7 +67,7 @@ The rotation of the model, in the format ``x y z``.
 .. attribute:: translate
    :noindex:
 
-:Type: array (array of float, separator: ' ')
+:Type: array of float, separator: `` ``
 
 The position offset of the model, in the format ``x y z``.
 

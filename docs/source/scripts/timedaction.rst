@@ -82,7 +82,7 @@ The actionAnim parameter is used to define the animation played during a timed a
 .. attribute:: animVarKey
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 The `animVarKey <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/timedaction.html#animVarKey>`_ and `animVarVal <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/timedaction.html#animVarVal>`_ parameters are used together to link to a specific `AnimNode Conditions <https://pzwiki.net/wiki/Conditions>`_. ``animVarKey`` will correspond to the ``m_Name`` field and ``animVarVal`` to the ``m_Value`` field.
 
@@ -117,7 +117,7 @@ You can define those parameters in the timedAction as follows:
 .. attribute:: animVarVal
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 See parameter :ref:`animVarKey <scripts-timedaction-animvarkey>`.
 
@@ -127,7 +127,7 @@ See parameter :ref:`animVarKey <scripts-timedaction-animvarkey>`.
 .. attribute:: completionSound
    :noindex:
 
-:Type: block (block: :ref:`sound <scripts-sound>`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`sound <scripts-sound>`, with :ref:`scripts-module`
 
 Defines the sound played at the end of the action.
 
@@ -137,7 +137,7 @@ Defines the sound played at the end of the action.
 .. attribute:: metabolics
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 The metabolics parameter is used to define the impact of the action on the player character's metabolics, such as the calories burn rate or body heat generation. It uses predefined enumeration values to specify the multiplier on the metabolism. You can find a list of metabolic types and their associated values in the `Metabolics <https://pz-wiki-modding.github.io/PZ-API-Docs/java/metabolics.html>`_ documentation.
 
@@ -147,7 +147,7 @@ The metabolics parameter is used to define the impact of the action on the playe
 .. attribute:: muscleStrainFactor
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Muscle strain is an effect which applies to the character limbs, simulating the fatigue and strain of performing certain actions. A timedAction script can be set to apply muscle strain to specific limbs and based on the level of the character in a specific skill.
 
@@ -167,7 +167,7 @@ If `muscleStrainSkill <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/tim
 .. attribute:: muscleStrainParts
    :noindex:
 
-:Type: array (array of string, separator: ';')
+:Type: array of string, separator: ``;``
 
 See parameter :ref:`muscleStrainFactor <scripts-timedaction-musclestrainfactor>`.
 
@@ -177,7 +177,7 @@ See parameter :ref:`muscleStrainFactor <scripts-timedaction-musclestrainfactor>`
 .. attribute:: muscleStrainSkill
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 See parameter :ref:`muscleStrainFactor <scripts-timedaction-musclestrainfactor>`.
 
@@ -187,7 +187,7 @@ See parameter :ref:`muscleStrainFactor <scripts-timedaction-musclestrainfactor>`
 .. attribute:: prop1
    :noindex:
 
-:Type: block (block: :ref:`model <scripts-model>`, with :ref:`scripts-module`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`model <scripts-model>`, with :ref:`scripts-module`
 
 No description provided.
 
@@ -197,7 +197,7 @@ No description provided.
 .. attribute:: prop2
    :noindex:
 
-:Type: block (block: :ref:`model <scripts-model>`, with :ref:`scripts-module`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`model <scripts-model>`, with :ref:`scripts-module`
 
 No description provided.
 
@@ -207,7 +207,7 @@ No description provided.
 .. attribute:: sound
    :noindex:
 
-:Type: block (block: :ref:`sound <scripts-sound>`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`sound <scripts-sound>`, with :ref:`scripts-module`
 
 Defines the sound played during the action.
 
@@ -219,13 +219,13 @@ Defines the sound played during the action.
 
 :Type: string
 
-:Is useless: True
+:Is useless: :abbr:`True (Means that the property is properly parsed but will do nothing.)`
 
 :Default: ``action_start``
 
 This parameter is used in the Lua to indicate when the sound should be played during the timed action. This is notably used to play a sound at the end or the start of the action during `crafting <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/craftRecipe.html#timedAction>`_.
 
-By itself, this doesn't do anything and requires implementation in `Lua <https://pzwiki.net/wiki/Lua_(API>`_\ ). For example inside ``ISHandcraftAction``.
+By itself, this doesn't do anything and requires implementation in `Lua <https://pzwiki.net/wiki/Lua_(API)>`_. For example inside ``ISHandcraftAction``.
 
 For a full list of the accepted events, see `this <https://pz-wiki-modding.github.io/PZ-API-Docs/java/action_sound_time.html>`_.
 

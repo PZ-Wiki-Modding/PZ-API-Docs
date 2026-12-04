@@ -1,4 +1,4 @@
-.. _scripts-component-craftrecipe:
+.. _scripts-component_craftrecipe:
 
 component CraftRecipe
 =====================
@@ -25,7 +25,13 @@ This block requires these following children to be valid:
 ID
 --
 
-This block should have no ID.
+This block can have an ID.
+
+:Optional: False
+
+:Can have spaces: False
+
+:Allowed ID:    ``ContextMenuConfig`` | ``CraftBenchSounds`` | ``CraftBench`` | ``CraftRecipe`` | ``DryingCraftLogic`` | ``Durability`` | ``FluidContainer`` | ``Resources`` | ``SpriteConfig`` | ``SpriteOverlayConfig`` | ``UiConfig`` | ``WallCoveringConfig``
 
 
 Parameters
@@ -60,7 +66,7 @@ And in the translation file:
 .. attribute:: NeedToBeLearn
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Whether the recipe needs to be learned before it can be crafted.
 
@@ -70,7 +76,7 @@ Whether the recipe needs to be learned before it can be crafted.
 .. attribute:: OnAddToMenu
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 No description provided.
 
@@ -90,7 +96,7 @@ Various callback functions can be added to a recipe to trigger at specific momen
 * `OnFailed <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/craftrecipe.html#onfailed>`_ is called when the crafting recipe fails or is canceled.
 * `OnUpdate <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/craftrecipe.html#onupdate>`_ is called every tick while the recipe is being crafted.
 
-The callback needs to be a Lua function defined as a `global function <https://pzwiki.net/wiki/Lua_(language>`_\ #Local_and_global), which can also be stored in a global table. The vanilla game OnCreate's are stored in the `Java <https://pzwiki.net/wiki/Java>`_.
+The callback needs to be a Lua function defined as a `global function <https://pzwiki.net/wiki/Lua_(language)#Local_and_global>`_\ , which can also be stored in a global table. The vanilla game OnCreate's are stored in the `Java <https://pzwiki.net/wiki/Java>`_.
 
 For example, for `OnCreate <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/craftrecipe.html#oncreate>`_ you should have the following structure:
 
@@ -122,7 +128,7 @@ For `OnTest <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/craftrecipe.h
 .. attribute:: SkillRequired
    :noindex:
 
-:Type: object (object: string->>integer, kv: ':', pairs: ';')
+:Type: object (:abbr:`key-value types (Key-value association typings type1->type2. For example: 'string:float' is marked as 'string->float'.)`: string->integer, :abbr:`kv separator (Key-value separator between type1 and type2. For example: 'type1:type2', the kv separator is ':'.)`: ':', :abbr:`pairs separator (Pairs separator between key-value pairs. For example: 'type1:type2;type1:type2', the pairs separator is ';'.)`: ';')
 
 Specifies the skill level required to perform this crafting action. It should be formatted this way:
 
@@ -148,7 +154,7 @@ For example:
 .. attribute:: tags
    :noindex:
 
-:Type: array (array of string, separator: ';')
+:Type: array of string, separator: ``;``
 
 :Required: True
 
@@ -178,7 +184,7 @@ You can find a list of tags available on the `wiki <https://pzwiki.net/wiki/Craf
 .. attribute:: time
    :noindex:
 
-:Type: integer
+:Type: :abbr:`integer (Specifies an integer value.)`
 
 :Default: ``50``
 
@@ -190,7 +196,7 @@ The time it takes to craft the item, not using a specific unit of time so refer 
 .. attribute:: timedAction
    :noindex:
 
-:Type: block (block: :ref:`timedAction <scripts-timedaction>`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`timedAction <scripts-timedaction>`, with :ref:`scripts-module`
 
 Refers to a timed action script block to trigger during the crafting process, for animations and/or sounds but also the calories burned and body heat generation.
 
@@ -222,7 +228,7 @@ And in the translation file:
 .. attribute:: xpAward
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 Specifies the experience points awarded for crafting this item. The parameter should be formatted this way:
 

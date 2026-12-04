@@ -1,4 +1,4 @@
-.. _scripts-root-scripts:
+.. _scripts-root_scripts:
 
 ROOT-Scripts
 ============

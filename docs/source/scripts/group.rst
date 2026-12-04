@@ -13,7 +13,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`component Resources <scripts-component-resources>`
+- ``component_Resources``
 
 
 

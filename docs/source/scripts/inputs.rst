@@ -13,7 +13,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`component CraftRecipe <scripts-component-craftrecipe>`
+- ``component_CraftRecipe``
 - :ref:`craftRecipe <scripts-craftrecipe>`
 
 

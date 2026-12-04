@@ -13,7 +13,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`ROOT-SandboxOptions <scripts-root-sandboxoptions>`
+- ``root_SandboxOptions``
 
 
 
@@ -27,6 +27,19 @@ This block can have an ID.
 :Can have spaces: False
 
 
+Variants
+--------
+
+This block has variants, that is blocks that will have different behavior from this block under certain conditions.
+
+.. toctree::
+   :maxdepth: 3
+   :titlesonly:
+   :glob:
+
+   option/*
+
+
 Parameters
 ----------
 
@@ -35,29 +48,11 @@ Parameters
 .. attribute:: default
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
+
+:Can be empty: True
 
 The default value of the option. The type of the value must match the type of the option.
-
-
-.. _scripts-option-max:
-
-.. attribute:: max
-   :noindex:
-
-:Type: float
-
-The maximum value the option can have. Only for integer and double types.
-
-
-.. _scripts-option-min:
-
-.. attribute:: min
-   :noindex:
-
-:Type: float
-
-The minimum value the option can have. Only for integer and double types.
 
 
 .. _scripts-option-page:

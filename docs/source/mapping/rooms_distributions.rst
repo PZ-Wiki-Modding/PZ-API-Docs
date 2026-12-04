@@ -327,7 +327,7 @@ all
    * - :ref:`procedural-distribution-CrateRandomJunk`
      - 0
      - 99
-     - 10
+     - 40
      - 
      - 
      - 
@@ -2311,14 +2311,14 @@ attic
    * - :ref:`procedural-distribution-CrateTools`
      - 0
      - 1
-     - 60
+     - 40
      - 
      - 
      - 
    * - :ref:`procedural-distribution-CrateToolsOld`
      - 0
      - 1
-     - 80
+     - 40
      - 
      - 
      - 
@@ -10472,7 +10472,14 @@ captainoffice
    * - :ref:`procedural-distribution-PoliceFilingCabinet`
      - 0
      - 99
-     - -
+     - 95
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceEvidence`
+     - 0
+     - 99
+     - 5
      - 
      - 
      - 
@@ -10491,6 +10498,13 @@ captainoffice
      - :ref:`item-picker-property-forceForTiles`
      - :ref:`item-picker-property-forceForRooms`
    * - :ref:`procedural-distribution-PoliceStorageGuns`
+     - 0
+     - 99
+     - -
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceStorageAmmunition`
      - 0
      - 99
      - -
@@ -11720,7 +11734,7 @@ changeroom
      - :ref:`item-picker-property-forceForItems`
      - :ref:`item-picker-property-forceForTiles`
      - :ref:`item-picker-property-forceForRooms`
-   * - :ref:`procedural-distribution-GymTowels`
+   * - :ref:`procedural-distribution-GymTowelsAndSweatbands`
      - 0
      - 99
      - -
@@ -13991,6 +14005,27 @@ clothingstore
      - 0
      - 99
      - -
+     - 
+     - 
+     - 
+
+**other**
+
+.. list-table::
+   :header-rows: 1
+   :widths: auto
+
+   * - :ref:`item-picker-property-name`
+     - :ref:`item-picker-property-min`
+     - :ref:`item-picker-property-max`
+     - :ref:`item-picker-property-weightChance`
+     - :ref:`item-picker-property-forceForItems`
+     - :ref:`item-picker-property-forceForTiles`
+     - :ref:`item-picker-property-forceForRooms`
+   * - :ref:`procedural-distribution-ClothingRack`
+     - 0
+     - 99
+     - 100
      - 
      - 
      - 
@@ -16740,7 +16775,14 @@ detectiveoffice
    * - :ref:`procedural-distribution-PoliceFilingCabinet`
      - 0
      - 99
-     - -
+     - 95
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceEvidence`
+     - 0
+     - 99
+     - 5
      - 
      - 
      - 
@@ -19008,7 +19050,14 @@ evidenceroom
    * - :ref:`procedural-distribution-PoliceFilingCabinet`
      - 0
      - 99
-     - -
+     - 95
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceEvidence`
+     - 0
+     - 99
+     - 5
      - 
      - 
      - 
@@ -25446,7 +25495,7 @@ gymstorage
    * - :ref:`procedural-distribution-SportStorageBalls`
      - 0
      - 1
-     - 100
+     - 60
      - 
      - 
      - 
@@ -25467,7 +25516,7 @@ gymstorage
    * - :ref:`procedural-distribution-SportStorageRacquets`
      - 0
      - 1
-     - 20
+     - 40
      - 
      - 
      - 
@@ -25481,7 +25530,7 @@ gymstorage
    * - :ref:`procedural-distribution-SportStorageWeights`
      - 0
      - 1
-     - 20
+     - 40
      - 
      - 
      - 
@@ -27454,7 +27503,14 @@ interrogationroom
    * - :ref:`procedural-distribution-PoliceFilingCabinet`
      - 0
      - 99
-     - -
+     - 95
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceEvidence`
+     - 0
+     - 99
+     - 5
      - 
      - 
      - 
@@ -37671,7 +37727,14 @@ policearchive
    * - :ref:`procedural-distribution-PoliceFilingCabinet`
      - 0
      - 99
-     - -
+     - 95
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceEvidence`
+     - 0
+     - 99
+     - 5
      - 
      - 
      - 
@@ -37805,7 +37868,14 @@ policegunstorage
    * - :ref:`procedural-distribution-PoliceFilingCabinet`
      - 0
      - 99
-     - -
+     - 95
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceEvidence`
+     - 0
+     - 99
+     - 5
      - 
      - 
      - 
@@ -37845,6 +37915,13 @@ policegunstorage
        - furniture_storage_02_6
        - furniture_storage_02_7
      - 
+   * - :ref:`procedural-distribution-PoliceStorageAmmunition`
+     - 0
+     - 99
+     - -
+     - 
+     - 
+     - 
 
 **metal_shelves**
 
@@ -37866,6 +37943,13 @@ policegunstorage
      - 
      - 
      - 
+   * - :ref:`procedural-distribution-PoliceStorageAmmunition`
+     - 0
+     - 99
+     - -
+     - 
+     - 
+     - 
 
 **militarylocker**
 
@@ -37881,6 +37965,13 @@ policegunstorage
      - :ref:`item-picker-property-forceForTiles`
      - :ref:`item-picker-property-forceForRooms`
    * - :ref:`procedural-distribution-PoliceStorageGuns`
+     - 0
+     - 99
+     - -
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceStorageAmmunition`
      - 0
      - 99
      - -
@@ -37912,6 +38003,13 @@ policegunstorage
      - 0
      - 99
      - 100
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceStorageAmmunition`
+     - 0
+     - 99
+     - -
      - 
      - 
      - 
@@ -38070,7 +38168,14 @@ policeoffice
    * - :ref:`procedural-distribution-PoliceFilingCabinet`
      - 0
      - 99
-     - -
+     - 95
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceEvidence`
+     - 0
+     - 99
+     - 5
      - 
      - 
      - 
@@ -38225,7 +38330,14 @@ policestorage
    * - :ref:`procedural-distribution-PoliceFilingCabinet`
      - 0
      - 99
-     - -
+     - 95
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceEvidence`
+     - 0
+     - 99
+     - 5
      - 
      - 
      - 
@@ -38244,15 +38356,11 @@ policestorage
      - :ref:`item-picker-property-forceForTiles`
      - :ref:`item-picker-property-forceForRooms`
    * - :ref:`procedural-distribution-PoliceStorageGuns`
-     - 0
+     - 1
      - 99
      - -
      - 
      - 
-       - furniture_storage_02_8
-       - furniture_storage_02_9
-       - furniture_storage_02_10
-       - furniture_storage_02_11
      - 
    * - :ref:`procedural-distribution-PoliceStorageArmor`
      - 0
@@ -38264,6 +38372,13 @@ policestorage
        - furniture_storage_02_5
        - furniture_storage_02_6
        - furniture_storage_02_7
+     - 
+   * - :ref:`procedural-distribution-PoliceStorageAmmunition`
+     - 1
+     - 99
+     - -
+     - 
+     - 
      - 
 
 **metal_shelves**
@@ -38280,6 +38395,13 @@ policestorage
      - :ref:`item-picker-property-forceForTiles`
      - :ref:`item-picker-property-forceForRooms`
    * - :ref:`procedural-distribution-PoliceEvidence`
+     - 0
+     - 99
+     - -
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceStorageAmmunition`
      - 0
      - 99
      - -
@@ -38335,7 +38457,14 @@ policeswat
    * - :ref:`procedural-distribution-PoliceFilingCabinet`
      - 0
      - 99
-     - -
+     - 95
+     - 
+     - 
+     - 
+   * - :ref:`procedural-distribution-PoliceEvidence`
+     - 0
+     - 99
+     - 5
      - 
      - 
      - 

@@ -24,7 +24,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`ROOT-Default <scripts-root-default>`
+- ``root_Default``
 
 
 
@@ -43,6 +43,8 @@ Parameters
    :noindex:
 
 :Type: string
+
+:Allowed duplicates: True
 
 The mod ID of the mod to load, which can be found in the `mod.info <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/root_files/modinfo.html>`_ file of the mod.
 

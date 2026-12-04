@@ -31,7 +31,9 @@ Parameters
 .. attribute:: row
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
+
+:Allowed duplicates: True
 
 No description provided.
 

@@ -7,7 +7,7 @@ mannequin
 
 Used to define `mannequins <https://pzwiki.net/wiki/Mannequin>`_\ , which can be used in `mapping <https://pzwiki.net/wiki/Mapping>`_ to create mannequins in the world.
 
-To get a list of available mannequins, see `this <https://pzwiki.net/wiki/Mannequin_(scripts>`_\ #Available_mannequins).
+To get a list of available mannequins, see `this <https://pzwiki.net/wiki/Mannequin_(scripts)#Available_mannequins>`_.
 
 
 Hierarchy
@@ -85,7 +85,7 @@ See parameter :ref:`animSet <scripts-mannequin-animset>`.
 .. attribute:: female
    :noindex:
 
-:Type: boolean
+:Type: :abbr:`boolean (Specifies a boolean value ('true' or 'false') which is case-insensitive.)`
 
 :Default: ``True``
 
@@ -97,7 +97,7 @@ Set to ``true`` to mark the mannequin as female, which wil change its body type.
 .. attribute:: model
    :noindex:
 
-:Type: block (block: :ref:`model <scripts-model>`)
+:Type: :abbr:`block (Needs to reference a script block. If 'with module' is specified, you need to reference the full type: module.id)`: :ref:`model <scripts-model>`, with :ref:`scripts-module`
 
 The `model <https://pz-wiki-modding.github.io/PZ-API-Docs/scripts/model.html>`_ used by the mannequin. Some of the models available are:
 

@@ -13,7 +13,7 @@ Hierarchy
 
 This block can be a child of the following blocks:
 
-- :ref:`component SpriteOverlayConfig <scripts-component-spriteoverlayconfig>`
+- ``component_SpriteOverlayConfig``
 
 This block can have the following child blocks:
 

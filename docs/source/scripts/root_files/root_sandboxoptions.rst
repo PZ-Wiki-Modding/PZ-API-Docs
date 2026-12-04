@@ -1,4 +1,4 @@
-.. _scripts-root-sandboxoptions:
+.. _scripts-root_sandboxoptions:
 
 ROOT-SandboxOptions
 ===================
@@ -36,7 +36,7 @@ Parameters
 .. attribute:: VERSION
    :noindex:
 
-:Type: Unknown
+:Type: :abbr:`Unknown (Not yet documented.)`
 
 :Required: True
 
