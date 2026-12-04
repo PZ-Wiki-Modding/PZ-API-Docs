@@ -478,8 +478,7 @@ class RootsDocPage(ScriptsDocObject):
 class ScriptsDocumentation(Documentation[ScriptsDocObject]):
     title = "ScriptsDocs"
     doc_type = "scripts"
-    # data_path = PROJECT_ROOT / "external" / "pz-scripts-data" / "out" / "scriptsBlocks.json"
-    data_path = Path("/home/simon/Documents/Repositories/PZ_Api/pz-scripts-data/out/scriptsBlocks.json")
+    data_path = PROJECT_ROOT / "external" / "pz-scripts-data" / "out" / "scriptsBlocks.json"
     roots_data_path = PROJECT_ROOT / "external" / "pz-scripts-data" / "out" / "roots.json"
     itemtype_data_path = PROJECT_ROOT / "external" / "pz-scripts-data" / "out" / "itemParameters.json"
 
