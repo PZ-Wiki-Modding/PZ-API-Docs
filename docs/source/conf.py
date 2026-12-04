@@ -101,7 +101,7 @@ html_theme_options = {
 }
 
 # codeblocks
-from ZedScripts.structure.pygments_lexer import ZedScriptsLexer
+from ZedScripts.pygments.lexer import ZedScriptsLexer
 from sphinx.highlighting import lexers
 lexers['zedscripts'] = ZedScriptsLexer() # custom lexer
 
