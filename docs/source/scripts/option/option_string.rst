@@ -1,9 +1,11 @@
-.. _scripts-option_boolean:
+.. _scripts-option_string:
 
-option
-======
+option (string)
+===============
 
 :Soft Override: Unknown
+
+:Is Variant of: :ref:`option <scripts-option>`
 
 Defines a custom sandbox option for a mod. You can find more information about sandbox options `here <https://pzwiki.net/wiki/Sandbox_options>`_.
 
@@ -30,37 +32,19 @@ This block can have an ID.
 Parameters
 ----------
 
-.. _scripts-option-default:
+.. _scripts-option-(string)-default:
 
 .. attribute:: default
    :noindex:
 
-:Type: :abbr:`Unknown (Not yet documented.)`
+:Type: string
 
-The default value of the option. The type of the value must match the type of the option.
+:Can be empty: True
 
-
-.. _scripts-option-max:
-
-.. attribute:: max
-   :noindex:
-
-:Type: :abbr:`float (Specifies a decimal number.)`
-
-The maximum value the option can have. Only for integer and double types.
+See parameter :ref:`default <scripts-option-default>`.
 
 
-.. _scripts-option-min:
-
-.. attribute:: min
-   :noindex:
-
-:Type: :abbr:`float (Specifies a decimal number.)`
-
-The minimum value the option can have. Only for integer and double types.
-
-
-.. _scripts-option-page:
+.. _scripts-option-(string)-page:
 
 .. attribute:: page
    :noindex:
@@ -70,7 +54,7 @@ The minimum value the option can have. Only for integer and double types.
 The sandbox option to add the option to. Can be a custom page.
 
 
-.. _scripts-option-translation:
+.. _scripts-option-(string)-translation:
 
 .. attribute:: translation
    :noindex:
@@ -92,7 +76,7 @@ The translation key in the Sandbox translation file should be:
    "Sandbox_MyMod_MyOption": "My Option"
 
 
-.. _scripts-option-type:
+.. _scripts-option-(string)-type:
 
 .. attribute:: type
    :noindex:
@@ -101,7 +85,7 @@ The translation key in the Sandbox translation file should be:
 
 :Required: True
 
-:Allowed values:    ``boolean`` | ``double`` | ``enum`` | ``integer`` | ``string``
+:Allowed values:    ``string``
 
 The type of the option.
 
