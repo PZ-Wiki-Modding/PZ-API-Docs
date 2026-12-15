@@ -9,18 +9,18 @@ authors = [
 ]
 dependencies = [
     # sphinx dependencies
-    "sphinx>=5.0",
-    "furo",
-    "sphinx-reredirects",
-    "pygments-styles",
+    "sphinx>=9.1.0",
+    "furo>=2025.12.19",
+    "sphinx-reredirects>=1.1.0",
+    "pygments-styles>=0.3.0",
 
     # doc generators
-    "m2r",
-    "pyyaml",
+    "m2r>=0.3.0",
+    "pyyaml>=6.0.0",
 
     # datasets
     "pz_scripts_data @ git+https://github.com/PZ-Wiki-Modding/pz-scripts-data.git",
 
     # pygments
-    "ZedScripts[pygments] >= 1.2.0"
+    "ZedScripts[pygments]>=1.6.1"
 ]
